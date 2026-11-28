@@ -1,6 +1,12 @@
 {
-  "actualizado": "2026-11-28T12:46:43.711Z",
+  "actualizado": "2026-11-28T20:48:01.913Z",
   "noticias": [
+    {
+      "titulo": "Corte Suprema abre indagación a Gustavo Petro y María José Pizarro tras denuncias sobre contratos de Deicy Jiménez",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQWc5LUhoSi1PS0t5Y3dlRGVNcEZHb0hzTWFtRTNfU1A5U29ocjdIaGdqUVJEbzJfRzZJRUt5MnFERDZDRXBuajJiNkxtYW9nbXJrRXdla1JRTGEwZ2N2SGpCMEI5M0stMEFIXzBQMW84dmNKTndHNjRhQndYaXV4SThUNnVXOFgzRG1abWJCcjVlZDJLZ1VCM1FVb3NRaHZlcnktQ3ZsRGkwSmRramp0dFNWRXpVTUYwNHU5cmxhZ3lxT0lWWm5XV3FpLXlqMlBtd0duSmJEQnRKZUg5eXE2OGVsTVBoaTFRd2VzS3ZELWxpRllTMm4w?oc=5",
+      "fuente": "CAMBIO Colombia",
+      "fecha": "2026-11-28T16:33:00.000Z"
+    },
     {
       "titulo": "La Corte Suprema abre indagación previa contra Petro y Pizarro por el caso Deicy Jiménez",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEJVV1YxaTVfeElEQUQyN3RqbW5RbU1lU2xMZEl5b0VIT1JhQUZoNmlKMXFtWlhaWlJhWFJrNzRsMTNXOTVMdTV1ZTJpYkkxYW0ybTVZbTEyN2FfQmpVdTZkUzZ5QjVxOTNjZWFfQ2szYkgwdmx3T1N4bUl3RlhJeGVRUkthNjRHeVRWaEwxY1NNa1NHa2ZYT2E1Qjg5TzlESXB3QjZsQVBFOFNsX2xpZ1RFMUUzMmx4WE5MQy1FQnFiTVc1UnpmddIBzgFBVV95cUxOR0hiWVczQ0wzU1ZFb2MyQk15MGV4SXlaajhtVFYzaVdSVTk0dklTakNaOTVUckZBV0IwZndXUDdEYUY5XzhjZ2hLUkk4N041SThNSkhHbFJSaU5OVVRpS0M2Q0FoeEpTNWJoUkdMTXR6Q01nOFZBMzZ0X0F3cU9EeHMxQWtiNjMyWlVhaTNMeGV4UjVNdjBvNV96am9BY3M5YzVMQXJfT3V0QWszWDVqWDNtQnl2VDlYTmRPRmtVVTlkR2JvMWtnWkZudEktZw?oc=5",
@@ -714,12 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeTdJVzBBdW4ydV84dHEtNkxTcXBZZlRPZnd5SU0wMG1ubW9EdHZTTGNNUFdhdXEweHJCSEIyWEw1eHhjN3VIaDc2T09TbFl0TkdoanVtQmkwVGFJVVBHOE5WWWdiODhEWE5mOFJuVkxxelNtU1Nwc1AyXzRDOFJZcG9WMmJWNUtMeTFvekZTS093dXZRdzRwakdEVV9wUC04enJZRjAwbWhxaUQxTXcwYnQ2NEJWc09XRVh5WUZ1OFJfUWV0VnRMVTdma05mQUhzSktleUhYVmtUdVB1OGItcWtHaTRMVWRNSlEtTEtZaEtJSW5VaWdZRWNiY3p5OE9IZ3fSAZwCQVVfeXFMTXhiLVVjcDNvYlRtd20yRGRNWW55M1h6SGdBZ01hdDZOb2JBSXhtSXRqMXZTb2ZlUzBieUxUX01JWWRrT0RsNHIwcVdiemhfbXlLc3JKXzMxTU9tTXFGbmo0cDM2Q1NuU0pVTG0wWWR6WENDajRnUkNaZ0NncjlWWkgxSEM5M0Z1TkhVR3VjVVBnTmhsWFliUWRKYkE4ZHRicTBmX1lzc2ZMNTdPczcycFM2Uks2aGpBNUprVW5fVFVBa010U1dkbjEwVnc5alRWWnlKaTFUbUJvb1NPZF9kbjlfRE8yODN3Vk9qbVJCMjA3cDZTd2F1aDRleWlqd2RzS1lNaHFaNUE5TWp4UXViWEc3N1hmNGdQeU1zRFM?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-11-13T12:45:00.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez pidió aplazar declaración ante la Fiscalía y se aplazó hasta el 13 de noviembre",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUZKWGZpZUtYNk5mTXg2ZGp2eTk2RHBiVE90bVZjaV82WXRKRXhrNl80QUx5azc2R21wSEZoeUVYOVJPSV9wQjg3U2tiMVRQOFc0YXlDS29wNko4dUU3RmZ4aFhsQjZjUlJMNTV1d2ZuQzduazVZNFc3R2RlcjRIZGVaNHY1UEZLQmhhYkNPb2FiTEEtRXIwajlVbHBpLU5nY1JQaHBxTkxpbE1KWHQ5UXlrYVdERWtKMk5NcjM3dzlTSzZDTG9z0gHbAUFVX3lxTE1Xd3BjV2dUOVl2MnR5TTBjbGVBQTBaQ0I4eGswazBzaDZtbTBQSlJpSU9EMU04WGlJcnJLbTIzOXJDWC1lZU1MMnpJMDNCenc0N1R5WVBBYTFzMEw1Sld1MFlDQklvcFVVU3FnMkRyUjZ1Z2RKSlgwdDJSVzdlZHUwZ1BIZzlPT2NGYkJfdXg4a0xxTzN4SEtFYXI2eWk3SDM0WXE0Q3JSVjQ3aXBzZ0tDbFZYZUFCcm5wSFpTYzB2NXdpd1BvbFlRSGF3VDNpMURWZHNyMlRDU2JoVQ?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-11-13T08:00:00.000Z"
     }
   ]
 }
