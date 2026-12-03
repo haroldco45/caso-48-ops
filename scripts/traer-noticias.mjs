@@ -11,11 +11,14 @@ const CONSULTAS = [
   '"48 mujeres" Fiscalía Dapre',
   '"Deicy Jiménez" Petro',
   '"Deyci Jiménez" Petro',
-  '"Deicy Jiménez" contratos'
+  '"Deicy Jiménez" contratos',
+  'sexocontratos Petro',
+  '"sexo contratos" Petro',
+  'sexocontratos viajes exterior Petro'
 ];
 const MAX = 120;
 
-const relevante = t => /de[iy]c?[iy] jim[eé]nez/i.test(t)
+const relevante = t => /de[iy]c?[iy] jim[eé]nez|sexo ?contratos/i.test(t)
   || (/48 mujeres|instrumentaliz|\bops\b/i.test(t) && /petro|dapre|r[ií]os/i.test(t));
 const limpiar = s => String(s || '')
   .replace(/<!\[CDATA\[|\]\]>/g, '')
