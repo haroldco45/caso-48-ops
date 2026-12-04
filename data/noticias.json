@@ -1,11 +1,443 @@
 {
-  "actualizado": "2026-12-03T15:45:33.356Z",
+  "actualizado": "2026-12-04T08:55:07.151Z",
   "noticias": [
+    {
+      "titulo": "Él mismo las buscaba por internet: Deicy Jiménez sobre Petro y los ‘Sexocontratos’",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNTRQVFkzYVNIUkxwNU1qZkJxc0wybjVmcWNWb2NwQ1E3V0pIOTYyQ0wwc3I1NWRwM2lQTlNMemNCRHUwN19rTHhSeWVvWTNkM3RqeE95V2VUU1I4enMxc0p6bUJodHJtaVF5MXh4S0NnaVBaUUpLS19GSmNkbUpWbndfTjNEZ3o4UzV6NkRqMlgxc0kzcFVIengtdHhuWXNPY2x0T08xeTV3bWta?oc=5",
+      "fuente": "La Nación.com.co",
+      "fecha": "2026-12-04T05:25:00.000Z"
+    },
+    {
+      "titulo": "Deicy señala a Benedetti de cómplice de los ‘sexocontratos’ en la era Petro",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbXkyVUt5aW50d1lCekF6RTM3Qlo1XzdSNVBOTVBFRVJLVDh4QnVmWFgzOFN1bWFvV3FXdWFIdzJlNlY3bnZmRFY0TTlHUlQtZXRJUzVwWUpmazUtOXpMVERlVDY0M0p2RkpoT3ZuUDF3RG8yRW9EaE1INWdPbkFlaDlNenZza2FuSFVNeWozOFJ3a2JNNmpRNEZSMTVoV0w1U0czVnNXV2s2UTBuVHdjQ1BBZEJfR1EzUkVR?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "fecha": "2026-12-04T05:05:52.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez denunció un presunto perfilamiento por documento atribuido a la DNI; Day Vásquez y Jota Pe Hernández negaron su contenido",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOXRNdGFnRGN2TnlBT3VLR3gxNHl4enVmblNhdVFXTlVESUZ1b3ZzVWRGbGRabzJGZmdYWGFvNnNRQktSNEYzd283M0VqM3RNOEI4LTRIVTI1YkRmQnBlSEJPb1hReGlUUG5taGxXaEt4WTdhZ1NZU3FzZExKcFBvdVhLRFVfMllNODBCRXFiT2dBU2lJX2pGUUctTFdkU2pFYlNXR1I1TVp0dlJiSmNEcEVoeWlldUI1d2RmQ3IxM0F2d3c2VXQ4TWR4RUJRTlRGU0kyRllJUXJhRkpNQU5jTDlEUHNNdXNUODN2ZTFiZVpCVmJQbXB1THlic3k1NDJna1p1aXAxTzNyWnVnQlF30gGqAkFVX3lxTE1JWDV6MUVnM1paNFE1Z1dJdVE5M1pneGFWN1FObGV4elZNZUtoQmxCdDZhTGY0dERDeGM2RUlGZ21rUk9ZaF9TalBIQnFXd0xabVFjTUJHNldzQmd3bmFLNEpPZUc0clhkSWlVeGZIYmZxeWN3X2hhbHM4VC1qMXdxOGJIdXIzMkkyNTJGQzlvSE14czI1WHFSV09vMGtCWm9NcjBMQ1hiczk1Vm5wc25UTW9tZnE1anMyWDViZ3VxY2JMM090WnF6bnpTZDU2UUFGNU44d0lUU05aUDU1dC1fVXZyZGMwUFI2cVJKcm5oSzE4eF9hN1FCejQ5LTZRWVp4WV9Nc0lUbVd5TDRJVmxISGFjV29oYjV2aHY3ODh5QnZPS1ZPUDdHYXc?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-04T02:48:00.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez salpica a Benedetti y Sarabia en el escándalo de los ‘sexo-contratos’ del Gobierno Petro",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVNxbE15MkhIVGlMaS02VGhfdlhfRGdUVXVPSC1Cd2k5QjE5LXc4MlFKMV9XWVVSZ3h0RDVzU1B6RDhvOUl1SzlHNmQ1SXQ4UUNlN0lTajc5R1UyM2ZnOE9taWtJb3YtR3BtREJYLXdPMUFvcHNxYzlYS2lMa0tsRjNYNVpIZ2VUX29qcnViZURYN05ITnJzbmxLSXVObmY4WDBWTThyTUZEc2o2X3k1WXJCZVpiWV9VczNMYU50Nnl6Y1JF?oc=5",
+      "fuente": "Risaraldahoy.com",
+      "fecha": "2026-12-04T02:24:35.000Z"
+    },
+    {
+      "titulo": "Tras declarar en la Fiscalía, Deicy Jiménez aseguró que el expresidente Petro “busca de todo” y no solo mujeres",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWEUzZ1U0SmY4bGlSOGw4YzM4b0ktdC1EVDhiSXNlaGxpZjVISkVsVXkxd1MxSHI5MmdXZElQT0pwQ3prVmwyR1Z5ZUV6Si1fcEl4THdUNXN0UlgtMkRnbGlBZmJ3ZzJQaWhJRXNmX1ZNLUhIRE5yM2cybkhPS2pUdFZEMTJwRzJMcWt2d241Vm1vZ3Nwa0x2elA4R1NWS3o2NkFWTmZoZ2tZNlhyNHQzcDdPQ1BKTzNScGhLQVRiMzhNWXhmaEVicm5JakdpWHJhaDU2dno1UFhhbnVLYXdMaFB6dW5vcUhJ0gHuAUFVX3lxTE1tMG1BdlRaTEY4c1JhT1VCaXIzUXFPb19maWk3d2MzRWYybVRiSl9MZ1NLRzdEMkxtS2o3ekpDak5ocGlsbzRrUVJuNjNuTl9QMElVUm1tdDJWbXljRnlscktIR21kbmpRSGE3S05SR2hIemQtemtwOTI4b0QzOG1nMS1rS1JId2xHek5LUjVGVk9yUGs3b0t6SG1GMUd2YkZMVUVWLXdaWDd0NjFGNnVfcVVIaU1aaTdqZlJjb2NfVzdFdGZOSzliSkNZalVsOXIxN3dTR0RHT3VuTkZxbXptdmcwOHJHSUtudk80ckE?oc=5",
+      "fuente": "El País",
+      "fecha": "2026-12-04T02:09:20.000Z"
+    },
+    {
+      "titulo": "“Jamás he conocido a Deicy”: Jota Pe Hernández explica foto con Deicy Jiménez",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnpNM2VzcHNwVjNvRmZfZFhjaE1BUDdBWERLVWJZWkZpRGZuUWtJSHpMaGZHeVlnSjhPMGc3ejZVd2FSdnQ3bGpXTTN5RXVJUUIxTDN5TDdmc3dfOUxMbEhzR0ZTRjhlNlQzaWZhaGp3NFBHVndYSVI1S2xoMkMtUklQRl91SWw3OE1zbXo4Q1JqU3pfSnBHeHNzeDcyT3BwVkw4blNSZ2ZMUks2T3piM3hEUXVmd9IBygFBVV95cUxQaVMyZGtETFJDa05nTlgtOWlkSXdkV0lyVzV0TngwNEpIeXdBMmhHQVJNTVFWdUNPZEV6S0ZuQXhyTUQ5ZF9wX2VWLUpjTWltcHRhNFRHaHRrSjdsOTU2SnBjc0FIMTdCYTRLZUctNnFkT0JabXZZeXQtXzlENW1adFFabFkyNTh2cm5XUGNvelo0bVJ6SlpqS2h2WUdEOXlPcDVrZDFpMGZJNkhJWDBEaGFYMS1JU3FKUkRzbnpJWnF1WE5SVzlDZzR3?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-04T01:32:25.000Z"
+    },
+    {
+      "titulo": "Jota Pe Hernández contó cómo terminó en foto con Deicy Jiménez y le respondió a Petro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN19JNjI0TEhCcHdOQXBqcTF1MzFpS0x5LUp1N0tuRUpBaFd1T1g1ejFjeEt6dG1CTG1nVWM1MHhWa1Jwa2dQM3lOQlEtTGJWa3RTNHNNVV9EZVJWbm1uRnpvUjFWQUl2UXZaTmJZQVloUlh5YzFKZ0VKSlExbHNyWlp3SW1CQ0dSZDF5TXpDTmFrYU1YV0U2M0VRblJxcThkUXlvMGZNOEJjLW5pZVow0gG0AUFVX3lxTE9iTERMMUllVGFJU094Rk5VUDRObUtuOEsxWUdmRW8xT2xIa2w2MFFWb1VxN1hPSzZ3S3ZXeUNJa2pBWEZ3eVI2MVREa3QxU0VhLXN2RjVtY3hEUW5zM3RkTTRTXzdSMDNnV3htZC1vZDNFWEQ1M0t4ejFESDhPd3ZfWmhWUnJtNG9RSk9uck1ubnpyZERrM1ZWcTkzYnJKaHlCUmZOWktEX1poZEN5ZjVHRDBjNQ?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-04T01:27:51.000Z"
+    },
+    {
+      "titulo": "Caso de los llamados sexocontratos salpica nuevos viajes internacionales del Gobierno Petro y el episodio de Lilo Chafardet",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOEFzck43cGh2R2pnVHRJdjJEVk9tU0FEVENzdjhrWEhlVjBDelVUTUEzbVktX0x1TGRpeVQycUM3RTNLRDFCeG5qNi16OUE5ZXV4eVRITXhWRnRoTWlZTDJGaDdYdnJ0MWp6MEQ0Z2Q0TVFLbDBEbVMtWlZ3N1REaDhEaHNpYzhBcXR1NHNUdUdURE1nVTFtUFd0UXh1aGJfWU90N01NSzdBcEJJZEFJdE9pVktQbHQ2b2JIc2dYSEFXODduSnpsZHVPVm9VaXY1eENWZWl6ekc2b0dUOF9oSw?oc=5",
+      "fuente": "LaVibrante.Com",
+      "fecha": "2026-12-04T01:09:30.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez amplía denuncias ante la Fiscalía sobre contratos y señalamientos contra Gustavo Petro en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS1o1LVZVM0FDSDdOMC1EOF9oeXJ3VEtNRE90cUxwNzE3V3F4UklINENxNE4xZlF2QWliRnowZllQZlI0ZWVaUWQwbnJTMEtQeFhocnJKaVJkWEhObVh4RUhHU3UxbWpnR1hTWG1KNEU3eDBmNTVKNG1wSVhyWVFQZkVPSTQtNFlUOTB4ZEFGUHFkVDFrdFhWTUc1ZFlxVkFBV3hYOEd3Q1cxQVc4VU90WGdDa2tBbHFCcjkteGlldHF2aWdWTGZTbDF3VEJFcXNGc0JYetIB2gFBVV95cUxNaENxTDBkQThDcmFyYW1Edno2Y0pmSVhLMHlxZ2piRnd5aFpaOTBfbkdhUGlCQ0dDUlMyZ1Aza0V6NXlBT2FITXhSc1JaSk1keEhYbVdCZS1GTWRvV2xPUkFzQ2d2eFE0T3VVdl9LS2dDbG4xN0ozSXdoZDl5TXhQT290WnR2anl3UEQ3Q0xkZVNOS2FVMXRhNUUtZHktWl9uWGhpQ2kxOHRVMXBkVUpSREtONXc1NDZxVFQ2cGxVTmozWHdwZUNCMURiWGd3S2VDT0VDUnQ5eThVZw?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-04T00:40:49.000Z"
+    },
+    {
+      "titulo": "“Busca de todo”: Deyci Jiménez hizo nueva revelación sobre Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY0VEMzVPMXhVdUlSQzBFbF9JNlZQaVdVUUE2RHJhSVM5c1hLN1h5cGVjUnFSNjBtT3dTRlBteTV2VHJYT0pUZld6LS1wWGI1TkpZZkg1b0l0M3VDZkVOTVZSMVJXM1VKZFVNbV8zNGRUSTFsVUZaWm1uMlVEOU83WnZPTmZqaWpaQ2p3Uld4SEZlNk4xWXFJdTFyZHRqZE44MWJrWkpPQXU5UmI3enVaNFJKcjRVQQ?oc=5",
+      "fuente": "El Nuevo Dia (Colombia)",
+      "fecha": "2026-12-04T00:24:35.000Z"
+    },
+    {
+      "titulo": "“Cada vez que me ayudaba con un contrato me indicaba que nos viéramos”: Deicy Jiménez ratifica denuncias contra Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3l4enRSN2RpMnhSZVlFUGZwYmVMUFhDQkk3dkJfdE1aMkQ2NjNGZm1qaklEeU9hVXZ5V2RpQk1XVzgzSTlwdVNqS3JzREMwd2NVWWpkaU91M2QxbHE1eUVoZml3R01vdVhXQnRGVm0zTzR1Sm1hUng1SDlpemZDaHFHZ0FoRGN2RkFUbUJkTDRCZEo5cjNFZGI2OHAwN1NobEV4UXBPMHhWb09xaEk4c0lR?oc=5",
+      "fuente": "La FM",
+      "fecha": "2026-12-04T00:06:16.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez ratificó denuncia ante la Fiscalía por presuntos contratos a cambio de favor",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRk03TjltUEpZckRVMW5DaHBoZW5iNzlxTS1ONnRPRXluR3h0M0xSQXM3RHU5VkVkbm51dVhIMmFpRDlBRmJwSjRPeGFzdkNPNDVXYmh1UTk1SHNFTjRjcnR4NEMwV2VpM1F2UFF6dWdXcUhSNDBZcUpYcWJyT25PVHE0SnpmZHZ5VDVnZVM0ZE1fZDhXQjN6c1FEQ3RSTnpySlBjXy16R2gzY0hGcDZNTndUUXM1WTJ6dXh0SjlId1RMZ2ZIRGc5bw?oc=5",
+      "fuente": "Diario del Cauca",
+      "fecha": "2026-12-03T23:52:11.000Z"
+    },
+    {
+      "titulo": "Jota Pe Hernández explica foto con Deicy Jiménez y responde a Petro: “Ella lo podrá afirmar”",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaGs2VzZ5aTA0UlBCUEFiMjdxVVZIdkZSUTBReXBNLW5Zb3I2a3ZTWWJwQmRINDVkUDJPYWJFN0tRS3l4TUZHNS1UYmItRktZSm1TRGZYY0VKWWdpMUVCN0E5YXlGNXdTXzJ2U1ZXUW5FcEIzeHY0RnBHVlJfcjRPdGF6cGFPMGh2VUF4d09PeXNFT2hRdHk2cmJVdHEzcWpnVG5QWlhhS0tJQnpCOFRnU080dHhXaEFuT0xFWGFzeTNuUmN4Y0pHSDVvVWpoRmVLUkQ5d9IB2gFBVV95cUxObEtlb3pObkVmLWo1dEk1eHRzV0dNM2R6bnkzMmZmOWdhV3NMdTRRdDVZY01uZ2oyMWZuNHluLWxqczc1TFpVazBzMGNWdE5fZmpZY19fTWRIWTE2aDdLazVKSnlmU25WN3AwLW1DWnFFMlJyY1JWSGJtYVZVWTFabUFYYVBhVFRTdEFwb0lVRTBicXlNTHNSX1RzVWlvMzZIUzB3Q1hiVVJqUEhiT2FKcEVnWFRWWnBJOWFWeEt0X2YtWDhUbVhRc2czUjBRY25FTlFGZXZCdmNwdw?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-03T23:31:45.000Z"
+    },
+    {
+      "titulo": "Sexocontratos: Deicy Jiménez señaló a Benedetti y reveló detalles de los apartamentos que habría utilizado Petro",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNnVNY21nT3R1UlRZLXdoSXo1RzF5RjRqMkc1R2xpX3pfMXYwOXV1MVo0WDBuVVoyV0lwSXhyMHR3NTRkNVZjcFE3ZkZsSnhBREFmZjVvd3FON253cHNWVHd3TzV6dnJib0ZoNHlRRHdJVDZKY3Z4VkM3bEtDcm5LT1hiLUlTM21PVllkd2V3Tkt1blZyYmY5eEg1ZU1xTVViV0JuQ21MWHNoRktueHRqeDdCNlUtR1FEVlFydzM3LUNqQjJzY242THdPYTBkaE5FOFRCLW1JbC1oaDFWV192SGs4Nlp2UQ?oc=5",
+      "fuente": "Agencia de Periodismo Investigativo",
+      "fecha": "2026-12-03T22:24:45.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez salpica a Armando Benedetti en escándalo de los ‘sexo-contratos’: lo señaló de ser “un cómplice”",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0dKQi16TG8tVl9VRmhjOVQwMGk3WlkwVVFqQ293dlJLdUxhUkJKTmpST2h0RmRqOHc2SnVwYTAweU00c0dDVHZLMENiWlpPUjJ3OUJvSGZRQXc5eFFkcktFN3ZKM283NmJ0R2xHQnVTNzNsMmVBMjZkQXFzVWZRYlJEYkZlVGhWSVo5VTNYOVBPUUt1V2h4c0lJODFWRWJhMnBpUTk5bHFyZjBVM1RwT29OZWc4MGtzckEydFo5VlV1NDBuNFNsSGxlTnBMaHNkMHRQVWhOMTZIZGZBc2ow?oc=5",
+      "fuente": "Diario La Libertad",
+      "fecha": "2026-12-03T22:21:37.000Z"
+    },
+    {
+      "titulo": "“Tengo evidencias del consumo de drogas de Petro”: Deicy Jiménez",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS1l0NkNFUGdsbDJKRUNCVWp1SHEtdU9IS1FPWnAtYVlnZGF3MGpWZ21BbGRtSDZ1cV92Rndwam1LMjNja3ZTNFJYcWRQaFBCNHRKMHV3aF9tOWdjUUNzM1RlRmczVDlJM1NQOXkwR1JJLWxrTEYyd0FTdkVQYVlHd1JGUDRnQkVFckl1RGRscDRMX1pPazN6Zk1kSTl0akdHd3NwZ1dYNDc5WTlieUpsS1Rn0gGyAUFVX3lxTFAwendLN2ZBN0ZpRjM5YXhuaTgxd1JRVlcyVjY4al8tZVFSZlE5R05helg3dTdQSjVIekI0bkdjYUVKUnE3MFJId1BDYWNrN194LWdwUUJFMGxQeEIxampMU0t2NXNpd3Q5c0FfaE1JMkczekJUcU93N21GWFF6VGw4bjRpNmtERmdXMzhzb0FtcGQ4RWNFdUpTYndtSzUxdzVzQl9CaWY2RVlWcTBnMWhaaUE?oc=5",
+      "fuente": "La FM",
+      "fecha": "2026-12-03T21:51:16.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez afirmó que Benedetti era \"un cómplice\" de los 'sexo-contratos' en el Gobierno Petro",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemVSRm1lcExpU1o5ZmI2THQ2aWdyMmZPZXdHYWxoaXYzclBrYjIwR0luX3Jfc0ZDNlMzNzlvZ05SS054Z1dmWHMxWmdPVFB2cjZHMGFpRlU2QnFhajF0MjNuNkNUUFd2ZzBtQXR4SjBTSFJsRExBME1tcG9TMVBOQno5MnZoSmJ6eld0VFBkSVk3NExVY2ZaaG12d3RQdHBrdEZtWUJEb1JkVVowUVhINFc0ZlV2OHdNR3c?oc=5",
+      "fuente": "Zona Cero",
+      "fecha": "2026-12-03T21:44:00.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez, tras asistir a la Fiscalía: “No solo mujeres, busca de todo”",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFd2a2docHBBZ3NEdWh2dVVaQmIzOGxUajY3NWJyckxNdVlVbmZWQUxyUkZwVHVYRm9lRVpPSGFKeXFjLTNkYXBLNHBiS2pIbDh2QXlBTHNDVktQUFgtdkZpTUJsMUJFWFNPVkFGUmYyTWx4NWtnRV9MT2JDaENGTGJncTZsT3htelE1eWhBcHQydW1KNURMQ1JoMUh3cmdCa1pZRUx3QjhLV3E3dWx4Y2lEMW9abHNjUXpFQnY1d2tzdw?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-03T21:38:26.000Z"
+    },
+    {
+      "titulo": "Gustavo Petro respondió a Deicy Jiménez que lo señaló de silenciarla por sus presuntos encuentros sexuales a cambio de contratos: “Ni quiero que nadie se calle”",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeVY4Z1NVcm1ISjVkT3pJX0ZfM2kyVzlSbmVpT1p5cGtWMlVTWk0wVUN0YjE4QkJ0S3pBRElTRjl0ejRicDNXUGp3dTNGRXdxc3E2ZHVsMzI3aFVhUUdZZnd3ZHN5SHAwR1lDWXZYWk1JTXF4clhzR3ZTNUNFZTVpYmt0NVlvbHN1OVZfM1pLUndVOFBjSVZldEpBa1JPRVBDbU9LdTJuYi1mQUxvbHhObzdHQkxacVFJTkh5YzIwZkVSZU9SUHYyRWpTUmQzRUt2Uk9fSjcyb1h3YzU1ODBZYnRKUnBta21aQjBsblNDakxCVFpESC1ld1VTZ1JMYVBxeHM0aWVNN2lhSU10aUZCSDJFQWJ1dU5raVJwZ2NtNE50MmlnUWt2MzRR0gHEAkFVX3lxTE5KaEhOZGVzTUlWenRjT1pGRzg4VGZnTU1uZUtDT1N2TlN0TU1hOUJnc00xX3dsSlJ3d1EtN3ZjRDBscFMxT1dXSlk1RDBBNkRZOVNkMC13YW5SZWZUcFByQjAxUTlFR2hMam5JRlJocnRpMkgxUmpKUnZJcDVnb0NMX1R5dldvTUh6RE83RFp3dklDalg5akR5ek5UQ1pqWXQ2eU5iR1oyeGw5QTlhNjZCWl9tQ1ROUW4yMUx0R0JIdGhNekVkc3hMS3Q2LWh2bmFHZzNUSmQxSXZDbHFwVURpQmF4MVZuOVROV29QajNQN2VuWk9JRllVblRtX2E3STR6SWl2LU83NUJCVXBzYlBXMDZiY0JBX2d4ZmpiZnlkMHg4dzk4dzdEaDlpOXpNUXJKY1ppamMyRVlxTVh3VFpHLVNUag?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T21:13:00.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez revela nuevos detalles de los sexocontratos y responde por qué decidió denunciar",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOEhHdmdMVVdMcFE4WGkzcWt3WDJSa2U0ck1LOTNGdW10NXhIalgzTnFZYUtKUUFpNFgwd1NwcnFDUjYtUVdtVXdaQkVEMEQxZl80eXNMTU5YWjRYV0E1VzdNbzhVZFEzT1FmX05XVEVrbkJaZEFNMFc4UDY0cXpodHA2Mno1cXBBd2E2T2tJNU5UZmdSUWNIYVhWd0dFaTdWN2RIOFVXNmtndlVtdHRSNDNSOTAzT1cxYkNOZ0h3RlplZ0wtR0RJZ2p0R2hSaGNSVXc?oc=5",
+      "fuente": "Agencia de Periodismo Investigativo",
+      "fecha": "2026-12-03T21:12:48.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez aseguró que otras mujeres también tendrían videos de Petro",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGhVUjU2SjQ0S2MzTkR2QTJiaS1zaU12OXpfZVJzSHNzMDM1WDZKdGF4UWFOQjN4ZDNjcU4wd1dwMjlkcmRFNFNaZm9YR21uV2NLeU55TDNSTDV2YTR3Z291NGVsVmV1Y3VzaUhwNTVRLXlONE54UTF0WTdYSTJCb3J0YWlzbko3cng0UFVGSGJxVEtOQ3g1Y3N6YmVwOE9KX3h5U0VOcXo?oc=5",
+      "fuente": "El Irreverente",
+      "fecha": "2026-12-03T21:10:44.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez confirma que Carlos Ríos, un coronel y otro hombre la interrogaron en Palacio: “fue una charla genuina, nada ilegal” | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY2UyQlhWaWEwVWRadXNvOUd5WGhWaWhYQ01ueWlKSmZMbm1sejNFNDNXT0phQmlZaVFQNlVWSlBtc1NsUjBCSGk1NndQZ0JoMUVxUWJhb0w4YktUNWN3UW5TSnpiNjE1MHp2OGh3Zzh2M0twTjZTc1FyMjkycEN3ZkVSVUZsQVdkTEYtZTR2R25sc2x6UGtqSExFN2NPQzlkUEIzeE1BTUNXY2cwN3RENS1lN2oyQnJteHQxX2dwY0FUd3NNQ2xSWHpCcXNzclR4UmpRa0luQU1oT0lKTDFFcXlHdWJ5WHlzMlhHSnJwRmdOTUJUNUpiU3dEUWU4NEU20gGGAkFVX3lxTFByUU5QeGwwblJJaEFHTDdIcXQ2U1lTVWRZS0dCMHFjRi1tVGxiWjdBQ1A4Z3F1SXRqZ2V1REtBZExsajZnNkdadjVKTjBQOG9UYVZrQWE5MHNmRFRqYmtJX1ZkZ0x2Sld0Rzh6eUgyckxZNjkzWFA5NmJzUUlDLU16d3FYdF9RY1FwTGJJbl9pWFJrRFJmYmJhWG9pNUtteXZIWGQwU0huUWo2SnVoUTZtSUN3dU9WT09tbV9JWXRuT0RhYnhkTmdpTEJUemd5YjJQV1lwZEFWTHg4VkRjUnNEV0cwb2ViMTBGSll5Uy1mR0MzQjVHNElIdHo1VFZKS1dxR1czeXc?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-03T21:01:52.000Z"
+    },
+    {
+      "titulo": "Petro metió a Jota Pe en la polémica de los ‘sexocontratos’ y el senador lo mandó a “revisar lo que consume”",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVURYakswV0NCSGRxZWZtYl94QXlidWVvSTF1d0VXd0R0SEY4aFBNdEJlUGdQREMtcDl6UmE1Y05SaE9fSVZmalpxWTMxSXNkNm8xQU40LXBxeWx6MHZEM3ZoWEdVemYzcmROV2IxZTkwbWdaMGk0LV9nSW1LQjQwaWtMaE82dlBKTmZyZXU0eFUxcTJUV2RtTF90OG1PVi1DOGlVZ3kybzI3MlZOMURxaHd4bWlRN3BhN0FqblFvRzNZbWVydkhvRWtFeHM2dldaSVNidjlNdlhEOWdQZ1VrejBlT2JIZw?oc=5",
+      "fuente": "Publimetro Colombia",
+      "fecha": "2026-12-03T20:57:07.000Z"
+    },
+    {
+      "titulo": "“Me vi con él una vez en el Gobierno, quería que tuviéramos relaciones, pero yo me negué”: Deicy Jiménez en La FM",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkNJSlJaNlRFbTFxTW9zVmZGSC05WnJkUU1NYnozeXE2UFkwZ0FPLWduVlk1bVM2a1pQWko2bFVRNWVpVTdFSVRjMnRQMWhmY08teFlDSVUtS3B2RTlRSi04aUcta1VQUndrZ3BUX0YtcTBuY0hLS0hVZ29raDV3WFlPNFdRT0xvZjRLWnMyazhaclZPcTFz0gGXAUFVX3lxTE5YdkIxT0ZEMnRKa2wzNFlwWi1VSUVuV05iOWxXdG9ZNHYtVkdGTWNvSC16UFR6cVNGT1pLdVBQbU5WTjlXTHJQY19wc3NTY2tQb3N3d01tWWhqLVlVeTd3Tko4QWZ6UFdPaHlSYmxwYkxiQ2NGNm5xQmxsdHhrckRoTGk3YzNOQU1nYWY1ZDRIUU5uTmxEcUk?oc=5",
+      "fuente": "La FM",
+      "fecha": "2026-12-03T20:39:07.000Z"
+    },
+    {
+      "titulo": "Petro se plantó a Deicy Jiménez luego de nuevas revelaciones sobre contratos: \"Nunca me he callado\"",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZVUkFsQTFYa18ycjNoWU5vT3RKUWpxdFlFVW85N0U5YkNIb3hSeXBocTJVYU9VUHJsMElWcUFzcDBuRDh3NnRvVFR4cmdKQlRzOEZ2UFZGSVo3TlhjMjVKOEt3ZjVWV1JwWXRKTVFnRUVRVUhEcU0wS2F5SVd4ZGd6MXk3US1acEVZSUpsd3c3aEJUSGRiYzB4czZtZTZaZ0ZyVFhhZlBZQUVkdUwtd0lB0gG3AUFVX3lxTE1oeUtQenhaZ0UwSk5EZ0ctSjJ2Tnp3ZEJ1S09TbXd1WFlBWl9PcWJBd2JiT05hZElRbllNd2l5YWN1LVdKdlloejdDY3FiU3h6OUlod09wbzk3WGFBUldlZU5qYVhzeEhUNUFpc3FSeWZhVGV3dlNLUXZCNDhJaGp2NXlObF9vbHFXMzNXdEh0cl9lTS1jeXpsTWRueml3QU1vWFNvT05iOXNtb3c3WDAtVG13c09maw?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T20:37:30.000Z"
+    },
+    {
+      "titulo": "Armando Benedetti respondió a Deicy Jiménez por los sexocontratos: “Vine a saber de ella hasta que empezó a dar entrevistas”",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdHZUV3hoZXVSbmxzZnNBR0tnTG5mSmxMdGpIQzBaWnJjcXhIWXRtUGRNSUFwZDg2ZTRGM0U1TTljUDA2emxyaF93RFZNSDlpVFdvdVNwQ1pJSG96V0N1c3l4c2tyVXZQek9LVV9BdXotem4wQkZHQjJKVjJ3am1PTTJhR0l2X0NleFlpYXRKTzdoZEhJWFliWWpmNEFmWWlwVXdKRzZUYnBaV1YtazgycDJ2SlJhNW9PazFsMUljaTEtTmozUnVNZHJHRUZEajFRaC1uNDBILTkyd3NDSzdmZDM4aURObVlzNjVUamliYTJHYTYxSkZ2Mi130gGUAkFVX3lxTE54WUgyUTkyY3BQR3dubTBmQTd2Uk94RkFRalNBd2ltb19NWm51QW9vQW1IeU5TQ0ZWSGEtV2RCaVZkMWRUald4SEhQZFQxWGtsODdVNkI0c2pPM3ZyOTdNN3dYWlg5SnVNTmpJT3RYWlJnTTFGT2ZsN3Vod2l3MGNaM2wtRF83OGo1ZHg5endxMVBtdGt5TDVpMm5PajdYZDFDUkNMLUxRUTJuZVNZWXZiY3ZSNldEbnUtdnBEMF92dGR6X3JNcVV4a3lzZDlMZXlxUDZPV3gwN3FyWUpDTng2X0RwcjV3bFd2WXRfNXY0NDRQcmNCTUNiZ1pDQklNalk2eHQ1dk8yT0l3eXpJMDNPb2dwMg?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T20:34:00.000Z"
+    },
+    {
+      "titulo": "Los ‘sexocontratos’ de Petro: 48 mujeres, 194 contratos y más de $8.000 millones bajo la lupa",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmtoeDNqQ0F0VlM5T2VyU05jYmpSbUNLckpMcHhSUG9CN2xyU01YR1ZLWjVqbmM2SXBMVUR3MXhjeXUtanFGU0haaXIzbnk5VGdrV1kyZVhacnIyZnEwUXV5MDd1TXlrRmFaODlJbzVoamFoSjNZaldEU04zYUEwX2tSQUotbVBYbGpEdVA3REFGcVItdmhFOXVJanlaTDZCa2o0NWVta3ZEZ1NzaXo5NE5fOA?oc=5",
+      "fuente": "El Frente",
+      "fecha": "2026-12-03T20:33:56.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez señala a Benedetti como “cómplice” de los presuntos ‘sexocontratos’ y revela quién habría conseguido apartamentos para Petro | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVFVcXBDRUpzRmVTS0tmVC1Nc3BzTmRoLUpUMk5OTkNoNUlXOGZCaTU3UW04aXVVVXF2NFdrc3Q1ekV6RDJqbDQxRTNsZm41V21BdnlUS0o2NDFtSHRJUkxfbWxYbnVGdkVQNjBuTU5mUW93X3NZNXFLYThTWUlXV2YxUnRMWHFKQzdfNzJfcHBUN0tDRE12T1Q5OHZ6a0ZpVFd4bUp3Sm1nY291VUhuQ05EX0gyN1k0Uk1xNFNOeEZ5Y3ZiUzVqTHAwd07SAdIBQVVfeXFMTncwOVZBSGR6cVhBbEYtSHlZQjI2UVBqMC1aQXkzTDlHLXJnT2xrQjFZSm8xdHFPOEI2NWlvNjZBa19iZjRzMmZ0WE5tNWJ0MVBJcUROM2g2bDRNaXh4OUl6RWhTUTVuekctVl9rN3hJTVZkNUdERmRJUk5ib0p0c2x6MkxpUWV5eU1rbllCd21sM0swLWd3eGZtdWVjblRwSUxvRUxVV3J0MWNucTBNZGNOYVloTkFpdENCaC1zNkctMTVtd2Nnempsa3EwQ2E4dlZR?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-03T20:07:50.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez y la \"pequeña trampita\" con la que dice haber caído Petro: ¿A qué se refirió?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2VqZEJVSi1QQmc0SHNLN0pvZElnaE83a0pNY2gydjhvS2drQWM5WFEwa1VlcFcwc1pJRUlYdzlEX042SjNIQnZLUFFOaE96SDB4UFdyY2E4NUZVcUxfVGR3MnFjT3hOVzIzMHoySFdBaXVCaDJXLXk3TXVvandRc0kxRVNyZEpURzdn0gGLAUFVX3lxTE9oblhMWjNlam5JVEdHbU1OdnRHQzBkb21Ob1NzSldkRVBQdVpTSXVlWEZOb1RueGY2djI2Wl91al9YdWl1RVFxRjZleWhMV0FSd016OVU4SjYxZ3FUSVR3Qnd1bUlVOWU4WGtIRlhOVlJvVzBoYm9OeEZtb0pNU0Z2cUNBeHBRMU5WUHc?oc=5",
+      "fuente": "La FM",
+      "fecha": "2026-12-03T20:01:17.000Z"
+    },
+    {
+      "titulo": "Sexo contratos: Deicy Jiménez señala a Jessica Tatiana González y dice que todo ya está en la Fiscalía",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2ZmNvSm9iT19uY0lyVUFEUkVLbjBTVTFKQkRBSkg0WmY0dEhOQzdOLUdScF9naTYxUUtoMm5LVVZYVXZYckZJanltVHRMVnN6dWVKOTZkb1FmY2RCMDBHVlJwS0hkcWdOQS1qVlJFbw?oc=5",
+      "fuente": "Minuto30",
+      "fecha": "2026-12-03T19:45:25.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez vuelve a sacudir escándalo de 'sexocontratos': salpicó a Benedetti y contó que le quitaron contrato tras negarse a encuentro con Petro",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbzV3NXpMZVQ2YmlCaGR6bjRpZW1wSGFrZncxdldzbnBldndSZzcxLW1DZ0M4a0VmRGZqeUNOdlg2NGJCN0s1b2xEMGRISFRCNC1OS1h6MHFncWlLZ2Z4ekY1VjlLTlpqMjEzWkk2NHB5OU54MHZCLXhYb2plUHFoUmVydmRwblQ4S1BnWnMxU3JuaFh2REpMRzJUSmRJSHZUejhWUlZ2Wl9FdDloTWxJM21kek53OU0wT1hPX2ZHdHJJc3JPbkpDdmZUZUtUdlFsS0pOb1hwVVhpcHZZcXV0NlE2S2ZBbEk5S1FRX3FMcFMyRzVHci12aGFEYVYtVzhMUk9FZWhDN0xWbjVpR0lIVzlTc0k5aUtyaXZ1RXh6T2tQOEV5WS040gGsAkFVX3lxTE5GMGU2NkJWdl82SWpfa2Vsa2laU0JaRHYtbWc4ZVFtWnBiUURzWHNHbUNrV1lMYmJvV29uUWxFSFE2ZVVsUDltV3ZBazlJckJxMzVKQkNiRV8wYVVRUmlDMVlTVS1LY21YS0dhREFXTGFXc2lFUnBDS3lZOG11LWc5Zm12U1MxM0Y5R1pzLXpXOVFVdzJnYjVFTDBEZTdPaFozMC1GYldUVjFRWFNHaEtPRl9LU0tWeDBwVXB2TUdSZ1U3blByVVNYZnZlQ2JIMEFwbUs2SlBOOEhSMkVlZ0NLQjJUSm5oV2ZRTGhPRm9SV3dMdnZQOEd3QWFUcGRBRExkV1pfVVBzZkJTMXliOHpaY1RKN09GcTByTGp1N096UXVuXzZzcXcxWnNHdg?oc=5",
+      "fuente": "El Tiempo",
+      "fecha": "2026-12-03T19:40:34.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez afirmó que mujeres llevaban amigas a fiestas de Gustavo Petro para que recibieran contratos: “Una crisis por drogas”",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYWFmT1NpQ1NhdHpTR0pQaWJibldjWEVVVHFRT0ZQREd1S0gzS2JQNFlwWnl6OEpqeUsxTEpCSUZYTm1DLWl3N0RZQjFXbWU3NEVOZWhfWnJiZXd5U3I1bXIxbkV1dm5WbnMxSHFGelZpRUVyM1ZqT1hRMERpQVBoeklyNzBEMnFFSmIzMjhhTzB4U3ZMdzFJdHExb1BTMWpDS3RVaV8xaXV4RF9ycUc0MzBienF4cXFjQmd2Rm95LXNydDl6Tm11X3RkazVBXzBmRW82N3F2eDEyYmFUcG9qVVBPYVBXUkw0a2FEdlNoZlpKTHotZUxPUlhTREd5UC1uQ2fSAZwCQVVfeXFMTTMwYzZPQklRaVBDUjgyOWhMSDk2OVRzN29WT0ZDTFpfYkhNUEZETFVUSUc5RC1kTlpPR0NDSTUtRTJVd2xXZTBnOWp5SEJvbmN0Z0ZkdG51M2N3Zjk3em1fbG9QbVREZEpQX3F0VUd4R0FqMmZMT2h4YmFLanMyVVZobFZ3R3luWWt1SE5vMWJybFhrNDBwcFVyOVhTZjg1S2JYcGc3T3lHZ2VyVDZUNU92VGNmalRQblJBcHN1S1haeDJvOF90VjZ2MHNNZWo0VmxEc0dkM2NLX056UGVpel81MmdfZzgyWS1BQVkyNEstblRMX3I3ZDZNNWFtbmVoUVd6WUx0cmFJTExBRmloWEhmemRHVVJkZk9qSkI?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T19:27:00.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez reveló cómo conoció a Gustavo Petro y cuándo fue la última vez que lo vio en persona: “No me podría haber enamorado de un hombre como él”",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMjR5MzNfeWFZNklFaGdtTzBiZjUxQUpEVl9sdFJJU0NvWDlWMlhEUHVLN3NpVDVlUHBiRWpvR1RJN1gyVU05WHkwYXg3SFFqUUh6X3pvWm1vdHVPY3BmZVYwb1BvSG9WV3FzSGoxWThpSTF6NnBpc1ozb0g5dG0ydWVjZWxtTm1MWmdDdi1XNmo2TWlTdDFjWFg5LVA2NDg5TWk4VkNIVm42OHlNT3RNTmw1NU9OcTV2bU5qazhMYVJyX1lhYlVuUU83NlllOEdNTlhUbkN2OWhuUmlrLWNoXzJka2M2M1ZvZ1RvMEdnQkRpdzNHNnBRVFlrSUhYVVZRR0hsQmtxMDRsTEUtUkR5QWZjT2dNRWl5dk9ZU1hB0gG4AkFVX3lxTFBZTWxWc1EtSFhZQ0drdVJIRk5Rd1AzWlVabDJ0ek9STFlNaEJRbi1SN0M2YlVlRkVIblRhNFE3NWkzWEpMREFib3BoUHRqYzFTMjViSzkyb1R1WFBpVXpkaU9xZEhsaHpBdHluLURJV3l4ekw4THA4QThzRzZCVm5PUW1DY3hOZFJyUTNGSG5OS0NabFFxZWhKNjNlakNtWko3Wm1FTHpHX2xpcTlTR1NnM3BNeVRKM19YaFJ3aDE4MkZtNDJJRy1SODU0d1dVci1yRFNqX2xWbTdfcVRTdGxVQ3VYZVNVQVJmZnkxQUZCd2dQcVVTd0pHTDF1VU5SZVBPdG9ibWJmYzEzVGpQUnA1N1RvRF9VdTVRcm5NRy1ydVVUQVlHemZ5QnBqMjFWUDgzSG9heE9LSQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T19:20:00.000Z"
+    },
+    {
+      "titulo": "“A mi me daba contratos para relaciones sexuales y para mantenerme callada”: Deicy Jiménez le responde a Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdEw5TmV0RHh1SkJkXzdfamdPcjFueUNTZ1RGbDktYlAxTzJfTmxROUJqdGg3WnkzZ2tPcmZjc21XUGRYTW43cWFwRTFGYUI2REczRG03eUF5anVrNnNGamlQazVEWDh4eE1Ba2NmemVjSlJITi13QjVvYnpfTWxIOXlaR2JjeWRvcm05NVBvMUZVb1hJS2Q0UndmdExEQW02RXFaYm4yeWFBX2EzclNLaHZESHRaUFF3R0JFVHNoQTV2dDZybTdvNW9sYzdYS1BiR1I3T3hfSUxCMXhweV84a3hzZWRuZk54bEctX0tLdFJOWWtoZUIxaVZUYTFCSVU?oc=5",
+      "fuente": "hoy diario del magdalena",
+      "fecha": "2026-12-03T19:10:00.000Z"
+    },
+    {
+      "titulo": "Petro respondió a Carlos Ríos por caso de “sexocontratos” y anunció denuncia penal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSE1YTGV4T1c3bUNCR1kxWFNMT0JIaEtsclN3X0JKaThCZ1ppX0FwM0pTdXVkUGpSWDMyQ1hfSnJvamF2MGtrX1pMckxvSG1pNUdUZEt5UGs1X09MdHhzZzRyendrdVNiUmgyV1I1cWRJZXRyTlBkYVJFVGpoTzR2SVhxUnpWRHcyS2toN1dzZ3N4T0JTNjM3ZXlKdTPSAZwBQVVfeXFMTWVMSnNRZ3hzbU1ERGc4eVZ1ZTRnVmlQN2dIOWplVEVXR21ucGl4dUh2V1lKOFBNbjk2U0R1ZHZNYng2STRjWWxSdTE3SUthaF9XaE10NHF3eG1IMEhRdTkwdnJzSUk5MTBXX1NzV18zYXRTMUo0aUU0RmVCNVVQMTJJMkowZjgxbzBRX21lWE9rbkxmdnNrWmxKaUJi?oc=5",
+      "fuente": "La FM",
+      "fecha": "2026-12-03T19:08:55.000Z"
+    },
+    {
+      "titulo": "Petro daba contratos para mantenerme callada: Deicy Jiménez",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEt0b2J2R2JaTnJmNzA5YmM1NlRJbWtfN0pOSkpVdGd1TjJCaEEyVFJoT2ZEUnBnMmJIampiZGloVG1icUQ0N2d1X2FiM0Z0eXJ1cVhaLU1POXFkd1hDRmNsRHBpSHRtZjQ0QlVGN0dYUE95WVM5eFlvUWZPYVV3Z01qcUFhTGhTUFFrWGFiVHRkWm91bHAxbkptb3Vzdw?oc=5",
+      "fuente": "El Nuevo Siglo",
+      "fecha": "2026-12-03T18:49:26.000Z"
+    },
+    {
+      "titulo": "Gustavo Petro respondió a las nuevas revelaciones de Deicy Jiménez sobre los ‘sexocontratos’: “Nunca me he callado ni quiero que nadie se calle”",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbkZxOVBVR1I5Mk5UekhNYl9KOEpfR2hjX2x3S1N1dkNtY09sZWZfeWVzVmxrbEZ3QW1jWGhFd3ppWHNXY1Z2ZEprNjM4Vm9kcjFVQnlycU9xOHQyTkNXclMweTFXaVc5czhPWGNhOTU1Uzg0NGlUN1B3cDZBV1dHMEdmNk5vMkV5clZVYjExdklTSU9pUERxTGhaYU1HZy1nLVZTdC1uOFk0c3ZPR1hwYWVCUzRQc05reU1DR2pxa3dBQ2RtU2RyMWpBR09BOU0xN2hTMEdidEJxcHVYNm9qcUd2R3dLMEc3MFg1dEd4aDFrWFRiSTVCNUJfLW9XQVhrVzZ0M2FYMGpPUnUzeDVGM29n0gGsAkFVX3lxTE5tU1p5bEJkSjhsQ0RLRjBjaWZGNnRfOXVCSU9NUy12YldkbEdYQ3c4ZWoxeTNRMkpmMXJtaEZQZ3QzNnNYeW9nT3IyN1hZM3lHNHVNMEdmaF9FZUktbU0wZER6SW15UmI4cnRtNG1uVnBKbmNQR1JWUUtTVF84eEtBZjJEelFYU3lKUG91NUY0TkR1Z3JRR04yVUhOVHdwUDI0eEJ4VDc1Nk9XQm8xdDFfMU1ydVJ1OGg4UURwVmcyWFhMNjNvZHhxa3BudHVvc1RCSF8zc25IbV9OZWp0dkg2NXBGLVVMRWlQNWxYT1FkRWxMMkxWM21IOVQ5TGx0c0tRQXVJcFZQdk8tZ3pkR1lfZ05FN2s4ckpfUk9YYndILXVwcW13QnQ3QWY5VQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T18:48:00.000Z"
+    },
+    {
+      "titulo": "“Era más lo que se drogaba de lo que gobernaba”: explosiva entrevista de Deicy Jiménez sobre Petro",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbkZZdEFBOHRzVEE3MmZkMGFXM21uS1I3bmNJbmRxdFl4SjFaNWg4TWhzLVUtaDRlajhITEt2dndYV3VIWUg2UnI0ZWFjZFN4cWpoZXRQblNqUHdTbXpoajJLRm1Yd2N6QjBxTWhCN0VWUm1Ha2xLcUZwMVR6X0MtcDVHUXozaDMzQ0lRb1lYakNmWXlPVm5yY0dtRdIBmwFBVV95cUxPaFhROGRnNmNsZ2JRM1NKZlNqMDMtY3pBU0FnQTh1OXhpcVUtaHprN3o3TDhDZ0ZHbng0ZnNKZ3JfVjZPWTQ2SWE1RmRBVHBsZ01CQUJPWFpqV25WVF9ielVHWEpET2VKVlFWZmhLUHpUQVdfQVRqb0lWTWY3NXZjclBnYjZXMXppNHQ3bEdNN1hiMnBJZGdKSnhpMA?oc=5",
+      "fuente": "Noticias RCN",
+      "fecha": "2026-12-03T18:44:58.000Z"
+    },
+    {
+      "titulo": "Petro responde a Deicy Jiménez tras entrevista en La FM: “Nunca me he callado ni quiero que nadie se calle”",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTJ0UTNMb09kbXlhTmlDeTNpRDZONDJqX21JSzA4YWtSV3VwcmVUa1hTUUxwMWI3VUNOWmo0NkFZSkFEdEo3NURRUkNuZ1U0LXhWTDdSbkxvRENTdWpOa0hzT0d6QTM0Zkc0UjBBa21hQ0hfaDBIX0ZXZ2pMYmxtTzB0OWxMYy1oWDRkR19qVkV4OFFac0lJdWdMdVl2Szh5c085dNIBpAFBVV95cUxQaXVPX1ZKbm50em1WV0JWeE1BRGdWb25Pa2JyNXpGV1gxcFBldGxRUmI3bUFpT0VVdGs2eE4zZDJFQkJzMnpjQ1BrXzUyclpXc0VkM3FneUxIbzAtTkdhc2lQOHp2NnRjS01LVmY5a1BCajFnTlUyVllQNXFucHZQV3BYaGFKREJ4WG9TSXJNSHdfb3BOeVREaFpjc2pMQ09YRHF1Qg?oc=5",
+      "fuente": "La FM",
+      "fecha": "2026-12-03T18:43:41.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez aseguró que ha recibido amenazas tras denunciar los presuntos ‘sexocontratos’ en el Gobierno Petro: “Hay mucha información que evidencia las drogas, las conversaciones, todo”",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNY2docWswRWtUT0RTcGUtUURJZG5EWnZnNEpxYmdnckdOQmNsT0NFdzNPdEM2NUx3cl9BUUdCRXJpSXhuZUUzTGlvb0ZGSVduNFhRVHlfN2dGU0gybTVRT2QwQ0NuOE8wajJCODVrUUVrU09IX3k1S2RHVFNlMHA4a0VIcjhRZXh1aGM4T0taRXhhU1Y0aUlheTJhU1h4eVVrMmtMelBDY3VUNHRsVm5UMGc3TlJINVdnSm1tZWxwQmxIcFVUZHNiam85MkdndFdEYTZRc2haN3BNYnBJa1EyMVBhVkpCNkMybkVnYndWV1BhWW1FWGRXX01sRnpvV0lVNnpWWU5CZmdjRFRWSWxTY09EbVpuSGNldGdIamJ5NVN2OUtYQTJwOElMRnB1cm9TZUVUN3h2MmtpUmQtLWhGQUFRUGJ5VHE0d3fSAeQCQVVfeXFMT2hJR3ZIcDJ5bDRqZnp3QVNldXQ0TVpydTRYcDYwYW12enZONG9xX0NPU3FsU2dDamVwTDNROXloWk9HRDMzNlJ0ckFHck5MZ3ROb28wSVBsUl9NM1FFYVJOVUVtNHdramcxblRlek05bS12Vm9ENlpwd1RtS19TaTJma1NueVdZQ0FpSU5yV3lKUko3MzRtU01UZU9obGFtOWxLY0tIVlBKblBwYlNWQkpYOXNIUFg1eTNFekRRWWNFTy1GYnNjYWFUNGJWNzUtcmR1YWJMT0ZJX1ZlTjl1TWEyWTVYT2VFd2c1QWZQTFNDNHhfZmo3ZGlucVlPOGMzeWpQUTdHTWhRQm5ieVZuR1dxdnJwT0FaWlU3MkhNTV9uVjhNODZWMHNibTdHa1VRaUl2Z1Y2S0FuYWo1aW9RRkl0bElKZElrcU9Yd1V1RnBfSzVxQW5BbTY0THN6M29CUVFzUEw?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T18:42:00.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez se refirió a la vinculación de Laura Sarabia y Armando Benedetti en el escándalo de los ‘sexocontratos’ de Gustavo Petro: “Ha sido cómplice”",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQelhiR2lLVGpsY0Qzem1mZ1VMNmZYRm1sSEFvTWRCNndxc1d5OVVvVTctRDdGQTZES19pMndlOGgwMmtZUnZGMXpPS1ZEbVVzc3hGaVVIVjQwWGJ6MVcwTUJJMXI5V3Z4NlpZd2plSXlwNVVzbXNHdVdaYkZlN3E2WUpfYnlieWl5dWdiblR5ZTBEcHRhLXpibWFyQU5uWUNCWVc4VVo3cGkzY0ZJOG95LTZqdzJxRWlwODliNzlxNTU1d1Z1SFNPSElEamtvcExqbjgteUxCWUZtdDZsMWxNVGMwRHpvZjQtY3JwZlhsbDZ5dXdCN2dXZzJDQmxKUnlhYXZzOGd1UnNaYnpvYmtwOXVqNmJVZ29IN2RaTm9lZ03SAbsCQVVfeXFMUGpVSTZ3b2ZjTUppRXltck55NlQ4Vk12WDJDNDZyRFY5aXJpRkNMZjZ4S01vbFU3TGxzS3NvWmY2eUJiLUVHdHN3UHdRT04xMklWWmF6VXd4Yy1JLTVlSjBnUzJTOXNlVzloUHc1VlpqclpZM2dPV0o4LXFLTzdlaVd3SW9kUXBIb3FweTZqYUV0bW9TV1A2dE1FUkp6akVFNDlpUzZ5N0JNT1ZoXy1Tc2xfR25PRGFkYWJwQUhESnRiYjRGWDM1UmFPWnlDRFNvb1I0Mjh3bHUzYTMxelh2Tk9leWtRYVVDZGo0WmpET25pOVQwVzJTbVA5NXo2TmVNU0pCX3k1OTdNSGZsWVRRaUxFTDR3aFJWNVZ6T0I3V2cwMk42RkNucFEwTjc2aDJoZ0lOMldJT0dCUGRJ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T18:38:58.000Z"
+    },
+    {
+      "titulo": "“Jessica era de las que conseguía lo que Petro necesitara, incluso mujeres”: Deicy Jiménez revela nuevos detalles de los “sexocontratos” | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWjZDTFBYd2duejlUbzBfSTBPTTEzMGRrUTMzMnZuY1NoazFrZWhyMkl1ZUtKUHRtZ3FBajY0MS1uY09yVFR5OVpjV1EzSnRYSUgtTWZfcTJwcktkWjRwYkJDUTFLYXFJTEVyV2N6bTBxdEhNT0NXMjlHUl8xWUp3ZW1ER3c3NDNzLTQyVnY1a0hoeGNENXppQTZ1YXNYLUUtMXJ6SlRhTGc3d0dMVUZPSUxyUzBtVFBwdGRGOXRaRHRQa2pGdHhKR2ZqSWtPLWFjSGdlZm5qbTliZ1l5UDdpSFRVMXJSZG05SDd3ZHpBcTnSAfYBQVVfeXFMT0NOcVh4LXVrYXB4TV9TSUZxU2FOVlBRZEZjc1RRaS1SbUVIVXJlNFUzbE5DRG9oc2NjY2R6aTZKX2VUemQ3aHNaaHV6WUpqck5EcEZpN1dkVW9OalB4NWRBdFFySnU3anU2WDVMcjh5ZDlZRVhIRk1CZFB6Y1RDWnBjNWZ4U3lablhMbjZiTDJtSWJNVUJGZ2V3RGJmTVY3XzBfTHBxRUdTbzN1Si1SNXBoa2RXajFKbHlHVHBpZlkybnkxU056bnhfaE9pWWZQVlRrNDgxM1NHTzVMdlNTZ2MzWmk2empHa0xHSVVPUHhjVVN6dkx3?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-03T18:33:02.000Z"
+    },
+    {
+      "titulo": "Ni Juliana Guerrero lo esperaba: Deicy Jiménez deja fría a Colombia con nuevas declaraciones sobre polémicos contratos de Petro",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeFNfQ0JGenhmQTBXSUN5d08wcEZORDgtYlJBLVg4UHhrbzZBRnlyTlJ5bXJ0RWJ5TGxyT2djVGpOUDJnZmJYUldzWWFEMVNwYU1UakxqejRGWVVrRkxYaC1OMms5WXMwZ3pmcGNScy1YOHZqTjFjc0xUZXhZdGR5dnhSYmlONnV0dnYtdlVycmpQd0xKaksydHNiLVBraUMzQU9mWXhWSnZNZm8wUFQ3SjdrcXVHTFBkbG9iXzNtSDFvbWF3cnNSNzNBZEZBbERwa1c0UXZ3dDM2UDdyR1VUS1ZUZFpiSVZ4c3E3cDJNNWNjSmdCTW0tNUJ4ai13OHRBOGphdHNMZw?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-03T18:21:58.000Z"
+    },
+    {
+      "titulo": "Armando Benedetti negó conocer a Deicy Jiménez y respondió a sus señalamientos por los sexocontratos",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUEoxZGxkZXotaEZObEJoMTZnMngxODRtN0l6WVV3QmgyblZpd0ZUUjZURHh2SzVuN2lRNmpxMVFKempNb2x0dDd2X2hrS19zVlJsQlFJVjYzRmNTVmVBUWx5UkloNWJ2bXlacTVuZzVEWFU2S2QtUHhJMmZLLU4zR3l0d0NsbFFKZGNxdWs2MU9CR292MVhkVVNEU1RoU3J3ekFheWpjUkFHZFlNVEZ0TFdnOTZMMHJCUy1Jc2NyZ2MwRU1OcUMzek1iaHUtWktl0gHkAUFVX3lxTE9mQUxBNUxzUmdfWkptaHdsM2dCZ0dIZWVzandNNTlXYy1pN0IzaEtDTklnazd3UlVMZUNVMU9RV01qWGlweFdTeFBLY2ZRQ1ltOUt4bXJqNURXXzVvdkdER1RtemNVMk9DMDRiUFhKdVB6eWJEUDhUUHFsMlBETHpOZ2Nxbzg1UW5XYUpBb1lXRkxwUUdWeExEaXZYSHdjbW9uSFYxYURZbVdVS3FnTWdqenZ0UUY2X0UxWktxeDNVdUM1NjNaS0pjTE1reVM3REdIMzQ1UGh3ZVowRW9fY2JVRkJ0RA?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T18:07:50.000Z"
+    },
+    {
+      "titulo": "\"Varón varón no es\": Deicy Jiménez puso en jaque a Petro con nueva revelación",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHF6T0h2QzBON2tJcldzZkJxampsQ1FjZVNQMnEzSmZMMWhHUjJISDNjVmtUT00yQXE1d2FoWEJtRHpoUEZVUDFYZEhQSWdpSjFtMG11S001WDkxTGMyNk5vWlNrYjAwd1AwdVhqQ052ek1Jb0gyVjN1eUtpWVRFZDQ1VEZ4VzRfNDZmczJFYlhHMFhKU3VpYXpreTE0S3hFcWpCaXE4RFZ3UdIBrwFBVV95cUxNRVpYX3JqRTRCWnptUVcwd3R5SG1HSUFBSDhjZVc2ZG43VEx4c2FDVUVnOG1YcGtna1pEcFdiWUJVblE2b1RnUTFlZGVZTWNPY2hYWFUyWTFKSmNtZGY0QWc2RnJ1Q2VEX3pOVVVhaEd3MGRFQmYxb1VJaWxWX3QxVTB0NU1qNkE3QWVJOFNLNXRfZE1CaDQ1MGRlYTFDcVEtZHAwcG5wcTRJVGFkMnhF?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T18:05:21.000Z"
+    },
+    {
+      "titulo": "¿Petro ha buscado a Deicy Jiménez luego del escándalo con mujeres y contratos?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnh1cFZSNVdmVjNXMm9JU1hFYW1ZTkZ3TXZVMEtlcm9PYnVXU0NocTVJV04yWGRGSWJhaTIxTUM3VDBZUEZtY2JDdnE1S2gwdWlrZDZ6NktEeWRBTjAwRmVUUlIzQW5CVHhpRVJmR1dpc1VJdkppY2tXeW9BeEFqdkxaem9OR3dYYVJFUW93Y0xuR1JEWlZpa3FSSG10UVNkcXN6a3BTNk03QjA?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T17:47:51.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez reveló algunos nombres de quiénes conocían presuntos encuentros de Petro con mujeres",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSG01dkpYVnB2ZV9nU0hSNzJFbHM3Vm1fbGFMeUJzNUVRMUc4Wk9zNjBpcUtzbXFNMVBiUXBMTXpDZS0tUGRlOXV3V3hLSkhXR0ZHTDYwUWtSTy1KcVJaQk9aNDFXOUJ2cUxfZkptV1pLdS1IemxzNThXX09rWnd0LUQtN3NNeXF5WS1IWFR0QkxHRkhwaUJVbHRTZHVxVFJtRnN4NlM0a1gxY2V3RGVkcmtRTV9jMGd6cmdIdlVmMER0Z2JyZUNkNVdUV3I1d9IB4gFBVV95cUxPRUxjZ0JtQUtRNEpnRkhDU0RMdHNjT1Y2c0VKVVFtNUgxZjBHdDhvNlFnVjJTcHFhMTZEQ0pfZlVEeTdpMjMtU1NsOFhrTy1pSHNhU05sYWVyamozNXJOMnQ4UGsxYlY0anpmd1lxdVFGQUc4Ykstd3ZvQXItc0ROaGlnWUJDUjhNX2JsbWIxaDdQVnNZVjFvSFJaQjV6bHZHODRMeVZ3bjhNN19rLXVSOXdoWWl5VVlIMk9wVkFsNUdyYjZ6QmVjZmNyMnRxU2JoaVF0RTBsRXJkemx4OUphZnZ3?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:45:47.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez aseguró que expresidente Gustavo Petro “ya atacó” a su familia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbnAwQXFEdFA4OFl5ZWZ2RzVpNWNIUHA1TlVPbG5QM004YTBvVnMxRmpTNThucDRkTW55eDFfNG5UekdLX1ppV1d4cGJiaXBma2VFcEtmaDNlRDdPQnpRNGNGN0JmSTMwSVN2LXVrbW9jd2k0M014N3RGUDgxZUdKU3RpMFp1b1dBSURacVAwNmg3RkFMdXItS0VaTjZ0VVBvaGM0Qkc3Q2VSWk9QUnfSAcIBQVVfeXFMUGttaThMTkhNME9ZNWZuc2VJaWt4OXBkUEU3S2VQR0JIVmh6Z2dFakRYSEl1dzdRY3RCRGJuZlRjZ1NDV2NqX29UUWU2TkdxU3FvRkNyUnV0ekhMY2ZBOFZ5UmktU1hfSENSZG83Y182VUxMYndhS1Z3ZnRaSll4SXBjSV9zTU5KTWYtRlYyUlVfS0Y3U1hMSDRMZk52ODFKTVBQTWlIbC1ScHM2Mk50d1Y0VGg3dW03cC03T0ZxaVFoWmc?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:43:41.000Z"
+    },
+    {
+      "titulo": "\"Él ve demonios\": Deicy Jiménez da detalles sobre Petro y su supuesto consumo de drogas",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDRXdmRySUdfbEFfc2Nhb2s0Z0ZfUllheVdYS3BNTF9tVk5IYTJPNzNPaHF6VGtnU0tCaGhNWThEWGNwemNlOE16LXJ2SHpjaGdBajlpQlZFYzBwZlk4bmdOWmdyNWk1WmpGNmYzZU4yZjF1MXg5NVZNUWcxdHc1WWloSFU0T0NoOU1RejNDcTRQNEJaaWtYNHhkMlhzdjhnR3UyRkZfMW11SzNwYUxFLdIBtgFBVV95cUxPQW1hRHlRalZJeWhWODhnVlJMR0dwVm9LNHB6N2pxUWlMZGtRRjc3VnFEc19mU0RMMnM0OGxtd181U1JISU5sWlpNbnZndlZjaV9xSnpkdkVPSGIzN0ZEblBXT1hUTXFaNURJWlc0cDRWSFVnVUp0amtzMTEyd1plLVFFS0xCT3k0NVJLdVlBc2pKMUZkd2JkaV9mS01tUTU4M1R1Y05ua1lyYXhsU3JaMTJwc2gwZw?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T17:42:56.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez reveló que en Casa de Nariño solo se reunió con Carlos Ríos y el coronel (r) Muriel",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZmlIU2NZSDNvOU9DbEJQaVlGZWRLUXVTbzQyeHAwYl9kMTUtQzdFWmF2VllpZ1Z3X0tJajhkaXJXVkhOWDYtd3NkVlJlLUo2M0NhckVDNGlDYlNXWW1oY2xBN2YzdGlTZGs1WXdkQWh1cllnN2tHZVg4Y0hVNlpBWTREMkJZeEdtQ1dUd3oxUWV1YnBCWG9lSlNNa0ozYXdWTFNETkMyYl9Objg4bnVRUlRydXFPUmhnX1JidGF4a3RsczRqdTRNX1BR0gHeAUFVX3lxTE1LTlRKaFcxbmx0TlJtSHhGSkdaeEtCUEVDb29IdGROd1U0XzQ3Y0lzeVlFVkJ2U1NPMW1BdVBiVVJINzl1anpPcm9Nd3BXR0NwNHVVeHZpVjZpY0k1TERka3BxallZa2NPZXZzRnpyM2lBS3RjS0V0Ql9pZTl6clBxNVVJTnhKcDRwaXlMODdCTFZESFFuSjBlMHdHanNzSzNOMEh6NlplcXpnbElFemVhM1dwdFhqLTJQVHBOME5uVlZDaG84ZEJNS1hFU1h3Tm5XRjh0T1hIaGNiQWVrZw?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:41:38.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez revela dato inédito de Petro en lío con mujeres: “Es un patrón que él usa: jovencitas”",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmc4QUFuUXBRUC1hM2FoVUM3NTdMTlQ0Y2k2cDVfWmJpLXR4NG9qMHRCWGoxbF9PYWFCQUpPdzl3aEdrRi1kRWZqVi1vLURaS01vUEtSSEdYeDRvTEZIb0RCSU5nT1oyQmhvUmtGX0RzR2R5NUhRVm90SDZLd2RobDFsYnNBVjQ5QzZzTVVEbnZWNG9yVF94UG5KcnEwbnZ5Mk5CTFhyQ0NfREE3UWNWc9IBtgFBVV95cUxOcmVuX2xzdG9jRm5uSnJHQVZaU2c3SHduTFBxanE5d1hiaFNsbkE3dnJpS0twNE9qTGJvaDNzdG5oQnNkRmR5R1AxWHBaQlBUSXhnQ1FwOWU4NUVhY2k1TWZXejMwbUU0S3NKSlJWYndXNUNyNktPZTRoaThWaVpwc214ajV6NzhrdjZhdzdseWJvQVZ1TU9SeUxkQ1VoMGNDQnBnTDUyeXVFYnBURU9nWTQtWDI4UQ?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T17:41:37.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez denunció presuntas presiones y ataques contra su familia: “Petro ha buscado atacarme de todas las formas”",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR1M2Q251QnNnamVsdjN5MC1ock5keVlLTWw0elgxeXhpTklhMGEwcnctQ3lncTJ4RjFfQkhGRWRERUxDRHF3dHdxQ2lQcUhCbXhQd0pseEp3M2VnZko5N3FLWm9SUUV4QmpwUlJnLWVwUmtBazE4ek14VXF6bVlWLWNvUmlLbDlGb3VkVnBFWEJzdnRMNE1fS0Fxb0dHX1JBbVVfVlh1UzU1VUdoXzQyYzZlcDFxNGxHQVNfWTYzZGxFQ1BWMlVZa0FyT3FRdEtScTE4YUYtWF8tb2lVZm1TUmphbUo?oc=5",
+      "fuente": "IFM Noticias",
+      "fecha": "2026-12-03T17:40:37.000Z"
+    },
+    {
+      "titulo": "“No me podría haber enamorado de un hombre como él”: Deicy Jiménez sobre Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnR5TFJtV0h6NzVlMlFUdnZPeW12cDRNYkdzZmloM3NWT19lTzUzS0dianNHZjFCLUpOSkQwUkpuM1laN09QdEpKd2pTaEExaURFQlUtWVI1VnhYTkNTbmVFM29yeE1HamtveE4yX2NnWDBFUmNuRTZsalRHUXBUUUllNUNrY05BRWhjREhjNmVqbmM2RGQ3MThZV3pJZU51a2hxeEQ2a3pneHdhTTZWREdKZldxTklPTlE?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:38:05.000Z"
+    },
+    {
+      "titulo": "“¡No se meta con mi familia!”: Deicy Jiménez le lanzó advertencia a Petro, en medio de escándalo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOVBaMmd1WU4xa05KSm9QazZtOW1tSmxuT2RkTk0zdWlPQS1OV0RvYXRMV1lzeVA0UHdDemF4VkNxdGFCb3FGTTJaNXlWblRjWVM4QktrTkdqa3Q4MEZQcGpiZlVRSWhnMml4SjJGZVBnRDAwSllkQTFBMEI4Sm5WNmd3VE9maEQ4TEo0dTdZYmVTUml2bU9SS3NNcHl2ODN0bktaOXRvLS03ZGQ3UzBR0gG0AUFVX3lxTFBxT0p6U0JTOElubG1aSFFhazZCQWc1eW16eXRycEkwd04xa0pFQnRoRm9EVGladmcxUWIwdm9lVktTSU1NVlkzcGNGOHBObmdZSzNNdDZMTTR0TzMzbEpNOWVTR3YxXzlqc0F4WmFnOTBYSEg3eHI4NUdnMlBNZmRLQ0VwQzFUdUg1UHlnWnAxeGU2d0pGYl9xVVAweE4wZVF0OEdieTdxWEo3NUN5dkZqY0Zyag?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T17:32:08.000Z"
+    },
+    {
+      "titulo": "“Ese es cómplice también”: Deicy Jiménez revela quiénes sabían de su relación con Petro",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1FsMFprNjl6RGhveGdjNDBQWDRKbl8zVVFCZjFxZVE5N0EzOFM2NUdsUGQwSjRYYm52MnI1emdxbDZWUWRCNkRnTG9XRDEzZmFuX3hmaG0tT2tibEJwcU9WZjRIZkVFdlo4WHdlREs3akZzaGR5Y2JqcVlMMXliQ2JpZmtTT3VkeDhTT0swMW1BS0N4Z2RCc2ZLcHByczNGZ1ltS0JmT0VrNE9ET0FuOTF2bmbSAboBQVVfeXFMTXhwc2JvN2puOXJaZ29GcUtiUGcxYTRQQVRIZnpNYjJ2WThWWlRTcFRuRVYwUXlUUUhvdy1BdVd1WGdLVkFfdzJidlN6X0YyN1VnUnhya0tGd1o4UngzV0NhVzV1cHlXUmZnWE5YeFNUakRnRlhiREtUbXdYSTdKLVhrcFV5RGhkSXM5ME90cFo3UE1tVW5tU3FhUm11QWdSR1VobDJtdHdBXzFscnlHNFJMczdoQTl1Zm9B?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T17:30:41.000Z"
+    },
+    {
+      "titulo": "“Si le llega a pasar algo a mi familia el único responsable es él”: Deicy Jiménez",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeER6UjJMSWZsMnRHS1JVV0pqYXl2Xy1HZzUtZ0FQYTlicjBOWGRCVDlmU1F0cGNzenBGM3RWNHVtTGp4bjE2dWxreTdBbldHaEpMMFRPX0Njd09WSkk3bk10Y1lOWHZLbFdBOUFDRHBjXzBpWmg0ZUhYZGY2b3BYRmtLbnB4VkhkbUFaQjc0X1dsWll0SFJiNEdJWEM5NzYwWkNCT2lnc1FBWWpkZE9meTJMSQ?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:27:30.000Z"
+    },
+    {
+      "titulo": "“Es un cómplice”: Deicy Jiménez aseguró que Armando Benedetti conocía sobre los sexocontratos",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOemp3eGE4T3l0dUtGZHNPRzg4VzdLZVdFT1BmUm9QUUZVN00tdjRUTWwyQ0RDWHBCdkZaX0RrSHpTY2ltaURWRjhYbURjM2RpLTRaWnEwR0IzWVdsbXhYWmZRYkRsbThHZWpRM1R0eXo0eTVYWWowT281UnQzX3UwZ1lZa2xKT3htbUNVUXNLbmVhWndYeVI4Q09wekdwRVlvMWY0SEZXaUp4NjVWbVZoQkd0OWNtWVI3dmEyZkd4TW11VGvSAdcBQVVfeXFMT1lvU0xZemFreFp4MDlROUF3RFZCN01FM0IyX1RNNURIUTJrRkZfSFR0c214Tm1GNG5lS3ZtOXFmakpZa1VoVVNMaGMwa3Q3TEk4SlFqNDVlMVJER1FpSDNOM1NBUkJYMjlzU1R6RG54WUp0bzZJcUhjcnZCaTJWSDZ3NGtxOUJlSFVTSEZmMk5helR6b0hReHVsRXNXSU13V0F5bWd3cURmaVE2UFVjZ2lILXNneXEtQmRyeW43SUk1YTQ0Y2Z6dXY4ZDdkdk5FOWc1dzhNdXc?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:23:08.000Z"
+    },
+    {
+      "titulo": "“Hay hombrecitos del Pacto Histórico que sabían todo”: Deicy Jiménez sobre los sexocontratos",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWFxTHUxbEFtd0RlOWdEVUZPVF9YRm5IWVF4eVB4Y0dCeWtBNzBzUGpuLXJpMWpCeFdxUklTby1ET1YxRGJvek5ZMkpHaHNBR1ZLS3RsNDNuR3ZQRC1BTFRrMG5OMVlkNHo5dFdsdFZPZEQ2dXFDb25nWU5UOHBNREhsVlBoMUFkYkYtbTNlS19OM2txWXpUQkRkejdOelVIWk1yeDI2Vl9taE5neHhDLXBaeHdhdzQ5R2ZyQUxFbnMyZw?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:22:41.000Z"
+    },
+    {
+      "titulo": "“No podía callar más”: Deicy Jiménez revela por qué sacó a la luz escándalo de Petro con mujeres",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa21DMFlvcVNmUDVTbURvWmpSNlR6V2FjMlJiSFZ5aVNhWFpWYzRoY2JZWmx4WkpOWk1CUzFOVmo1d1RoS2x5eFJZVW5Kd3Y0TWRaamhlNWNpeFZzNDQ1dGcwNEZMeG9ram94WVpNTzloNUE0MzRVVWdvV1Y4SFlIUndCV3R1Q0hKa0ZvYXRtUWJ1TGxsdGg0N0RDUm55bDcyZ0llMjV2Z0RTVXNiUlJSMzdmZ9IBuAFBVV95cUxOMHVacGwyZlFVWHZUNFJhLTBfU2JRdEJzWjhDbnpDQVBVMDg3OGtQRDAxeFJsZGJ0M0JEZ0tNaHhtNm9fMUpva1c5YnQxTUZXaVRxUHlGdjJVbFJSUFZTMnFkSU1GUHBSWWFUM1h0WmUwdU0ydmR2Xzg3V3RSN3BacTQwbm1TcDZDV1VIdE5XQ2I5UWpTVnlONlctelhjVlVSMzBZaWg5TDRtSTNwS2dzMnJLTm5iYUJ1?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T17:19:47.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez sobre relación de Jessica González con Petro: “ella le conseguía mujeres o droga”",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRS04V1lOMEdLbGRUOFVyaW1xRWRDZ2JpSU56VTliYTZtWi1mUk9ZeDJoZlhsbWNUYl9tYVBjT3lKV242eVlDN0QxazVzbVB5eGVqTldfeWdKekpnRG1QRDctUWY4amYzOU1PanRYaHY2Y3lFTVVUUERHS0FSaWFuQ1hRRjI0WVBSUzJlUmF3dW1HOERmeVRHSE1YUW9hQWI0X2IyWHN4VFpPcXBTRmt2QWIzaXpHS0l6U2Q2OWdNdG94XzZoQ0pN?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:18:48.000Z"
+    },
+    {
+      "titulo": "Petro estuvo a punto de tener una crisis por drogas en casa de una de las chicas: Deicy Jiménez",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc2d1Y1VqbEVTQUVjTjluOW1HT3VMOTdVSFdPYkdseHg4YXdZUXVuRlFPN09SUWxDNF9DRl9jNEJnS21KY1dhV3ZYdE5aeDk4VU5ic21vWmFZTFRNYURBUVhOaGtCU3YzOVF5eGNQRkVZSEhGVk9vZ0xHaDR3dGd5Ty1MRnpDU3VIVkc3VUZZQTctVzBKQ1JDZWltQVA3cHZpYUJaNDRjQlpIanpPT1lDQkgxdXlkV2kzT0o4a19iODZOaW5Ocl9wU9IB3AFBVV95cUxONUJGVDAxMG5NZVlkNkZVdC0zSWtCTWhUUTllNzJEZ05fZUF2TFNrWG5KSGNZSDZVZ2pScXR3VHM5SEU3bEdIeVJLWXZkTTdRMERWTldpcnhmX1BWajhkNTJfdWhmMDFvbGJiTS1za3d5eDJBT081b3VnYm5uTXlaQlk2dlM1d2FEcDdNQ3lPSVhSbE1oeWFZZElCbmdsbWo2WldrRkljWThHVGZJMmFqeVk4dTYwQWJiTkV2U2U4ZE00SUF6NXdEXy05OGdTWGd0S3dxMV9Hdi13eFVS?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:10:56.000Z"
+    },
+    {
+      "titulo": "Informe del DAPRE detalla presuntos contratos por $8.028 millones para 48 mujeres durante el gobierno Petro",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Cd3B0WHlGeXFZOFhqOXp4WXV1SGN4VnNCSDg4OFBFZk1pNzd1bWgzM0l3ZmVMZUh6LS10RV9iRFplNTFOUDNaN3VGTXJ3ZmlWUFhTbWV6YnBjX0ZVNERPc1MtUVpmR3RMNno1cGhScTgxQzVVemV3Uk5fT1BYX3c?oc=5",
+      "fuente": "RTVC Noticias",
+      "fecha": "2026-12-03T17:10:32.000Z"
+    },
+    {
+      "titulo": "¿Quiénes serían las mujeres del caso ‘mariposas amarillas’? Deicy Jiménez revela detalles",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGJOejNibTVnZjQ3d2JLM3Z3MXFkeTIxai1KVDMxV3h3cXF0azRkT1dWQVJZX2VYV2UxZVQwYmFZOTNsN2ttTXFqNy1Bb1NlUm5nU1E3MUhrTHhJR1h1bWc2Z045TVhPNTV2eEZSLU9LSUdqQTVtY29lMjloaXdPajhBWnZiejdZdmVoRENybHNMUEdpYURpa1YwZWZZWkYtY3JKdGpTX1VMTC05bTZYeTA1ODhwbzFsd2Rfeg?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T17:04:51.000Z"
+    },
+    {
+      "titulo": "Petro habla de ‘fetiches’ ajenos para negar nuevas pruebas de los ‘sexocontratos’ | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMGZSX2ZkNEw3TEJQTDBIU1huY2FIZ2JHQUtGaG5sMnFsdG1OM2labUVpb2Z1dllEUkFWSndxU2w0Q0pfQ0pJYlU0TDRHSnlvMmlZODFTaGNLRnRfcnpfa1FwXzFXeTJtRk13TkRITFRCRENPaTZCNENVOVdwbmVJVjVOeWhVNEloUzM4QWVFdTZ4QURRTXFxZkI2YXBudVg2YWJYVHpzYlNuRjZjRHYzbmdB0gG3AUFVX3lxTE4waG85enBSRVpNUmFKUkpHMnhhNzBDbUtKamp0UFNFMlZrTnppRzlvSWs4bXlHRXVoMzEwc0oyTnBTX3JVMU55ZW4yNDZjQ2xWRzBLcjQ4eGFadFZnZ0x5SDFrOGV4dk9vY3dUV0pIN3ZEdFBrMFBQOExoX29BZ2pLSGdwQW5ZQWtwTmZsTk5vVmpKTjFLR1dLcHgyNEZCVmRDWjZCT01Ga0FURGlERm1WWmducEtpcw?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-03T16:59:50.000Z"
+    },
+    {
+      "titulo": "Escándalo de los sexocontratos: Director del DAPRE denuncia que su familia ha sido perseguida e intimidada",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUUFjbThLZkZEd0k3QlJyd2paeU9fWUJwNGNCN19EdExlc3RoQ0Exc3l0SzEweGR5MmdKUnNVODg2YTZBTkxTZlFJMEt2UEMxNzJ6cnNkVXJ0c3daUzFRY081MFNyWEJSbXRkdC1aWmFNWFMxVU5TMmJ6RjQ4X2Y1YWs1Z3ZFdEJoTlQxQ1BGR0RNbFcxQmpVZk5Zd1ZISmhlU0tNZTZrUEJuZVRHdmxMUGsyMGp3MGZCNFl5ZE9SNUFMM1JpYWNFZdIByAFBVV95cUxPOHc4clUtQjM0eWpjQk03eC1ndHlwcWMzMURUQWtCdVZjNnBjVEhSNzFHTGhHUldGU015WXU5V2wxUDRHVEhfT1QyT1dkMngzVkgwM0N0MDdoeTluNFBiY1lZLW1GWllWN3oxT3dZT25BbjhGSjdlMUE5aGlnd0RqZ1dEUkhPZU9kTTJWR0hzWHU3V0NwV1ZsMFVSNVJSYWlCVExVc1ZnR0ZBcExpejV6N2FNU283dGo5LXhFcVBQbWRvczhQZU95VQ?oc=5",
+      "fuente": "La FM",
+      "fecha": "2026-12-03T16:58:50.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez reveló que último encuentro con Petro fue en 2023 en apartamento del centro de Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2JxRFVJNmVqVUdSdVdwLUVsbnY5ejZlem5laVlRTDZRQmxTam1NeXRfTEEtVk5OY2lwbG9JR2kxQlBMZmhaRVhITm9YV19QYkoyWWdpSEctTDZ2eGNUMTNtMnVxcGtHQ2pBbmxaWUNxZzItNGkyMEl4TG51Z3ZpRTdLYXJYeVh2SDh6ZFhzWXVlMm92ODYtQ3QwajdyMEF6N3VpUXBZUlN6VVdTdjdYbGw2cFRFMkdUaGFKQTdYNVU5ZXRzdGpNN1hWWkRGTlnSAeMBQVVfeXFMT2M0TldqZVhLOUZ4ZkgtV25UeW51Rk1ESVhMTzdvYUFhNnRwZkZKdEtfNWxjdjF4dEx1UXU5MXBLTEJQZkN2bFVja1RCbW1pRnVsell0OUtUM3VSQ2NDUHphLWREemZhTlNJd2dMbkQ3RTFHdTc0UC11NlU4aExHVUVXVTRqcGVDNTV4d0xVYXpFbndxcFU1S0FZLWt3alJCNTNtdFZ0bEJHNWRJLVFITmRybVZ5d25KY3BPaUdkNzdKYW1CMWNyTGo4M1NVS3lmUThvV1JDdVVoRHB3S28wY3BnalE?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T16:57:14.000Z"
+    },
+    {
+      "titulo": "PRIMICIA | Sexocontratos, drogas en Casa de Nariño y Petro: habla Deicy Jiménez en Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTENCaTZSSkozU0thSXFkMG1RSzVpMHJQUlR5aE52YWVONnZWX2hkdGFTbnlPTmpjU29FZVptYUNBREdYeG5obFZubWJZNm5zaVpWNGFmYXNmb05OdjI3MzV4TklUSEpFRW9UcktFSkM4N2dGZFY4T29GTXNDdnFMeTFleHhEM1E0X1Q5SkF4ZWZUdm1hQWlxNUtjZEMtMnV2dlE1ZnhWalFvdDYyVlZj0gHDAUFVX3lxTE1NQW9CQWQxd3h6cGxuVlY0dFQ2UkZfTElNX3BqUmpPMmFuMTV6TnlleGJ5dVJMSmVnOFhIbFAzdzg5RWJ4VFZZZ2c2Vjg4SERxR0cweGx6MmdzUHgtVWpoSDhfWUVhbTVCWWsyazRQcEhOVnRCenhkVEZRWEVBNldCTmp4TGlQekx6VnRoZUVLR3JZbzJzWk0wOWN2S1FnVUNFcGFDSlpQdDVCRmNTUUhuSC1Kc2xCVkRHWEh6c0Z2NTRJZw?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-03T16:50:22.000Z"
+    },
+    {
+      "titulo": "Carlos Ríos amplió los señalamientos sobre el escándalo de las 48 mujeres en el Gobierno Petro",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQODZaNENfT09TUlJZNE5OLW5adDdMQ01zUVhVaENJOXl2N3g3VFFmamxvZFFFWnBXZnRMVE1LcXlOQ2d2YlA5TV9UcFdXTzhMbXlQVmpMX3ZyZURGc2xwdFh5ME1CdGZpd1hhc200UzJLQVVFS05XVzI3UlNrUzRhSUJaNjVubGlUbE1BLTFPM2x3ejlFT2x2azBJTkc3WFJRQmtTWlRxVTFqWjFzYWVfT1FSRXpmb2NTS19jWVIwX2lSTWpqTmYw?oc=5",
+      "fuente": "IFM Noticias",
+      "fecha": "2026-12-03T16:32:55.000Z"
+    },
+    {
+      "titulo": "Estas serían las siete plataformas de contenido sexual, incluyendo OnlyFans, que habría utilizado Gustavo Petro en el escándalo de los ‘sexocontratos’",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeFEzQ0pMMnJwSzZkTms5WkZkMkh5UkhHMnRZbWVmYnJzZ0M1aHhXZTU4VC1sTjY4cC1PR2hDM3hSQlhMM20zNU84UE1mQUNWZDdvVGJsMnlHcC1qZE1OTkhOREpmeXY5OGtReVJ4UGI3N2p6azA2ZEhpcC0tb3JDcWY0TG8wWUN4T0FBWG03T25yQlh6cTl3aUZ6dHhuMHhpeU5BMkIzOXFSZUVCdnBUNlFkNFB2ZVBMSUw5TVJ6UGM2RUlUQmZsc2NPYXZnUkp3Zmo3SlVzZGNERHp4bGhkMnc1UjRjYTVqX2dvSWM5WXN1d09mOHZhY2o3ejE4UjJkamJ3T0cwV3VvQ0lRMVdnWjVOaFNQb0dnWnFz0gG2AkFVX3lxTE5LRTd6d1FjcDNXWXc2MWd6OUJqS2I4MV9IUDZvYVVZaDhHM0ZubFJEbXJRS1dCcE1RZkJ6T3JWeWV2OHB6ZThCX3RMN0E4Ykc3cmdqaHEzSEdPemlBRU9TazZSTHFmcmVOZ3BYdlRHdkl0YS0tMS1jeE1GV19iS25rQXJOZXdTWFpjNjk0dDdQd1h1ZGhrbUZqZ1Y0VC1jcnljSGlldjNqeG1HakRPZVdSdVRobkdmYzRUbWZkZGlzbTYyNmtuOWZwSng0eElOcFI5WGtFZndHdXJHcXgwUzZJVEIzSk04NC1yZGljankzMUtyaVF0Q3hsY0JYUm9IMnc5N28zenpKdGk5MGdISFpxVVUwOHk3RU1kQkY1SVdxREJTUl9SbnhWNXhwY3loX0tDUDlOLXc?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-03T16:23:00.000Z"
+    },
+    {
+      "titulo": "Abelardo De La Espriella reaccionó al paquete de pruebas de los ‘sexocontratos’, escándalo que salpica a Petro",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSzQ0N3VZYURULXpwbS1rV3pvSUZ4TmxOOEpzbG56UXpTV3RDYmg2LXN0bGhOSkc4UFdJcGkybzBvQ3UyRWlFM2lqeTgwckR1S3ItWm8wZkJsTl9waEpUTXVBWngwbnVOaWZKMVhyT3V4THBJSlhzTE8wVDdxeHpIVnBWWldSNWVob0RYS3pWR0s1dzYtZ2lFbmppV3I1eVNRSzNTZFk2eWVCY25tbW45MG40Q1BhTFNJZ3h5aXVaeWFCTW9nMFNpTDVGanRHTFBLb3dzN2doZUppQnRGZzVGUlh3S3o2cjlhSFlkc9IB8gFBVV95cUxPZUVtNXN1SHJnbkdHRjJrNFpneHZYYlJ3d2JiWXpwNHBLSUVGdncwdXFPQUh6b0VxMWFib1FFM3ZOWTR4aXU2cm8xeWhZNU5NN1pFTVZnSGZxXzl1SjhMdWMwcW8zNzdQRUc3a2ZtaW45RllGZGYtaG1RcTFOLXVEZy1kQm5mTjVNRktkT05hZDBDbWJMRTlsai04OUdkUzhOVjUzWkZlZWR2TUljdFhKc2NNMkFRMWRNT0xvVkV1UEN2bUdpMkV0VFU4Tk5TbWVOZFpPU3dnbFotMWJfV3lKM2J4NnNVdG52anZGTWV4NW14UQ?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-03T16:14:51.000Z"
+    },
+    {
+      "titulo": "La reacción de María Fernanda Cabal tras revelaciones de Carlos Ríos sobre escándalo de los ‘sexocontratos’ durante gobierno Petro",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZ2ZzUS1ma2F3NTI0WkRuM2NkY0o5YkRHQXJtTzE2RE1iLUthTERoYl9heWVVUy1iNXBjTDkwbkRnMWc4bUZTNFJ5VjdnWlZmYkNlUWsyN3VCZXB3eTlza1RNcTRpWWJmdVlfV3NiVGtIVjV1bzM2QVRua0d3NFd2cmx3YkJ0ZUN2R2lzXzFLTndsV01mSUdKcjJGWW1mTkltN3NVUmZpUkxFSEZjQ1BISGdoUm16OEYtd01NTGh1dENCS0FtQ1NqRDFLUEFNTVRiSjVaS0sybjVPTGZOMW5TdmpTX3ZRMk9ZUUJXSmN0dG1Dc0V0eXVQMXJHaGFPYzEwNWtVNzZscHXSAY4CQVVfeXFMT1NHbTNScG82SXdteGc5UzktS0FpWU1oUVV5STV2OGxncHJ3Y1Q4djEwWTViZTFMVml4RWNNQzM0MHV5WVVyRlJBWmt6azRBRFA4bFRLWlVIX2stcVFCS2dyVzgtTTlpdVJGZ0JzUmNTQnhMU3gzTUNoQXkxZjNiVElpcUdSUFEyNFV4SmxWWk13S1BVOThCTVd4N1h5dTVhYURXbGZ0eTdmN2hJdjJPbkN1RHIzRjRubXNMdnY5alNsWGU1dHNEeE5sX2ZBUnQxdEs0WEpWXzR0aHJFVVNEbTJ1aWJDeDVlMC0yY3RoWURSVldfR3c5RXhmNnp5dWo3cVc1WC1teWVGbzhfdXJR?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-12-03T16:01:22.000Z"
+    },
     {
       "titulo": "Revelan viajes de 48 mujeres vinculadas a Petro: Dapre expone coincidencias con las giras presidenciales",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WcC1OREg4Q3BpaFFWYk9oRktydDJkek9KOFhER2lIc1lzb2xGOHdCWUpaOG11aWs3X3pN?oc=5",
       "fuente": "Howl.Link",
       "fecha": "2026-12-03T15:40:58.000Z"
+    },
+    {
+      "titulo": "‘Prepago barata’: Deicy Jiménez estalla contra Gustavo Petro por su reacción a video filtrado en el Dapre",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDIxZlRGTkpIQWZmeUZlekthcTdIZ2NRMm9OaVFJeW9waG1wbGJUVW53bmFkWHlCekROVlRuRHVSbUtzXzJKYjZuNHpZRFlxM1prSk00R0NwN2FDNUtnNWdselZWM0g5WU1BaW1XcVpnU3ZrUzJ1Qk1UY3ZGeGx3bTlGVEFqWWFkZmUwMl9MQnpDUzBWZXluVElyZXVrd3ZINS1OY0lHUXlDbUVVcFpXX2ROejZLck1oMEs4V1M0ZTV6dlZQcmRlcllzS1ctQjRkOFF0dXRZOVQzVkk4MlJremloWGxoSE0?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-03T15:35:32.000Z"
     },
     {
       "titulo": "Fiscalía tomó importante decisión en el proceso de las llamadas ‘mariposas amarillas’, que involucra al expresidente Petro con supuestos ‘sexocontratos’",
@@ -62,6 +494,12 @@
       "fecha": "2026-12-03T13:56:10.000Z"
     },
     {
+      "titulo": "Colombia: \"Sexocontratos\" del gobierno de Petro costaron US$2,4 millones al erario fiscal",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjBJRG5Ya3lCY3B1MklwUlhlQ2dKOG0wVjUxbENCQXhMVUdSQzlsOEdwWVo5Ym94cFV6bHBCWGs5NzlvWTJrVk1jcld0LXE4OGFib2g1SG1EMmZvNlRfb3d1YVZUVm9OX3kxUENIbHhXVmJKUS1xMV9hUHdBRDRWUjE3NmphS2o2eGl1eGszWnlHTURnc3Zvbm1EbWQ0UVNwdWEyQ0lHNDlRcWRsWE4ydA?oc=5",
+      "fuente": "Nuevo Poder",
+      "fecha": "2026-12-03T13:55:00.000Z"
+    },
+    {
       "titulo": "Lilo Chafardet responde en debate por los sexocontratos",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRXJWN0FEeW5pVnhJM01pY3B6RmQ5YVpVc3pnLXk5WFg1QmQ0UmwyWXNEWVJHWGtZaTRNLXpOODI3OGxRNEFWWVNYazlET3hZQmdsMnc5cV9wZ1B6eU1aSkN3SFZTa0NQVDJ6SmFpLXJ6WUQxdVlKVkRhR04xMzBrRnRhWE81M1VfVU9hTmNnRGF0ZlRtQ1d4QkoxTGU?oc=5",
       "fuente": "Diario del Sur",
@@ -78,6 +516,12 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX29XaVkyLVFabXRuWUtlZmo5dF9XSmNUUjNTLUpPVG5tbENEYnVFSXN5T2xWSWlUSDhDVmg1UmVfU2p1V0JOSkhucWhaQ24tR1Y1VDhQLVUzUUROWkZzaUFON3o5UUVPZklwSDZ3cjJBbnVqZU1VWHNXUXV5X0JNblZsdFlndGRZTDhfMzhBYk9kcmVidzlTWGZOWW1hNEZsdjJlNVdPbmI1aklxYTViWi11UGxvaTdfMWVmRXh5SzZRcGdfNkk2R2Q3ZTRPb1JQZTY5UzIzVEwtUkdjaW9wSUloTGkzMmtmalB5SA?oc=5",
       "fuente": "El Dínamo",
       "fecha": "2026-12-03T13:28:15.000Z"
+    },
+    {
+      "titulo": "Nuevas denuncias del Dapre y cruce con Deicy Jiménez avivan caso Sexocontratos",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmU3dXBPdlR3UGxGREpWbEdacjIzTmZrSk1pVVZ3aXlNUE9EaVJvZWM2b2tUbmd1TnJRUmw0bVhRc3pqUnJ1T1ZvbnRWdkRadjFpeHVRRVloWFl1SkVQMjUyZ3dPOERqRU9LNDNnZ0NYYVppdTl5RjFjYUNNNzZtYWxCZlVxWFU3RTQ0ZWxteDZGSmxjTnRHSDlaTUZNZ3FJUlJwV3dkV2lFeTJlMWtiNVRUT2dhWl9fRGdmanptQQ?oc=5",
+      "fuente": "cristalina cundinamarca",
+      "fecha": "2026-12-03T13:17:25.000Z"
     },
     {
       "titulo": "Escándalo ‘sexocontratos’: ¿Quién es el empresario que, según Petro, viajó con su hija a Caracas en el avión presidencial?",
@@ -242,6 +686,12 @@
       "fecha": "2026-12-03T01:48:23.000Z"
     },
     {
+      "titulo": "Las casas del Gobierno que, según director del Dapre, se habrían usado para fiestas con mujeres instrumentalizadas en administración de Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWDBaMEpnQlk1WjlHTGJDMzczaUc4LUhqUDZFc1NoajZETlREUDBLZUF6NFhNM2N2MFBpdkR6cDIzMGVucjh2Y19WSWZIZndncXZKOTdEWlhJdWtmbG42aDNyV3l3U3lJN1lmNkdQZXVLbzQtd3pmSWhoSngyeTN3Z05hY3oxeDlsQ3E3a1BKVVI3SXMxMVA1ekt1QnBjR2paQWE5XzhJQjB6UjlrM1FOM3J4YWNqTS1LaU1TSWFobGZHNmh1a3dpRE43OTRXdUVBdHhJdl80ekM0LVVKX0d6Y3gtQjhhd1NIZUlEOEJfNzRMeXZGdTc4WnRweGVreUZpVXBvNlY5RXJqZnpDdnMzNnJDRTl3YzFuRzdVaXZCeVJKTVnSAagCQVVfeXFMTTBydXNUWmFmWEVUa2hWempvZWV1NzluWTJub0s5QW5KWnJCNmI2X2xXdTB5d1gzaWZib3BBNGQzVThhZURLZ0hVUk1JSHlpUXIyNDdQWGc4UkFOUklyX0RBT3ZIdVk5SGVpRGpXSEZkQ1FkQ1ZaZ0RzaWFaQUhZY2FSMF9fRGxqTWhsZmFWbi1jUEFUNGlmc3FTV0NkMGduem9UM1FNLW91aVB1a3FsRHhrN085dXdtTExDdlYwb2tTejRxNkRPNHJOazJyUGNxX1lmZVBmR3ZweDM3S3VxejBLRUVwSXdKRWJnLVFPLXVUSGZ5Y0tXaFlIT29EZ1E5Y09Gd3gtbC1BQ0dOUTU1aklsNkRfSE5VcXpfNGYxVHhhdTZNdW5zRUM?oc=5",
+      "fuente": "El Tiempo",
+      "fecha": "2026-12-03T01:48:23.000Z"
+    },
+    {
       "titulo": "Director del Dapre pide a Fiscalía celeridad en medio de los casos de ‘sexocontratos’: “Ya sabemos cómo actúa el patrón del Pacto”",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUzgyc3YxY0Rad2MwSU1RMlMtQWhRV1A3M0xMb1U0ZUpSNEdXS01OZ1AtSElKdVEyTWNUdEVCTVl5bVdFb2tDblJpNFgtS0NYbko3Y1ItMU05aHBoMEJCd2tGQTF6OHh1SVhiLTBJVkpoYS1abW16STk4VjBxZDgzT2h0X1NlYlA0cFlHZ0xwTFdENVJ2UnpPaUp6emJUalgwWTkxNEdHOU8yRTZ4bUNRLU5Ya0FxTFRBakdOQmxFQUFqSkJad0E3X0JBR21YenBnQzN0YnZoZElheHJJcUNmdlV0djNEOWhVZU5wNWJDYWtCMjJXLUxpLU9CbGxTdndzSVBFQ9IBigJBVV95cUxNb1YtdnN5TTFHYlcxdDdmV1ZsXzUtSTdIV3pVNzVmcjU4S2ltaVZqeHRzX1hvbGJvMjM2NVVNSEdnVVFXM3RHd2tpQU9PdjB4OXlVU2hHbk16ZnBxZVVBblFMbWZBeWpUdExDSmRfOHdCb1JPcmJNNy1YZVhiMjhrczR2dHVseXBCd3RsWVJvcnBXZTdKXzM5aUxEbXNJTW9mbUg0czhUUVYzLXR6OGxYVERGN1ZIMXREQnI2TXVxWi1aWEFwbndOZ1pfTmdfN3lkR3dtS0w3S2ZhTjFlQUc5N25lZm9tYjRBN2JYUDItcU05eXpzX3IzcXRzRXRkd1NuQjF3UlplbkpUZw?oc=5",
       "fuente": "Revista Semana",
@@ -270,456 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzlEU1VuQ2MtYk9iTUlXWjVSUHVZUjBqeXF4LTNWVWNtR3h5ZTZUSmw0VGJtaFViT2l3S3ljemsza01OWmdjbEs2TE5wZVJZT2Uwd0tzeUxaeTAwUXR0bnBMb2ZCM3hUS1FsaHlaMmFnblVmbmJmYkhYTU1rVXAySWNCdXNuX3VrRDVKT1RRMW52OFhPTldaeE9mNUFyWWFSV01PdE5WV3U0U0FxRHfSAbMBQVVfeXFMTUtOSE5faEJEVUJCTUdYTDZFZk5MLURKMHh4UklYYmhCeHNEdExIWE42X0l2di1YM05ydVVzVWZGd1prVTFYdWM1TFEycjg3cUlSRHlkMktwbUg5YVBUeUtwY21qMzlTQWtPUTN2V3p1WklDS1BKUWdMeE1SSVQwVG5SYTlxLW5KSTNaaUFFaWNnOXZUeVRLSGROME9nYmRKM3J1UmNjS1Z5MXg3MjdYd0VyRVU?oc=5",
       "fuente": "El Colombiano",
       "fecha": "2026-12-03T00:17:06.000Z"
-    },
-    {
-      "titulo": "Director del DAPRE señala que 48 mujeres habrían sido instrumentalizadas en los 'sexocontratos' de Petro",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KemtpNUQweGtKSVR5ZTFIY1dTRDJIRFZ2MWdLM1FMWkxXQ0VKdkFqMF8zX3F3aTQxcWNnUFIxcDhWMTNybm83VHFlN3FZSVd5RHM4WmlaT1E0ZE04a2xLN3VFdnZPaXphYThBYXlLR1JkRmljNW1WUURXRmZkQWM?oc=5",
-      "fuente": "Telemedellín",
-      "fecha": "2026-12-02T23:54:46.000Z"
-    },
-    {
-      "titulo": "“Si cree que llamarme prepago va a intimidarme, sigue equivocado”: Deicy Jiménez a Gustavo Petro",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSmNzZU5JaEVhSjMyQ1l4NzFEN2xpNzExRUFkeUwtRElob2p0amQ2R3lfWEoyNElsSm43VGU4UWhGVjhzbk1ScEtNTXpxcHctS0ZtdVN3M09EWGlzZFdCQXF0ZDlhSEl5YXVwNnZENVhla3o4b0h5NVp1eWNDSkRLSnFzOWZhdXJvQVJ4dzYxYkFoNm9UVzdoOW1rWlBLU2dWSENBQ2tGdk9YVjhUVEgwdGVOdElRT2JXQ1FreFZfUmRPS3lGbzBHNU8xd3o2MElJRWJHUGo3dmpGd9IB2gFBVV95cUxQSmNzZU5JaEVhSjMyQ1l4NzFEN2xpNzExRUFkeUwtRElob2p0amQ2R3lfWEoyNElsSm43VGU4UWhGVjhzbk1ScEtNTXpxcHctS0ZtdVN3M09EWGlzZFdCQXF0ZDlhSEl5YXVwNnZENVhla3o4b0h5NVp1eWNDSkRLSnFzOWZhdXJvQVJ4dzYxYkFoNm9UVzdoOW1rWlBLU2dWSENBQ2tGdk9YVjhUVEgwdGVOdElRT2JXQ1FreFZfUmRPS3lGbzBHNU8xd3o2MElJRWJHUGo3dmpGdw?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-02T23:54:00.000Z"
-    },
-    {
-      "titulo": "Enrique Gómez pidió consecuencias legales “inmediatas” por presuntos ‘sexocontratos’ durante el gobierno Petro: “Podredumbre”",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOenJqM19BTHBuSlAzRFhLaURzcnNyVDFIdF9XT044eVp5NUFWYlRLZWVfNVlPenViMXQzbzFYaUJSUE5nWGcwRFp5MnJfcWVpY3doRlBSYnc5MFVVekY0MTVPZkhKc0RGV1pSSm9tODRmTml3UVB3YmN4OUt1SXRVMXZYV1c0Y1lQdlRPeFV2SG51QXhKY1VYbmhvV3dyVk1nTnVnQmVsbmYxZGwybmlKc1FqRklPQm5lNm80YmNKZ0tOcV9CbWZDWFBVUnZHQVRGUnp1YldqWlgtdWZOZTBUOXZDaU03bjF3X19BZ0dodTJGYnMzQkHSAZACQVVfeXFMUDg3X3lOTEZRUEUteXQ4UlV4b0lEZEx5b0dpNlJKVWVhVnpUMWctRVJOOTJrQXRxQmZjaTVCYVdyRkk3VVozaUdJcVJjdk5JdHREYlQwWThpeUoyY1dlN1pFUTc4cTh3ZkFJYmppZXZOd1JOMFdKRG5ZZlUyTTV1bTZCOFRYVllQa3pmSTB2SURqSkJ5azVlQkN4VXlFQ0xlMHU2ZndSOTQ5RlRpWW1mNjZSV0hvaXh5UjVXN1VLbF9SbWJyaFF5MVJvM3JkM2p6QXk2eDI3MWpJTnBZUWFVNWNPczU2dUF5cTZWZEkwSTMxbjBLaHZGdUcwMU1iNmFJUE1yZl9wdzJUUWlnZjlLTXY?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-02T23:43:00.000Z"
-    },
-    {
-      "titulo": "Escándalo de los 'sexocontratos' en Colombia: Gobierno denuncia red de 48 mujeres vinculadas en la era Petro",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUmRhODNvTkV5NHkxRndJbXhGQnlzMHFTS1RSZ1h3RW9kdWVqSkJRczhGaG1renUxaEtUSDJZRGFjZDdWME96d2RrTld6WWFFN2tjR05QMWFONEx6aHZjVy03dllVOHlfekZ1WjBZUlBXSURKYlloM3dsNkNCOFNBSnE4WV9WRU5mWW45V1prRE9mMGp0RDhYUDZPZzREVmRXTmgwRkZFMWtvVm5WZ3ZTWHlVUGI3MkxlODZUZlJUWDBzWG1xU3Uxek1jQ0J5NjBadmpuNG0xVF9KZFJYUUh0cVVxZmJHZw?oc=5",
-      "fuente": "RPP Noticias",
-      "fecha": "2026-12-02T23:39:59.000Z"
-    },
-    {
-      "titulo": "Caso de los ‘sexocontratos’: revelan que Lilo Chafardet viajó con Petro a Venezuela como invitada especial",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQzFIYTFfS043aTVqRU5tMDZGTVRRdVhyUEhlRExfUWZ0V2MwUTZMWVdGQkVmLUxnUkxuNS1PT0h3bmlZTEJzaVpNSkc4ZVBOSUJMQ1NsYm9vaV9MM0diVUpSa2ZqMzZMWGNMa0htNGRhNmZ1TlhoYmJGSjdFWmtnSXZNSmJnaVY4blUyWnRJQThsUE05ZFZKOG5nS1lsUWNfMzdhTVc0MXZQd3RWOGxHdjA5eFhXYmd5ZGZCZkEtQ0ZWMnN6Qm5yV3BSQ0tONW9nYUZrQXFpTjlnZXo1RW9lN1Jn0gHnAUFVX3lxTE5oRFFzdmNuWTlrY19jbDNVUmdidGZWa1JJVWxieFdKd18zWDNDWmwzYzZwU3VXa0xVcDVwdXV3YjR1RW12bG10aTVWWjF3cWRqaDV5TU9UMzg1UlA4WTFtSFRGRDduNUQzQ0RrZk9FS0lyVEt0Ukk1dnR1Qm1KWTAtOTFhYnR1QXpYZGVvRDJaRkFUWUVKdXRmYWJ3VldKSy1rNlpCVnN3SGRpbjZQeXFGeTlDcXU1MVQzVkk2N0hoekgyNDE2VkM3LVRsMmI2djc3UDlkb204dnZPWUFfMmNNS2QxYUE3bw?oc=5",
-      "fuente": "El País",
-      "fecha": "2026-12-02T23:29:53.000Z"
-    },
-    {
-      "titulo": "Director del Dapre denunció que 48 mujeres tenían contratos en Gobierno Petro sin cumplir requisitos",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaUFYMUZFYnZRaU1FaThHbDFSRXdjNVU4VnYtcHVNdmRST2VDWDVwUGt6VGVVM1ZldHZtQUVMeGg1eEFrZ0FNdm9RUzI2cmFudzZERW5ONU9zbTZlVEFyWE9PSlJCX1pxUGFUU0lyRFN1N3FJQWNHNUFzTENKdUtsWlVyMG9rQ0VhWTZucFRLdUdDVmtoVTZXV0lsVl9rcnphTExyVW5fS2xfZWFwQkRWWGJWbzZFZnFDS1BuU2lITlF6NjlaMDQxVElXN1pNalNXVjQxYUNmRUp6S3JXUVJn0gHsAUFVX3lxTE9BRTdvNU1xX2JRcHpBcExPcHE1UzhWekkwX19UTDRxLWg0ZXFLM3hoZlN3aDVuOFRsWi1ELWhwTHBtR1otZ2hDdWxwZ3NsS1JjSXBZN051Q0Q2aWwwdHFsMUxFWjlBc2J1Z29GR2VwbVRNWUs1aWZUTUx3V2w5bWNnSlBqaGc1VEZVMkJUNG5TTUc2bmVRMklWdzN6ZVYybGlVMzBqalVjS2N6ZnVuek5CNXo0Y0tGN2FXdFJDcVZPVUlYNFhzbHBQa0FDX2piM0tYZm1vQjhfTmR6Qkc5ZlkwamxmbWpBbjloUzJw?oc=5",
-      "fuente": "Noticias Caracol",
-      "fecha": "2026-12-02T23:25:34.000Z"
-    },
-    {
-      "titulo": "¿Qué mostraba el video de Lilo Chafardet censurado en el debate de ‘sexocontratos’? Las imágenes que presentó el Dapre",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUjN0d2djenJTMWFXaF9vaHhzNXRpa0RjMGJ4ay1YMFpRYUE3M0FIcXZ2VVRKd244eUZfZkdXMms0NmNKSElobVBEbkdFczBFYm8zNDY3U05fR2VxSnExZ096dEVtY0c5ZHN0WGNCcHIxekd4Nklpcy1jNi1CRzhFdVJGQ3dNNGxwNUlCNGQ4Y2RDNF9hM0E3TUsxOGM0NlFnWk5wSmpoTWNOXzduXy0tVGdQRDAyVlpBUzZ2UU9ESTZka193WENZYTllNG9RQ3lzbFdzN1V1cmtEeHR0eTlsaFMxLUY1aHRFcVBnWmgxVUdISzR3YXfSAfsBQVVfeXFMTlpDOElubG5TY0J6ZkNCbGU3VjR5NUxfNkNta3dsdjVnSEFCbmNxbldBVm5laHVQNXpVRzJHblBuUDIyR29LcUw3aDU2cHExWUkwbTAyMkhzUXNDZFl1MjZ3ckdCWldwbmF0cDR6LVYtTDJvN29fcHdjTUVnWURULW1SM0N2MFpWbUR3ZzlsVVNWaW1zYWUzTDRvazlkcmVtaEpJU3JkeU03YkpvLUNaNF9jX18wS01yVi1NX3k1MmNaMkdpTlJsYU5TZWphUHdfZGtnbWlOZ3E0U0p3Z29pdl9JcTlFWTJJakdTc3FIcHVjRXVFdFo4a0ptd0k?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T23:13:28.000Z"
-    },
-    {
-      "titulo": "39 mujeres webcam de siete plataformas y tres con apenas 18 años: los perfiles de los ‘sexocontratos’ | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb20taUtYTmZ1NUlwNmZwX3pndXF5dkdxTGpYOC1mMDJ5TG5pay0tNDlHREExWWdTdzJSTWNqaHBrQ0VWRHRXV2FKRmg0Qml2bk5XYTlVUFBCRzlhY0VzU0hsNWVnY2pObFdDX0czLTc4c0VLOXIwVVN3Vk95eWVpQ2pqLThNT29WUDdoZ19PLVRnRDA3eEhJbVBQRkpDN2JkZWRFVHVYQ2RvZlJySkRF0gG0AUFVX3lxTFA2emRNVHFJUFQ4RzRNTFNob1BWRjNDUThZbVJyOHB6TTNNc2l2ZXQwbzR0c1lWRVI0VVJhZXNpc2lsRkJJbmJGQzAyaUpPU29UT21saFFZVXhHU3dTbUdYX1hZOEFBdWpweTdyZEVuS0xPSDNJb25ld0RQR3ZUVjNvd0VkX182MU02TVFCZzBjQk9KMG9rTi02NV9FYlZ1RTF1N1AxYldZOER5TmRUTjBZWTd4dA?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-02T23:01:54.000Z"
-    },
-    {
-      "titulo": "‘Sexocontratos’: nueve mujeres habrían sido las “intermediarias” de Gustavo Petro",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWpHLTFjTlV2a3J2R3hBZGVhMktSYTk3Rm8xX29LZjE5S3NpZzMtdUJyMll1NEN4cTRGcHdwNmVWSHBqbjlJT184dDVhMlJJR3dFZWp3bjJSbkxBOXBvVFRIVlBjMEVrV194a2dEV2w1MEhwS3hGR0FKSVUxQ3lnVF90enQ1blhDaEowMmlxazA1MFVldlc4MkVDR1RKbFN2VWNqUWVNNlFnYmk2R1FEWjRfb1dpYXpwbTNGbkJBb3dfMzTSAcgBQVVfeXFMTjVlc2ZNZEczZmtWMmI3UlVrMktRa0t4WWM3djJBQ0lzZ01xa1ZqZTMyOG82cUlReUd2LUVqcGhPWWloNlJVd29fY3A3cWJEVmhTSm85VWQtRHBMT2xMLVVTWlE0ZXVuTjZsX2VyX3Q5aTlJOU9tb0JwUWRGb0pUakVRMi1YX3E2VmwwMkNOS0xmWEhQMlgzTjZJdnNQdnh0Y0k4VVc1Y0x0MHpRWWFiR2daVjhrZHBuLXBvTmRfR3JlUVpOLUVRNzk?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T22:58:28.000Z"
-    },
-    {
-      "titulo": "Colombia denuncia presuntos contratos irregulares para 48 mujeres durante administración de Petro",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPblZzc2gtWUJrbHVoS1BaWUdPaXpkdHgxM21KYzQwZjRnTUk0SndJNFlqQ3YwTmdsd010NllWZVNQVGlLdHB6a3RuNHdHUnFFeWplbmgtRWR4eUJucmVuTDdQdTc4Z0tvVFJtRTk4YVlaaW80bkZLSzRRbFFORm1uQnJPUFVsaHVaVDlVZlRYMFlrX0U5V1ZxOUo4cXBRS1MxalVZZHhNT2o5N3FqMXBDOGQ3ZjFtdnVnSDN6SE1aX0tKWjFlR0psNHUydkhkdnRqanJ3?oc=5",
-      "fuente": "XEVA",
-      "fecha": "2026-12-02T22:57:00.000Z"
-    },
-    {
-      "titulo": "Colombia: denuncian suscripción de 48 \"sexo contratos\" en administración de Gustavo Petro",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUZGcF9rQ0xGMnY2V3otNHdqRDBTdnpna1RIN1lRRzVsV3JmTWlDUU44SG9IUnZDR1BoaFNPc2ptRnJ5T2pxakZZUVlkejdhRTBIYkxwR0hNcnNoN3pkSks4Vl83MUJ2NERhY1dmY0pIa3Rqa21tUThZdmdRQlQ5bm0zTGJtNGhvRnB4eVRkTzRZdFprOHNqTGphdU9iOWZfbU02UjZDQUxxeDg?oc=5",
-      "fuente": "Nuevo Poder",
-      "fecha": "2026-12-02T22:55:00.000Z"
-    },
-    {
-      "titulo": "Denuncian que gobierno de Petro contrató a 48 mujeres que ofrecían servicios sexuales en internet",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMWlaaFN6cnhNUzBJYzZOZVlsTEwtOTY5NUg4OFAxTmdOSnJLaHJZblR1SVFwWWt4U3g1NHJUdm5ydU5SLUFNaWl0Y1hrVFF2d0pUUzNwNmhyWE1XWFU1ckZNaEN6TllPd3VCWWFqT3lPNkZEMDlKMC00cWdOQkp1a0JRaHM3Q2VNdm5kbXVXUkgycldyZWRwRWM5U2tieVdkSk1pR01rOWFURXpiZjdkXzJxRzdVMkFUTlNIaFVBX3FXNGstak1La3RZZjhDWHBWUk93YWxIMG1iZnlpZ1FDR1pGZXpyVkQ3a0twbEtGRFprOEFINGFBLVFOYmRWc2M2QWt2cEo4bnlqQkU?oc=5",
-      "fuente": "BioBioChile",
-      "fecha": "2026-12-02T22:53:08.000Z"
-    },
-    {
-      "titulo": "“Sexocontratos del expresidente Petro siguen vigentes y nos cuestan $8.028 millones″: Carlos Ríos",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEI3aWI4ZTd3WGVUYVp3Y1N2ZEwwZFlTa2o4akhFNUxzcHpDNVREU01IejFXRFE5MnRDUUJfeEt4ZWJLeGd2MjZyUlVlS1JrU01BdnNQbnBNTHMyeGJGS0dNRW14cVBldDNKOGZqRjQ5NjBQaFd1MFcxM01ub1RDUkRjM09mcFRDc2sxYkxjVDJrZ2U4elUyeFFjU3dPNktiUnZweE1yUmxRNmkxN0RJYlAtR2xLWU1fUGfSAc4BQVVfeXFMTkVmSWNjUDBYVlVBMzdjaW9CTVBTdUVCbWx2V3RYVlFoSldsOU42MDEwSmYtOHhaaXlKUVZ1NWpWX0Rndko5M1VSRW5xRlJrNXRReGYzWmNzR2J6Qms1ODJMUzF3S2ZGQlJWOHpZdEREN2lPZ3BTVXQzOWViRV8xTXlBeng2TmdFcEJfcHBQOXpOcFNLRjJqb1RNUVl5R2xNOTRLSFgxd3ZMMlF3OG5oakgxSTh2dkxCVUVIeWxsQUtBdjRFVEIwWTJaMGxoZ2c?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-02T22:41:18.000Z"
-    },
-    {
-      "titulo": "Dapre cifra en $8.028 millones los contratos del caso sexocontratos",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUWVHczJjUVlaQkR3Nkh2YjZPVVMwUlRqdkpvUlp6RGY2UXFxNVVJU2Ffb3BhVkFzRlFoRWw4UFlwcUNfbWxVN0lmMk9kTGV1V2FWaW1YNlVDM0ZlRFBQaEREZ21pMFpGeEFwRUhuWUs1MU5zQlUyak54M1ktQkpVRWdmRQ?oc=5",
-      "fuente": "CW+",
-      "fecha": "2026-12-02T22:39:21.000Z"
-    },
-    {
-      "titulo": "Los ‘sexocontratos’ del Gobierno Petro ascienden a más de 8.000 millones de pesos: director del Dapre",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaEdjbE13d0ViR0M1a1FxM3NPd010WWJoSVlETzA4d2hua0VEZnhjc1QzSFJzOFF0aEdWQkgwMWZqWndrU3BvdTNKdEN1ckZ6bHhoUFlVYjFScGJpaDc0N2txZF9lWFNPazVlODVfQkMzc0lVRDh3cktGNE11dWZXRmpDY2llNHFydk9aNGltV2hUdjJmd3d5cFM5X19nNkU3dEE2ZW5ZWThQbTZUZ3FuY2ZTcEV4eW5tRy1jMnFqZktmYk9rOW5GcTk4cEZUcVNKWmk0NUhrZVp5elU?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-02T22:11:49.000Z"
-    },
-    {
-      "titulo": "Sexocontratos en el Gobierno Petro: 39 de las 48 mujeres eran de plataformas para adultos, denuncia Carlos Ríos",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWs3elpITjktalpnZDFILS13U044aWxnY0RlQ3FmNG1FdzEtWm9tMjN2bzBwamZyTDhvSldEUl95Wm96OE5UUkE1YTZpRDdPTW14Qm54LTM2ZW9MU0FlNDVtSndQS2RMTzVnNXgtTXJabFlHc2IxZVg3UW5fTkZiMTZkLXlQekFvUlRpZW5FSTYwZWpYVXpSX3RkTzdBNXlFaDNrbDdIcURRdG0yZDVMcEt1aTdFUGkzenZGV0VnNHZqWlJXaFd3ZVlncnhKcVo3LXYzV2pzMDRXNm0w0gHcAUFVX3lxTE1lcG5jLUdHT0QtbVZVMjQzck9JSHlXQ0RpNHROR0JiS0llcmtUMkFEX2ZXVHd6X2hQN0RnbUtjNEZyVFU5S1lWSy1BNTU0QktLZ0lBbnhqMG50VXkwT2FhOTYxbERkSXpzc3c0R0ItVUFZMEZYbFVGMVZFOThUSjJ2TjdxV1hjWDhXWF9nTXVjMEh3WXZFc253TGEzSkcweGJ1RUVqd2V0bW9oZlhjQW96Y201YlF6T2dwbkhtYUJzc3dLRzRET1VEcVVieHR1Y1pwRXE2ckhZeVZZWU4?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-12-02T22:00:04.000Z"
-    },
-    {
-      "titulo": "Las cuentas de los ‘sexocontratos’: el Dapre denuncia que costaron $8.028 millones durante el Gobierno Petro",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRTVUV3pwMHRmQXpHUkp1N3cyTFZHQ09MR3BhR1hTZ2VuVXc0SnQ1REVDR3NWQkU3NlNRa2JXQUFrNkF0eUdaTTJmSUdVUzBQZ3U3Wm5CUXR3YUxkYWRsUkZyRzZ5QTNGbjBBLUVNcmg4dzE1cUFxUGgzc1ZlR1IybDlwcmdqcUdkeWdHSnRDWF9oVUJldHZ6Mi1QVmpPTXM0WUZacEZWRGQzbEI4VV84M3o5Y3JVOEF5Z053UU1rWXFoYjF1bW1YVDI4WnNhWV9NU2ZFa2F6RENpQ2toZUxBVXhR0gH8AUFVX3lxTE54ZU5kNnE3Y0VLVGRZZEJidEllUV9LSGxwYU04T3A1ZGtlS1BvRnJEejZoTUJzcFBfOVkwT3pHcDVpYXVXZmFuTldsRUNGNkRQV0hqSW5FYVF4WVFkSWZDaWdpblFEcVlPZERzTHRoWVdObmNtTjE0M2hPV2FFcnJlOGhQZWdPRVVVNTdOVWRFWWIxSEJDektJekM4Mld3MnhmUlN6eVFqQ1NBa0ZxR0Nnc2lacHhsVnpHWTc4TWhadmk3MHl0NGFhU3NSbzhlRTRyMWZUU2x4MmxENjZ4T1lrNlVNRzlyWF9TSTlkWS1IS3ZFQko2NlFtV3lvSQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-02T21:57:00.000Z"
-    },
-    {
-      "titulo": "Dapre: la vinculación de 48 mujeres en el gobierno Petro sumó $8.028 millones en contratos",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZXOTRtVkM4WnBZZllWVjJmSk9KZ2tVN0hqV1RXbU5wblRXRGJjVFJkQ2JpUWFvTkttbjV5amp3Slp4SWxIZ3FMbFZOVVZwLXJabk1mUGVjMGhIOU11dlhiV3hTM3dENG9QQVZfS1k3ZWlwSFR0VEppcWdmOXRnaHRCc3Z1N19GX0VYWjFZdHdpOWJsb0h5bzJGaS0zdUQ1M0wtaTVTZWx0LWFQTGxGQnZuMFdWV2xHRTQ3dGtzSzRqTHVKcnVhWtIBzgFBVV95cUxQY25VRTE4OGY5dzdWZXdkbmtkbmlZdENsbXpsU2w5akM1NEZRcm9BTVFNYlB3WUl6OUM3Qmo0MkpZRG5ZOGI4X0RTVEFIcl9qUWgxUFZTQTk1WXBSMXJ3dnVMU3NVSXpGSWMzWFFzMnZ0MUNRSGt3WGxmMkRhWHp2blFxTnJ6em1oQ2QyZ1Y4MXY1ZjBfS2hXbzZScFdyVllDcUhtdE1oWS1kZ0s5MFVJbDVmWE5ZUThCZ2pfTWV5WFVZaXc1dXZCUGNkSDI2UQ?oc=5",
-      "fuente": "Canal 1 En vivo",
-      "fecha": "2026-12-02T21:54:30.000Z"
-    },
-    {
-      "titulo": "Senado investiga presunta instrumentalización de mujeres para contratos estatales durante el gobierno de Gustavo Petro",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMXViR1dwaDgxVGYzR2RxS2p4cVYwU3VfV0xFMlBPNTJNMzBoemQ4Tnk5V0pCRURZckNONkZuV3BURzhteXhNVWttcVpvdzNmVFk0eWR4OUR6d1BSTVZmRVNsRUFNLVZXWjk3ajZBVDc2S0JEeXA3SG5TZHpCdDJHOFl0ZDVpUWZEVGVzbG5WamRCQ1lkY2tzQTItcDQtSU1QR1NRS1p1bTdJTTRidDBuVzM5SlFKYmQ1VlBTRC1UcUtnWXVYaEpLTV81OS1ENDlyREQxNXNfMHVyMDRoOHFUMjhDeGrSAeQBQVVfeXFMTTF1YkdXcGg4MVRmM0dkcUtqeHFWMFN1X1dMRTJQTzUyTTMwaHpkOE55OVdKQkVEWXJDTjZGbldwVEc4bXl4TVVrbXFab3czZlRZNHlkeDlEendQUk1WZkVTbEVBTS1WV1o5N2o2QVQ3NktCRHlwN0huU2R6QnQyRzhZdGQ1aVFmRFRlc2xuVmpkQkNZZGNrc0EyLXA0LUlNUEdTUUtadW03SU00YnQwblczOUpRSmJkNVZQU0QtVHFLZ1l1WGhKS01fNTktRDQ5ckREMTVzXzB1cjA0aDhxVDI4Q3hq?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-02T21:50:46.000Z"
-    },
-    {
-      "titulo": "En imágenes: uno de los estudios webcam en los que, según el Gobierno, instrumentalizaban a mujeres durante el mandato de Petro",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNT0pCR09YZ0tIMU5MT0RuSmI3YjRTY19EbzZHeU9QNF9iMTdNUDdkZDk4czd1MWlLaVNoeGZlTDJrRG9wYnNJV0VzOHhEVDdEZjZUUE41WlJsMGxMekpCRjVnQTM0OU9jSE96TENlb3dZT3FIMnlCdFlKMG9FY3V1ZUdVaDFza2hzSkNHWGdpbUN0SV9NaUcwanJNUkgxRXpMTUVZVmtBaDVEbzNEZXE5dC0xX3lLcW1uODhZUWMyU0JRZExaQWs2bWc5eGxuTGJaM0N0T0VUbk5KSnZud3BXNmdHQWc4R2xNcEx2RHdzaVcwbGlGakMtcW51QUZRaFdhT29F0gGIAkFVX3lxTE1KcXVaV00tazFQVzkxNFh2eWJhR2NHeUJEVzhqcFVxc0gteEphQzdzSFpQRGhJaVJoR2MzOENfcHBlZmUzbVZ5X2hUVjNOQ1otQW5rM0hmUGJGMGJzM25pelJ5Vm5hOHNHYWJWSFFySElxTWNPWTBvWXhTdUliRGxsSFIyN3YwSUR6Nmp1RjdDMXhDMGJxN2EyUGhtSDFfX2RpWGtVTXFVajNVTEVFOHF2TTFsM3llRmNxckltdU03VWpOWHE4MjdKVXk4UnRTa1dDbFNjWVE3R2ViOTFmYXRQYi01Z2o2al9la09jVTZUZTJLWG5iZkt6cXlWaVlyU19XMVZZUXh3dQ?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T21:49:52.000Z"
-    },
-    {
-      "titulo": "Revelan más contratos por $ 8.000 millones que involucran a 48 mujeres durante el Gobierno Petro",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXgzdmYzaFdDd2FYOTY5clZYeUFJM1k0dmRZT0JWNkFSQU9ZZC1qMzRyX1YzUEtkMzZST3k4UnIxUERIN1VTYWRFVWtmTkI2S3FzcE9yX3A3Ni0zdVR1SUpDaGtlQkVQYXMwYm42WFh2OXZPVV9sWTBmeWt5dG1WZmJlYU81ZkZ6LVE0OEk0OTNtVEpBc0Racm1uckZBRXJSdzM0Yl8ybWFvd9IBrwFBVV95cUxQNjl6cTlfNmU1dWs2ZG82SzBITmIzZW5Ya2FzS2xqd21wdloxTHdFckN2cXVvZXplS2tBNGVxTXg0VDN1cmh3emEwVWJXSUJmR3JFZDhpLW5DeWVZZVdwemZGLWdISTRiTkhjeEtiSzhxYVJFZVBOYXlBSG1QOEtMYkJoQkZYLUhweGpOSDVlaW80X3E3WFY3VEhqZzNFUExuWjBhcVhzS0ZJNDJEeVJj?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-02T21:35:50.000Z"
-    },
-    {
-      "titulo": "Carlos Ríos destapa cómo funcionaba red de 48 mujeres: “A donde iba Petro, iban ellas; antes eran ‘webcam’ y entraron al Gobierno”",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZWlPQjYtSEo5UFVVQlVKSXZZQzFRQnRUTUN0dHZsQUlTMWdPSHFzXzRqeHFCa3YzV3ZRMVVDOS1RUjk4R2ZuTFZyem9GaEhQNDFDTm5jSVpOZWFmSHV1cmx3QVZBQXpwSTVEdWVmeXZWX1I1d1ZERlVHRDdLQWRpUi1CWVVUSVZjOVJSVm5LLS1BaWlqSnhnS20yQzhnWHZPbm1tM3RxSnJ3UmU4YVUyb1NEU2dseU5qc1F5akNYdWxvaUVsbFBWS3oyT0JoRlZ5QVBZZE9PdGExa2o4SFB6VjN0eWJhQlRzTzAyUVltLTBlNEw4eWNEZnFyT2tUSkkyM0HSAYcCQVVfeXFMT3ZOemxORFZUcVRJUjNiOU9CdnpVTHR6STBHWHpOUzlNV2cwc0lxcFZGVnVTWHlxRmZQWnVScGFUSkpIWTFuLUNsMDgxMno5ZnRaWDAzRTRFY2VQSnppTXBJOW9NZ2I4aF9wcnozaWdiVDZ4V3ktd0c5ZEhvcl9TMnVidHVRbWExQkg3QklXS3B6SUFvS3o2dFN3VTlrbzNSaWtUVTdvZE1TaXdqbG9xaC1xOVNRT1NLQm1hdkNOZndscFFYRkV5U3lHd3gzSHJMR1l1QTRhak9yOW53TVZzZ29Nby1wQWd5RTBSbE51dXdsOTMtR1VRWGdGLW1jTkV2NlFQNzRTWTQ?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T21:27:50.000Z"
-    },
-    {
-      "titulo": "Ministra de Trabajo pidió esclarecer las denuncias de acoso sexual en caso de presuntos ‘sexocontratos’ del Gobierno Petro: “Ni ciega, ni sorda, ni muda”",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPV081TlRZeDI3WDdUY3NoZU44SFhhaGt6VDNrVFRpTkY2cnA1SEZWT1pRYU5sZFdZTjh3ZXh5dTBkNGxaaUxxSlNIeTQxNjRUX3hqQTB4TGlVU2hFbnljc3FBdFB5Zkg2eVE1eW5HLWQyOFdPeU9KbGxycFlianBZdjhqcXBUVVhOLUNBMWdaZjNfRlpMVkVSYS0yVWV4blFwZzNaYlcyUF9lamdxSy0yVFhYRHdTUHkwTjJ5dzBBSllONzVkRG9tQXJRM09pUmh1NWRGMVdNMkl0NVE2YnlmOGtjX0l6d1QxMGVTMU9HSTNFZ0tkOEZXZjEyckwzaWZVVlNkNHRDVHpjQ0N3aWJjS01jUjFTcUNnNUc40gG2AkFVX3lxTFBBZnZYNDZJUVFoX3dleW80OFVoU1haeXdWeEF1SFVGVnFUbTJYMVFfcE5MOWtuLVlZUFpnYWtlajhTVlh3eTlkQWxGVjc1b1NwV3gwYmg1OUkyVnlvZjU3cjZtRldNZUdabnNyUmZHUzUyYjJNUXlrZEp0WmZiOWUtOWwzejdCNXdicDZ1VmIyWlF3VS1YSUJYRm1ZWDJLYVBJUUlyOEttM3dZREJjb1o4RzRPTlNFQlNuUGY0RFBYcXZvdlpDRDJlUnZtazZJbGZ3Y2dIVW41bFlEMjlxOFhTWkJpT3FEUGxmbzZzZG8tT2tIaHFaRzFkelM3Um12ZG9hRUg4TG9QMVlzam85cWxocEZsMkZVaFBOaTVneVFaZ3loU21nOFVmeFdoUHJnQ2NrYTdSZXc?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-02T21:22:00.000Z"
-    },
-    {
-      "titulo": "Sexocontratos en el Gobierno Petro: el caso de Lilo Chafardet y las mujeres que viajaban con Petro al exterior",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQXJINlZUOXZOTVlaZmdKc0E4M3dLUGU1WjZKS0tnS2N2VFFyTUNsM3ZFSmZyNDZoenFOeWFLV2prdXdLQVpIVHhhVHdhOEpUMGRnUjZvZlFJQl90SUtQYmY5TGlJRXNQMDd1dDN5SFZ2N085c0tiMzBiUVRKYm9IQ2lfb25tZ195LVlzMXROSjY5OEpCekRNVTRUODdyTDlicXlIbVlqQ1VWNTVlbng2N20xTE5uaXpMVzdNQjg3ZDVGN0xhSUFuVkxn0gHKAUFVX3lxTE4tMlNiNkVEUVlES2c2TVVCVk5yMHh6TjJQNVh1ZDEwbHItVTlpQmo2T0xjRUtIR2phZ1RVaFljZVc0Z3RXS0xpYUE2a1k1bWFTOXVDaEJINjJiSzBmdXREbENEdDBETFRpMUZLRVpNZXN2Y0tLRFRtX1JZaWd6cjMtdGZ6NVNrcUE4VmNBRTVNMjlZcDhaTEYwcXVVTlNONnF3dmJrdF83RnlOR0ZjMVFhTFNNMWQxeTBDZXhTU2lfbTNTeUVYWGVXR3c?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-12-02T21:18:56.000Z"
-    },
-    {
-      "titulo": "Revelan detalles sobre las 48 mujeres presuntamente instrumentalizadas en el Gobierno Petro: perfiles y una agencia que pagaba sus viajes",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZWQ3OEtoZjJMbmVITXJjU2pRVnEzUW5Gd3RJdEdobm5sU2FIMTM0eGtSTndrQzVTTU9IZGJ5WUg1Ymk4QmU3VmlpdGh0MXJEXzNueUt2ZVNtMUNlQlI2TlBTOTVLMXFwZ1hFS3EzMU1fS3VHUEt6T2RKejgzSGZ3WWJoZ3N6eUc0T0N5V1NHQ1ZmWTdrSUcyM093dTBtUndtdEI2Y1dzbHNDSEloaEFoV1lfWk5Bd2NuWTBESGN1aVVlVi1DZXVqOXNxY2lqbGItVEQ3WUI1QlJFc3JVX19aenpIbGNVYzVzWENON2ZOVFcwemZLTWNBdThCZVJNbjF1bjVMdnNPQnhDQVpCSWfSAagCQVVfeXFMT2FBeHBKY2hlaDVGSmtwb25OME9iQU1RbVM2WWdlSzV1QXhvdjc3SkIydEVvOUR1d3dxRVQzSTlUSXhwQ3FJXzZpQzJnVDg1NU9LNkl1WmxEbjlLVWxRWEF2XzYtQ1RaV0FnbXpvX1ZEdUJaMWdaOF9uYVNBWmc4dnkyOFhNYkFzcHpXam9fXzVMV0dQMTFOSTI3Mk5CRjQ0QWxNYWkwcXlPS2JMdWdqSktIaDROY0hkMzF0MVBzcDVtYXVyeXJJR2ViaGpiNDFGTERPdTAxY3lFdTBGTnlTNFY1VWt2aFFYUVhvSTRHM1RCQ0trYWJuRGVNcWhRWWhZV3BoczJ5SjhoMjBsNVpvRVdaN3BkQnN6QzdvSkpmM2xkSi1NbHFGQU4?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-02T21:04:00.000Z"
-    },
-    {
-      "titulo": "“La mayoría de las mujeres venían de ser webcam”: director del Dapre sobre ‘sexocontratos’ del Gobierno Petro",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNODE0aFpvNjl6V29MMGcxUWlBZEw5R0h4SVhLaVhmQXVBRElkMU1fai16V2tGTjFzREFfTjBNSzRwYkxYRG5KY1hCekRxcTJWQWJHSUV4N1M2VGdjVDJyajVuOFplRVR4WWJ6S092OXp5VGlmVk1IeDNTS0RlQVlJaVM4RGlQV3dGa0IzRFYycDBrSFhwek5fNlA5V3dCUlBzUm1zWHEtR3dqQnZfOGpBaFhlMTRJeDBGb1lTemV1d29QYUh6OElSYjQxLUZVbkVWZ0l1WGFpR2pUZkgyTjIzZ2l4UGVyWkI1bEdWY0k0SHAzZkdQSzB4MlcwUklGZUE?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-02T21:00:17.000Z"
-    },
-    {
-      "titulo": "“La mayoría de las mujeres venía de ser webcam”: director del Dapre sobre ‘sexocontratos’ del Gobierno Petro",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV2ozQTZ4SGN5WTNFY3h0OFVkRnlwN0pOSzB2ZUhFb05aTWhmc1QxUDNWT0dNYTRWOXNMbUJ1dmxnSmRkSmdpVUphVXJxdENIUVBENTFINUhaSWpyV1gtaXNySzkxd1BJM2xsZVZKLXBjMTVpeDE2Q1kteHhycGhmNTFlM1FpOXR6V0hNRnAwQ2pzT3NLaklUT2RxMWNCUUc0ZDF2YzNacU9GYmdsUV9aMzhzd3E4V2Q1SWk2RkQtM2Y2eGN0bjJidGkwLXVlbzZic2pJcmQyQ1J5UnVUQ2ZLczluRlM?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-02T21:00:17.000Z"
-    },
-    {
-      "titulo": "Así reaccionó el país a las nuevas revelaciones del director del Dapre sobre megaescándalo de los ‘sexocontratos’ de Petro",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3NVWHNrRklaMm9qVll6QW8tSVFXYlppUTdZa1RfSnNJSDVueS1PZ0VudWxCc1RETW9xcUxjbW1sZXFScnM0TEF1UkwzVEVJdHlZMnZMc21oMXMzVDh1eTgzRllRVm9vMjFrSElXOGRiUUhmeUl4QTh5b0dEUm9FLUFscUJuYmxpRFd5VnBGX29mM0oyTlowQmxrVnVFcWJRcV9vUl94dFhfeWpSa3dyV2NYblNlaWVSNGRGRS1TXzk5U2x5NWZsSEt6aDdXYlpjdXkzQjQ5VXdSYzNMeUY0NFd2YnlNRmI4ZzBoQVlMdGhOcE1rNnB3OTcwQnFnZ9IBgwJBVV95cUxQV1Zsa0JrUTJKOEk2bGIzbWJzUWE2UFkza24xYVl4Qy1SLUw3em0tQ2xiRy0zX25NVVJyRGJmX1FZUUJfUWZLOExCRTdNeWFzeGFFZmxScVkxQXJvQ3J0UjRNNnFTeGt0c1pVbTBjRExFVXRKcEpXVDN6QUVwYnhoOW5peUJnbkk5ZlRNNFgyb1pUY1U0YnhiRnlFMDlXSFBUX2N4UU9YZkd5X29GdlZIbkZ5ZTlyckhKTEpLNnZPSDdtS1lFRWVYSUNlUUtySUpibmhDeEFzMVk3Q2lFOVNjalBJNnBSZkY1Vk5PSUhHamIwaGpiUFZLUE9NN2JXejFjMXJn?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T20:58:28.000Z"
-    },
-    {
-      "titulo": "‘Sexocontratos’: Ríos denuncia pagos por $ 8.000 millones y pide investigar si había menores",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1F6anI5QWNFd2RaR05TZVJ4UmRxaGxKdXBYVmFHaXhNU3NQblR5ME1zR0VBem5sMXB0ejFESUpybDJVYXRJUDV3Vzh4dUZkVVlfQ3pDemN0aGpJbGpyb3FVdzdqU2VUbVF3VEIydmc2dmNTWjhiMXoyVkpWZ3hPaVJpOU1LT1NzbDBFUHBDUU9tdUo0dHd4UQ?oc=5",
-      "fuente": "Minuto60",
-      "fecha": "2026-12-02T20:00:27.000Z"
-    },
-    {
-      "titulo": "Dapre denuncia que ‘sexocontratos’ en el gobierno Petro habrían costado más de $8.000 millones",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWGRWMTdJQ183aUxvVHpvU29VUFRwT2I4YnZ3SXltVE5zbk80bTlKTjk2cmdFWGlYZEJmTVVBSW92bjd6V0F4dEtXcTE5SGkwMnBNczZ6M0FabmlRM3A3Y3gtMGM2djB4SUVLUm5lYzExSXJ1a0Z6YnRJSFEweFVXTGlKRnl1b1dROGVGWnlRakJ1ZTBrXzNPVHdTQnd2YzBiZFRfbjJueVJScW81YXRDeWhkeG9MZ1VUZS1JandhMWJxSFNFZXhHb3VxejdqR0d40gHWAUFVX3lxTE1VbzQ5bkF0a1U2cHhqUXBhcWhPMnpkTVVQM1RwQ0FqQ3AzRnp1NnlJcHpwc1QyN3I0VGM1TGIxUi15M045ZURyX3JMQ2FNUnRqckR6U3pkVFV3X2hXcjFuMXJkbjJiYTMxREpMNmJVc2xYN3o2djVVMF9TUGVQZmFla1JteGhBRGpBVEJKOUJncmhWOGtvcUxCUFdZWVAwM25VMnM1R2RuVWl0SmJtZlNMb05ENzFidGxiWk9rT000MXZKOUlnYmVYYk9vWUVJR1VXT3E4VlE?oc=5",
-      "fuente": "El País",
-      "fecha": "2026-12-02T19:58:52.000Z"
-    },
-    {
-      "titulo": "Dapre destapa que los \"sexocontratos” del Gobierno Petro habrían costado $ 8.000 millones",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmxta3hZWHM5R3VPVTJpdVV4cFNwYmhPR2lKSnY0UVJDSURVdWY1NWVqTnEzX3NYZUlLdHBDdzVKOTVjMlREWDJxQVNxR0I1YkwxVzBJV1lLSk8tR1dILV9WWThEdlRFRFY1SHg0RUtlVmlnYy1MNXdTT1RXSG80M1d0a3pmQnpxdXVTMXVFVlRxYm85TU1NTkpIZndpd1FPSV9yMEZOUTdjRUlUbVFxZ0VoSi1jUm9PdDZ3?oc=5",
-      "fuente": "Colombia.com",
-      "fecha": "2026-12-02T19:56:46.000Z"
-    },
-    {
-      "titulo": "Escándalo de los ‘sexocontratos’: 39 de las 48 mujeres señaladas habrían trabajado en plataformas para adultos, según el Dapre",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWG9HU1JSWEt4bHBjSmp4clNkcDFKUTVJYWJYWFBLeEVCNEFuQ2dkQnNwNzFfOEkydEpreWhHV2kwZ1B6WU1ia0czcW5VOUxpa3RZNGZQLTVrSEotY1VyZlN2eXZ4bENxeGFSbzJ6RzJZaHZvSnRzXzJRa2ptNl83eWRKOXdPNzFXOEtXdVItOUx5aW9jVXlRRFJVLWx5cEZIZ3BrQnV3b1lZTUxxWDl3R0NLUV91bXZQOUZjcEd6dFk5a2VsNHUtcGRHSVBvWUdKaGhnd0hYbGkyYm9ZZ0NDTlJ6MTlzVFNTT2NzYV84STZOV3B5MkE?oc=5",
-      "fuente": "Diario La Libertad",
-      "fecha": "2026-12-02T19:38:56.000Z"
-    },
-    {
-      "titulo": "Carlos Ríos, director del Dapre, revela más detalles de los ‘sexocontratos’ de Petro: costaron $8.028 millones y son 194 | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkRsREIwX2h4cmFhU0MwajRCUkVBSWE4QzBDell0TlVLYmZmajk1NllFWnZtVXB6aEQzUDFPX2FNV1pZNlpqZS1EZ0VNYWo4SVZzU25ERjdFSGRnSnIydXY0bUNlWXo2S0NlX3lvX1E1TDRSbzRGUk5LdDh1cVJscGtSY28yMVhNY3VURTBOUU5HQl9ONDhNSXp1VdIBoAFBVV95cUxPcEgzVXM4N2tUMjNJNXZWbHdOM2hJTG9fM1JBYVBIWVhtNWR4cDRUU2YwQ05GLTRiQkQ2VVg3UjlrSmtvUVQ1OG5OUExNMjRiMFZjaWhLNDlDTTZnaEVqQ2pNaXhPdFppYjlLSjlBWl9xcURTQkNiWHlTNnZ2c0c1SDhYQjc0YTluam1PY19KUFFkc3VpX1E2QUNkdlRZcEJO?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-02T19:35:00.000Z"
-    },
-    {
-      "titulo": "Carlos Ríos reveló que contratos de 48 mujeres señaladas en el caso ‘sexocontratos’ suman $8.028 millones",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZlFNejRsMGIzSmtObFRiSVI3TVZiTEgxMTl1V2xuYncyMkU0ZGQ3anNMaHR3UURTUk9ZeGJnN21KcG5hN2tVVVJiRy1SOHp2SmZlVmRqN3lqTzY4MDlMSzBqam00b2xwYy1jWVFPYzlSTGdFTEVKS3YzNzI2SzEtTjdmQ0owMnNkOVZFVEZnYnVnVzB1cl94bWVTUTlZQ3VNdXFZb2lKWGcwQS1zUmxuU2hMd052MnFPNVUySzQxOA?oc=5",
-      "fuente": "LA RAZÓN.CO",
-      "fecha": "2026-12-02T19:16:55.000Z"
-    },
-    {
-      "titulo": "Dapre acusa a Petro de vincular a 48 mujeres webcam al Gobierno",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSDFzaEFaYkZiOFd3RXlYNlVERF9hdmotSHdMcmN0ZGtsUzM3cExabk1fV0hVUUxxTmJWOTJZcnU2cUF3OUJQNTBFc2tqVDVEMTZhLVM5cTlPeWNPSEJYRjZQRHJhSkJWWDFha3phS0NSN2JHQ3Z4TzFETElQMVFOd2ZLVG1td2o5TkxZ?oc=5",
-      "fuente": "LA RAZÓN.CO",
-      "fecha": "2026-12-02T19:16:49.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez habló más de ocho horas ante la Fiscalía: esto entregó sobre los presuntos sexo contratos",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tM0tWS1dQcWV5VVhOazk4d09oWmc2Zm05YWkxdWJlN0Y1NnRpOEtILU9RRm9VbHdmMm9US1hqdlcyQWZ4bUM2X09vTmxwQjI0ZV85SHFtTTVSX0NFMWNIcnBTeTk0WnQyRUZUT1pSeXpyM3FYeTQtTTlYdw?oc=5",
-      "fuente": "Minuto30",
-      "fecha": "2026-12-02T19:12:37.000Z"
-    },
-    {
-      "titulo": "«Diré toda la verdad»: Deicy Jiménez se ratifica en denuncias contra Petro",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORVdadEJXSmZvdDZTZUtISUNDTHo1NnJrUERxS2RrYk5vakNDb1FtQXJHYVczcUNDRzBZdmd5UFpGNmVieTZfZTVLX0p0VExWRDhTbzh0RS1mSFJnU1NHSFVVZlFoLThnWU1ZM0lvamZWX1pJb0NjU1hkcFdiQ21ENkczS0Zxci1jdmVfQ2xEM01WcnVnel8tMVkyWXVYUWl0RFE?oc=5",
-      "fuente": "Nos Cogió la Noche",
-      "fecha": "2026-12-02T18:59:27.000Z"
-    },
-    {
-      "titulo": "Carlos Ríos presenta datos de contratación del gobierno Petro en debate sobre ‘sexocontratos’: “Las 48 mujeres”",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaFAwYWJ0WWV0QlFpWGNnTW1qcHBGRUgzcFl5SFRZWDljVDRrTEJ4Y19ZYjNBZUpjVktPTE5QQmtYZTZqTWxHbi1oQVFzcnpRTFBXRWFnQkpacm1LRlU1S0F3TDJ0bVNsWkE1djAwVFR0TVhEb25DMEdIYmVQNTZfdEhYNjBrb0JKNDJKYTBKN2J4QW5KVE5DNVlzUXp5RlpnUFUyNjZvdFFKczVwSTVSbGprNlg5Yjg5MVNuamFRbUd3R0F5UGJsWHRSNGh4OGJubUxvNDYwcDdEYTMwNlNmTlktTjhucWhSdVRz0gHwAUFVX3lxTE5CTnFDT1FEd1JVMnhodExubExrMlY3SGFMUlVNcVZ5Q19aQjg3Q2x2b0t6MUczQkRHUDNsMkpVUHhKNy1QaWdzNFVFRFZ4VGluZXk1WDdhR2pkN1NsMTQyd1BRb2gwTW5Jam9YcHdFUTlHWlFNWjBFRUg1dS1SOXZzTXl4aDZtNHpYTTVTSHJRTDRrMzRZMFdGSTIwTWF3enA3R2ZvS3VsRnpZNy1SVm5ZTTNxMkdQUkhFWEpzdE9yRkJmTVJqVHpNS2lnT2t5OElGQ3NCYXljclNDRVJWel9iNzZldmJaTnZuenY2ZUxUdw?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T18:43:27.000Z"
-    },
-    {
-      "titulo": "Las cifras de los sexocontratos de Petro: 48 mujeres, 194 contratos y más de 8 mil millones",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVlYdGZnLUpYbDMyazVBMWZaWlhzU3NrUVlCenQ0TV9Rc0RNNlM5OVpJOXhGaFdYZVdRdUpYQ2htclJVaTNyRkZrZkQtRk1ZcG9wY3RFcW5rZW9MVVRzWkx2WTBZX1pnX0txdXpOOUl6NEUyd0I3WHJNSHprZGhzSzEwOC1HdmlDOEV4M0hvVEZXVlJodlJPeDNZUTZaTkotTFV4NkFNYUx5ckVWUGVDX1J4TjRUU25BMUtFRUZhSzY?oc=5",
-      "fuente": "Minuto30",
-      "fecha": "2026-12-02T18:40:43.000Z"
-    },
-    {
-      "titulo": "Dapre reveló que 39 de las 48 mujeres vinculadas a los llamados ‘sexocontratos’ trabajaban en plataformas para adultos",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSThhM0taVHRaZW9NOTB3LXp0T2JNZDlRbXR3Tm8xdFI1STFVZlRWemlCYllhM0FhMm5hdDZDVUR0bVFVTHlYY1pESTRObDR4eF81MkZmeVVUajVZX085WHo3aTlhMFItYWM2dWEzRU9mMUVUWFdWckpJdzVQX3RpQTZHSm9sN2lxeS1FQzRiT1Q5UzYwSzFwX0ZYZENPRnlHVUF6eDQzZGdlWTZxOXMtUGxkUGVzTDdUcUpDRHB2QnN6ZzQ4MEdvRGZieUZKOE9YRmRZWFowRWJfc29SNkFJ?oc=5",
-      "fuente": ":.Periodicovirtual.com.:",
-      "fecha": "2026-12-02T18:37:23.000Z"
-    },
-    {
-      "titulo": "“El patrón” del Pacto Histórico en los ‘sexocontratos’: mujeres con títulos académicos falsos y sin experiencia laboral",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc2lrZ3FKNGZ3SUNfOHJ6UzI2YWhjZThRWFZVb0VBOHl5cmNCY2xBMHU5Y1ItSWl0eV8yZEVtZWZ3QkduRkZVb0xzd1hSQll4RFNMUW0xVlJMMFU4VG0yUnI4VVNFckN2Nk41SXRLVDR6SzIxWXdsVkR0T2kwLUUwZUg0dS1ScTB2RWh5MGkyb1dLNnNFR2txbGgxUnIwYzROYmdaRTlONFRxb3Y0ZWRYSHVKbmxmMEk5Y2JrdTdJRWlQbHA5aUk2MVRHSGVDSTUwaWl2NElOU1BDQ3VaUkNFbnpLT3FoWFExMzV5Ry0tZkNSUjF0SEHSAfsBQVVfeXFMTU1KTGJHTG5ERU12cVBJeE1kUXZBRFBOTGFycDRMVS1ZSDE4Q0pQV3VLSF9xQXJjMEJYVmYydFVCXzVhZV8ycGVsZzVVTUp6QmpaUUFTM1pzd0oxVzhfcVU2TkpoTExDa0VEUkhlQnJoT2NuNklkLWdYSlVwQVdHSWo2cTNUZGYzdWlVQ2lYX0RZVTJnX1RlS2hJbF9MR1VuNzRBb3d1Mjc5aHQ3OGxzQ3ZFZVdNRlZIeGFFVFk2TmU4Wm1ITHlrZkZ2RGY4Y1BMaVpYTVZ3Y0JFRnRtVVVsMmJ1UGFTcFlSSTRQdWtnYmJZM2Y1eEN1M0lOdGs?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T18:28:27.000Z"
-    },
-    {
-      "titulo": "Siga aquí la exposición de Carlos Ríos, director del Dapre, en la Comisión Primera del Senado sobre los sexocontratos",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQODN0Um9MRE40S3hLLTkwVWJzOG83MUV0Z20td0xxQ0lmdEJnZjlQSHpWSVA4Y2FFNGNKVnpVZFp2d2xDeldWXzFKQnRfQWMwU21Kb0lySTR0SU82a0dkdHJIVGRPTzFUQTlNY2NYT3JYZGRLbEhUVUVKSnlwVkU3RF9WYlQ3NktOMVVvRnJPZk5UWXpSLVdIaTgxNjg4RW9ZWWowVk9rOTlmdXczeUpJeWtkTi1CbFpVa3dpODhqdWxpUmJjRFByV2c4d2h6VGJjR2RzTFBaSDFxY1FwQWY3SUloMVRPamU0bUNMUHlCSVpBV2hEcjAw0gH8AUFVX3lxTE1LaV9KLTZkQzYtOVVqUnN3LXc1dHdHaFJGdlQwMjVjamZnMjRTWWhtTkU3VWdDaHh1cWdyZWF1YjdjZTNGbUlMMnk1NWJnSlF3ODUtOS0tR3FCYmUwZ19GbW5xazJ6MEh1dzlIdHhTdWJRWWRZbWtYcDlmZEt1dVQ4YktKMVgwdF9QWFlyeWZ6MjZ4ZTEzM25oTW9na2FiRk1kQWFVQktYWDgwV3dUbjVSZjMzOFRFalA1ZVNab3F0cVJGMkwwR0RlLTNBTW5SX2V1WC1rX3Vkc2RhTUl3LXdBbFVJQW45Mms4Z3lCMkJqS2Q1OURoc0o0OF94bg?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T18:15:12.000Z"
-    },
-    {
-      "titulo": "Agarrón en el Senado: Iván Cepeda y Enrique Gómez se enfrentaron en debate de ‘sexocontratos’",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOek85NVJwbl9CTWxPamw2N055RkdJbkRMZExqaVM0TWk0VjBYZ0pkbVZNLUN5NlhYUGhfUzIyUGQtSWxZZU1QSnVialZlcjVJcFRYVW9fRWFVQ21BSEV1aGlfTUVFN1Zqelc2U0t1eTY4YWhVSjU0WTZ2V01kQTJpWnZWZzVqa2hZc3FKUmFpdm9aM0JZcmdsSU96RVFUWnNzSlpxNEJhWHB6VTBZY1pqYlFqaVdBSEJSa0I2UW5IY1BYUTAwSGdLWGVfdGhQb1VVVHBneVJB0gHbAUFVX3lxTE5xTUplUVp1Zk1YWkQ3VmVPMUo3cEJFTmxaZ0YyNWxFeldIbG4xNHBoSFZpdVNuSDdhS21sbF9FYmUyZjNrajFtUE1vaHdwbGJoNlFzOTVlYjRiT0JnQTNwWVVqQ18tbFJZRHNZQmlCUlFpLUlFcEUxZnlIN3ZIVmRUU3NKeEptNXdNcEV3Qmtoc1A2ZHdHb1g3bGdzWGpJblcxTWsyQjRMOFF5MXZoMmxKWkxrYTRxMVBJTWxERzBZOEFJTEszaVJpZ1k1QjRMbnJfN3V6d2ZHeFNhQQ?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T17:58:07.000Z"
-    },
-    {
-      "titulo": "Director del DAPRE destapó nuevas revelaciones sobre 48 mujeres y contratos por $8.028 millones",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEZWREVVWUdPOEtnUVdQQ3l1bV96R3J3b3UwY3Q0U0lzVEo2SGZfREpvUFRCYWQyTUpyYVM2TS0ycHhoaF95emRmbXIxQWZEdThEcFE1REstYVl1enJtSGQzN2VmUnRkR0Q0eTFTc1ZQM1ZMekRyQlZlcUVNWGIwNl81NkR0RHNVWGVLYjFSbkVkTlNqdmtCVDQ2MEh4aVJUNnRQbW5fbXJfYnl5d1VEbDRFdV82Nm16elNBOA?oc=5",
-      "fuente": "Tolima Online",
-      "fecha": "2026-12-02T17:39:50.000Z"
-    },
-    {
-      "titulo": "Procuraduría de Colombia ordena inspeccionar la Presidencia por los videos de Deicy Jiménez",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlTzA5U0NFV0c4cWIwNklTT3hEaG9ISHRmZHhQOGVqdXdxamlJRU5uMjl6Qnl3M3Exdk55eUNPUVhlYWljci13QUd3TFJEalhBak94UmF0OGhNVEV1dnM3S0YxYXlLbDBqX0k5dUV4dnd4OUxi?oc=5",
-      "fuente": "https://fomoera.com/",
-      "fecha": "2026-12-02T17:37:07.000Z"
-    },
-    {
-      "titulo": "Los ‘sexocontratos’ de Gustavo Petro cuestan $8.028 millones al año, según revela el director del Dapre, Carlos Ríos",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU09EYWwwdGpRaTBWWng2VUQ5RU5aLWw5RVBQeGMxQ1lrOGJ1NV9pbTV6a2U0dVhubW8tNUZqQ2RKRENLVUdPQjlzM3FGa0s1QUZKbXl2MXZvWG54SUlDUHNHMG1lT0JuRDNSa0pudXF4cGlUVU1lWk5jNXFpdHZ2U0NoU1JXTFB6OUNhT1c4V3ZtS0NlVy1OLUdLNWZNd195TjA4dUpxM2xHX0l2M3RrOUlNcWhLVW5fMERyZ3JEbDd3eXgtcVNKU1ozTU5Uc3hZdkI2N2ZLaXF2dUtHTEJ2RzUxVkZHRW15cFZjQlliamPSAfYBQVVfeXFMTTQtZmpBemJBYXZnWDNuTHIwYndUSTEzODZ1UmpRLXktZU9NNWZ2V2ZMMnU2bG04X2dEYXctOE5zZllyNXhfWmlYY3I1bmo5V1hMWU5NRGdRaWNVMU15ZjNUWGpXd082R1RaNHliUkNBOVgtSk80WXZWMGtKTmVqbzFiUmd5c0lYMXFrRndlY3ZacFhFWDZQY1BUSG00aC1iTDdEV3d4dlQzMUR2dmZXYVpPbmhKNXFNZ01PUXVoMVlvQUh0b3BlYVNVZ3ZSWlVJLVQtSGxCVksyWDlvalR0b3FUT09WMERsYllGVkhkaXdwSG1FX1Z3?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T17:28:07.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez se ratificó ante la Fiscalía en denuncias por presuntos ‘sexocontratos’",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZGZPenV4X0pXenhEbjNTUFBIbDRyNHMydDJVYnJpM0RUOWR2QmU1aUg2dTgtRG0yd1dISzNULXM1bjRoTUlVcDUzYk41RkhyM1JzZmpFOWRyNUhNR1FTUlg3VWtVU0o3cHU1N1poZEJpNjJPWEt5MGQxWU8tUzh2WHBwSVJ1d2lHZkpvMHYtM1lkQ3RSV0RmblppY3BkcVhTeGtJU2hnY042d0hUMmhR0gG0AUFVX3lxTE9wY28zSEJ5c0o2SnM5M1lDWHA2bC1KZl91TkZtUTNHc18wOUVRSk9KZzhPN0E5SnVQVzEtaFIwejNDdUx3SnJsVDZ0dUk1dG41U3RObTZEMTVIeVBzeTVOUmFFaXo5OFFOdHQxb3lucmhha0lnTnhHT0dmTGQxUVduM2pjNENaMEhsTEItb2xRMER0RDZ0dlh3c2phU2xodTBtOG8yVzlMRlM3VlFWMUN2cGhXYQ?oc=5",
-      "fuente": "Digame.com.co",
-      "fecha": "2026-12-02T14:40:25.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez ratifica ante la Fiscalía su denuncia por presunta red de favores sexuales por contratos",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWTd3UkhkQmRGR0JTV3Z0ZEVnUWttMzU5V2ZKZjBobEk3ZUxHT3ZtTkhpSk1ITHYzVFZuNjBsT1M4OGFmcFZJTEJqM0U5VVNwNV9GSXlWWnRXVVJ1dy1yT2pwbF85NTQyRUNobW1Da3RYN1BWNGRPemJVOUIzWWF2LU9vRUhCRGgtT1RFN2RqaHUwZm9GQkMyaWJiMmdjUUNnM3pJUEo2WWpjdVJ0Qzduczl5YkduV3B5Z0oyTEctbkhxTFd2Z1lWNC0tWjBub3dMZW5NM2JHbkF0azEwN2c?oc=5",
-      "fuente": "Seguimiento.co",
-      "fecha": "2026-12-02T14:01:00.000Z"
-    },
-    {
-      "titulo": "Se conoce lo que habló Deicy Jiménez durante 9 horas en la Fiscalía: mostró pruebas contra Petro",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkJQWTlIZlhyR0NqTVJXdGJYQzBvU0cxQTluTFoxNm5YRlV2bmlid2RHTWFUbXh2Y012ODRja0VYTS16MFZFbEM3UWxzN0l1YlpROXl5WlI2RGpwcGFBb0xOWk5uS05tUlU4Tlo1TXlZcWRiazZNaFZMNEQtWEFlYkw2VFFHTnRQa1c5OE9pRWNRc3BKMmNFTXVn0gGfAUFVX3lxTE9JODVfZXlXX1IxazlFZzJQTlJRdTVHZVcwWWJ1ZnlVRzZPTGNSbGJTdmZuMEIybTFZUURHUERqNG5DN0pvdGFaUHpLOVRIM1FkSmtrSThkQjhWcHpVOVNkbGZlbUxNc2JLLXZfUWw1alV3REZvcU5fMFVwYUQ4UW0ydF9tbkROQ1VuWjNOWkxkbWpsa2xsaUlUVERFOFhnMA?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-02T13:40:58.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez ratificó ante la Fiscalía denuncia por presuntos ‘sexo contratos’ y entregó nuevas pruebas — NoticiasBQ",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4wejdiaklhN1laMG1PQXdfd01IUHJreEx5S2xJUTQwLTJlZnl1MzcyNnZ6WUc4U1p2WGJ3?oc=5",
-      "fuente": "Howl.Link",
-      "fecha": "2026-12-02T12:06:10.000Z"
-    },
-    {
-      "titulo": "PRIMICIA | Caso de las 48: Deicy Jiménez se ratificó ante Fiscalía sobre sexo-contratos a cambio de favores sexuales a Petro",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQelVteWFwRV9jaHN4eUNQWndWTG5xT1JGeGw3STIzQ0RHeUhWTnhWV09wc2dtc0FDRDRFX2ttLUtxTzF6RVQ3M3Zma3E3RjRLQ0pOa2NycUJfS3pNOXFqWHdKMFFYUTBMSHFxdTZLR1ZySVJxTUlickl1NjluajRMZGxDWGQ4aDhhcXpzek45dzlEaTRHeUhlTGtQZlJJNHgtTXdhc0FlbWlGS25iU3VuZGdLUHlHVl96Yk9VODZJWHdBdGdwQVBkTnZ3LS0zd25DQkxOR2NLc0RKM2hGbTQyX3pydTlSOXlSekFXcHd30gHuAUFVX3lxTE5jTWtPSmNWdVFoSTFjcXJySEtRSnhuVkFITGdNVGpCSFAtTzV1SW9zS2hvVTlTeFlHcEFIcWNtQVUyaVNZbTJCM1c2TGcwVjRfLXdkMjBOMTFydm5XRUYwcHV5azF5MTFaZURKNk5ka0s1eFo4VmpyRWM0WS11MGxTX05WR1gzekNKTnNCS3NZNmxLWVRJSERDTTR0MmFIN0oyVEtWQU1kMlBIa1M1SThYakZSUE5NQkJIQ1hVTGtHdWV1TS1nVHQ3MUowTGVmc1NSejlnNUNNNmlpemI5V0RqZ29RWldGV3FETkt1eFE?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-12-02T03:47:34.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez ratifica denuncias contra Gustavo Petro por sexocontratos",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGQzdlpBMDBaM1M1Y1VwdGhxZDMwcm5wWnNYRHUzRTliRWVVNDFKUzl6ank1clNqNjR5VExtUlhlc0I2ajhycEM0c2NYOFJoZ21NTWVRMzN1cmo5akt6MDZBbC1oS0JWQzZXZ0JqS2ZwTVNKdHlrVDlnQWtmRjMybC1rejdqQTk2M1RGMHpB?oc=5",
-      "fuente": "El Congresista",
-      "fecha": "2026-12-02T03:37:00.000Z"
-    },
-    {
-      "titulo": "Tras indagatoria ante la Fiscalía, Deicy Jiménez se ratificó en sus denuncias contra Gustavo Petro por presuntos “sexocontratos”",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNnQyN2Mzb3Y5ZTdwZVdjay1rZWlnUnE1R0ozOWhkZmlPTkdyS2dfVnJpTXZaWTJVb2xYdUZYZWtaUTZSdUk2cVg2OGI4T0l0N3pDUmEyNFU2UElsOTA5aWxsd1NPUU1ndlpVekplWGlLcHdVZ3NkYW00Sk5PSUcxRUZQSWVLSl9pQmxhd2NMb2wyU044QmFhYVJfampSTVdwdTlEMnBjMmo4bjNRb3NpT3l2TEpwbWFmekxWTGk4VmZCVldNUHlXRFJkeTY4UjRKS0VkNElFRlEwajV4VmNuZG53bko1LW1fWkVYd3J6QjN3SzVKOUIyUDJjNFJzQjTSAYQCQVVfeXFMUFBZOUMtMGRMMmM5QXlpa3JRS1BlR282cjRtaWlEUnJma1RsZ3RqRFpreElUZmlISHdENnZQMjBzZHJ1dWtHREVSNGdqNFZoQ2oyNmhUTkVFcE1FQVJoV3FwVk5BZzg4MkJKdGxHczlqYTZjZF9WX1ZlRGNVamthZmY3U0VZV0h6d3pMemhWVk4xTWE0Ynd1QTViVldJT0FiYmMtdkVVNWpVOHhnV2w4N2NQZ3RUb1YwWkl1RTV0VjNZMTMwWGpOX1JFQ2ZkQzZqcWFXVjdEUnJVd0N4MDVjNGdJa3cyV1pjZjE4ZVQtbVV1Xy0zUGg1aFlTRWgySzJJb2E2UFU?oc=5",
-      "fuente": "El País",
-      "fecha": "2026-12-02T03:06:27.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez declaró más de seis horas en Fiscalía por los ‘sexocontratos’, ¿qué dijo? | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWThpVnRYVW0tcXQwaExvQmcxd280QUJjRkVvQlgxZFpNZ2FoaW5qRWIxZWIxZzZaRXZTdzdrZ3NyTVo1Y2VWYXNqTFB0UXhKYWhOdDNJcTdUODVPVDVFaGI4RWJUcmtGZzZqQ0lCVUFYc0hwRUNLWVJIWmliTnlPdW1xeHowbE5obHEzY0RETkhCUlc2Vm54SE130gGfAUFVX3lxTFBqbDVGbDh0eEs4VnhPaVIwME9YaGNWek1CdVRvaEN2RXZpOEt4bzM5TGxjSVRqVGs2SGtfcDN6MGQtWHZHZmY4bkVGa3MxRmlWSEpibVRIWHhJQS1SVFJQTnpzUFlUcTUydWE2bjc0WkVzM1JUcGJ6dlF6MHE0R1Bvb3NIQW0yNElJUHBaal9XMmJwMHUzUW1ZbHZGV0dGZw?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-02T02:23:57.000Z"
-    },
-    {
-      "titulo": "¿Qué dijo Deicy Jiménez en las nueve horas de declaración en la Fiscalía?",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajg3TTNXWDBIdVVqUjQ2UmdJNWRHY1FPUTIyT25LaThyblpQamJYQU9lV2I1aEpuSFpwQllvVmMzVGVOS2dCY3dVd2E3RHAzZ1VUbEhqa1FReXY2WWgySXVYdlV3d2JseFZWNV91UjkwNG9CaG8taDVjOE95VjBSUVpfaHpUMFNkWUh4eDdrVWRQLUduc0NxMWU2ZHJOZmtEbm9YSnJUSlh5VW5Xb0VJMWNrM0pqYVnSAbcBQVVfeXFMTWtoMno2YW9oNTBVRkVDdmQ3ODhNNW1pWkFsWHQxNzRwRk9UWEU5U0V2OU5oWHJoelY0dXU5SkdJbEVWVVMwSE1IYkRjVDFvY1ZTb0lkUGNlMThEaHNmWGtEYlRLeHpWRUJzMTdFY1ducTJKY2RFUlhnbVFrX1Jkc09NX290eXhtNlpUR0lpaDRZZzNUa3NrTFNCczdMcExVZS1oQ2t4WTJSaVNUYzlpSC1xUG9DSG9N?oc=5",
-      "fuente": "Noticias RCN",
-      "fecha": "2026-12-02T01:55:00.000Z"
-    },
-    {
-      "titulo": "Los ‘sexocontratos’: Más de ocho horas duró la diligencia de declaración de Deicy Jiménez en la Fiscalía",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVmNuQXVoUS1wYnktRk5qcW9Td3hSR2RQNG95bUl2YUNkOVdLQ1d5VHVXalVOb3R3VXcyWndrVDFaZm1Rc01HTTNEakdDMjNTZVE2VUJLaUtIdlRUeWdFeWNvOGw3SlpuNGRldjFDakhMSGRWMG4xVUZYaUppOHQ0N2pHbXB4ZGV5czhUNmxsTDZGSUZHNlI3cXJKQTBJNWRrQ1V4LWhmMXFxOEVScUZPYjRCYXR2VzgxM1J6ZzVDa3A5WjgzQTBzRm5KOWF4dW8yN1BLOE0tTmVxUlBEMUFUTUNBVQ?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-02T01:35:50.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez habló ante la Fiscalía por caso de contratos a cambio de supuestos favores sexuales en la era Petro",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0k2RGJlRkxINUFIUHNXaUlka0otWTdPcFdhOWJxa0xpeXRnNHNtaFZKV3IycWl2WG5zMUV2SVlOeGFEWk9NNEF1SlZZdjU0eGk5R1kyQzJPeDNDMF9fT1NjejNBR1VUamZ2S3JfQks3ZktaMUVHNUM0RFRnTjl6N25YbVN6S2ZSNVdCZGhON01jT2dhSGduVDZEbFdGVUVFOEEyYmxjR2dDOHVyaVZDU1p1WUotY1hJRW4waHdaYk96akl4bE4wOV9reV9rNzByd3VDYW9mcXF0X0RlMUV0MW4wNFlvOWRBTUVJaGFhbGtjM0lYQXfSAfsBQVVfeXFMTXczYWZkVlI5dGxkQ1FuZnhpaENINWlDUFBNREVJcEZ3YV9tRk80QUtpNUJWOXFjaU94NzE2dGNLZVIzNTJrM3RBWUMtS2R3bXA5MkVkdnNDeTYtcVFwVXFkajNaWGwzMzNQSEo5QlNjUEJkQ2h6cDEtMzlHcHBhTFR1Zno3QWlZOWtUUEpqNXRWVlVrWFdXanZqaXd5anBvTm9iNW5DOVNUUHhUX3pfMEZ3eWRydmhCelF4MHZpeG1leE1SM2dTRWJFSXRyaDFSV3loa3BzbUxkVkFsVEdGZl93VVFja1Z5YTE2d3lmbjk3YkRQU19tVDRtQnM?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-02T00:43:19.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez ratificó su denuncia sobre el presunto pago de servicios sexuales con contratos en el gobierno Petro: declaró ante la Fiscalía",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPT0E4Z00xeE9SdmJwWFprMHZVbjRWSW5hWVp5OGRnS1hsZ3lsaUNoUnlTbVk1c3Vqb0dMUDR4Y0J3T3BXQmhHNmtpem5FUkpRdXJ5MUtEWmwtd2J5SFA0MkpaOTAxNlZtLTFFN2xTNlFyb3JLUEVaWms4NnRldmpILUdKQmxwUnpZZEVhRU5QRV9SV1ZvN21qR0hQRHVJSnViS2lQdHFZUzF4TW91ZEd0b0VXcGJxLTR4V2doYmVYMWRfaHE4TkIwTkt3LWxNY1ZEeDBuNmlKRXNidzNRQ0NsNEV4LUZELXk4X2tsdFY3cmNyeHEzOUI2aF9hOC1aWi1mUVRMbTFBcGVabzhtQ3VDNjVR0gGsAkFVX3lxTFBoS0ItanlZSFIyVkpvZWhvYlEwRWN6cmNjSURnUVAtbXprMUFvdWtBTTZEdmVybW5qZHFvelBCYnBZQWFCelQ5cGRaVXFnU1E4QTNzQzhhOFc0SVFvV3FZOVlNZzVxVWRYbkNwcThUWE5qTE9PYlNZR2J5TE1YRElTdHFCWU4xWDdYOVdFWW1rNEdmZmw3ZGVYWVdxczRydmh3YnFMNHpzTk5jS09jVVljd0ctRnE0NEFLTDN6SHFVemdRMl9SODEtVXdzLU9TWmNVTXBmZDlvaWtvSzBpWTdtc0I4b2pNdTBWTHBQMFN4VDN1SURSQjlqUEduc0dLTXRtYXhtdHVCUmhXWmxfdXZYRDNXSVROTThFcnZFZjBjc2dxbDJEbDQ5UjM0Ug?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-02T00:36:00.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez se ratificó ante Fiscalía sobre sexo-contratos a cambio de favores sexuales a Petro",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYlFyTVp6NnNOMVJMdFc0QVJqWi1EcUwxSWFJbXN5TkRrcDlma3NQVV9pWm9aVWdUSUxIVTVMVVBvbi1wclZ5dU1DV3EyZlZSUWwtY3g2aU56MWtwWG5MUFh6RnFRM042cTlOMDhralNiNXJIeG01UGt6RkRmMW9fdnl3OG1BbW9JTHROM25QX1dFR2RnVnc3c0tUY1JiRUFlYXJGSURxVmZoYnY2Y2ZwRG85NjVURERxMm90QmhsNmxjWndpNThFZGVCZWRBaTFjMWlTQkdhd1NCVzFsbFFMNmVsenZwWUU?oc=5",
-      "fuente": "hoy diario del magdalena",
-      "fecha": "2026-12-02T00:25:00.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez se rafitica ante la Fiscalía sobre escándalo de \"sexo contratos\" en Gobierno Petro",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnQ4UjByR0lyY1NlTEhxTGpLYTNuOTlPaU9nd2E4ZnJ2czM5VE9DVTBjUlhBM1lPc0xPckFEN3pvUjE0bEszUThJLXY1MEctX0JWeFBwVEZnQXRZakk2TThGS19Ga1k0OTdxa0VZelZ5MVhTR1R3S0NqMmZEaWpLaF91c2k3LTFjTXF1V0JXTGxpdDZaNlhhZllPdlVyaGhSNmNkWDhUMEpMVGlPMjB4QjRNeTlrVEJlbFFQbmhUVHB6Q3ZhemhmeWtSR3JZd9IB2wFBVV95cUxOSm1jNlFKanNTRmdpcVVaTUhMa1JGM3VNVFJjVTN1M1owNm5ZUVJMS3hUZEFNUFdKZzNTdmpHLWRDNGpmWVp3blV5enI1d2dXZkNXU1ctM3JOZGNYM3BLcUNPcWJHVklCQ3VPdWtLMlgtWE1yTmtCclVPazJpYk84MzR2bFN4UkZsUXZqWTVLTVBtMW0wWjBmRi0tVHlkQllCTkNEdkQxVVFfUWNNczV5NkF2aElvbF9jUUhoUVV2cHB5Z3g0WlIwaVRRem5vV0h6TkJiMHZFSDF5S2c?oc=5",
-      "fuente": "Blu Radio",
-      "fecha": "2026-12-02T00:13:26.000Z"
-    },
-    {
-      "titulo": "Presuntos ‘sexo contratos’: Deicy Jiménez se ratificó y entregó datos claves a la Fiscalía",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmVtSHFvdFE5V0N2LW1MUzV4Wmp1RVJsdVR1VER3eDIxZGlqWFJEOExRdjZhaW1rSloybmJGeUxTSm50eUtiRk1SMldZLTNVQTB0OHY5ZElua1pyMG4zREg1Y19OdG9BckVfZjEyOUkxZVo5WmRIUEE5Y3hGbHFlc3VkOXJpTUttZjJBdV9BSUtfWUQ4S2FEU0RjSG1rTzZ1cDlQWURxWFhhTFNzMnJrVE5NUlVvWkFjVFpoc2x6RdIB0wFBVV95cUxQV0NQTzFfLVB1Ym5FRWJrT3hFUkpVdF9kejRnVzQ0MDBSd2d2V1VBcFhFWndXR08xZkJ3TUJCNjBNTGhBUFMteGxicmZZb0xOMldHSS0zT0xGWTM2S2xFOEhfemxTTXFTMVpVbm1FQy1GOWx6V2dKZ195cTlrVnlsN0VUYVF2bzQ2YTMybWdTemxMNnIxdjNDNWxfbGdIRWo5UkpLZFVYamZSdlhMdHR3aE9NZ05OTGRWbEh5Z0ZTT195cGtJeC15Y3FIN3Z2bF9oR1c4?oc=5",
-      "fuente": "Caracol Radio",
-      "fecha": "2026-12-02T00:05:39.000Z"
-    },
-    {
-      "titulo": "Gustavo Petro no se lo imaginaba: Deicy Jiménez confirma contundente decisión tras más de seis horas en la Fiscalía",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMHM3b0lKc04tMnRBTzd4T1BFNTdzdmQxNFdfb2oxSEVHaWxUR3p5Rm9tNm8wRUZDTFdhd2FVWWszQ0FteXJnSG1KVzNnU0szRE90aC1ZMXhkTnBEMHZyX0xFYW1NWUttTVhMdzY1V2NYVm1scU9NMDl2MGZpbS1aZFJDcE10RGJUdGdFZVdOcWIweEpLbE5WRjZqWjN4NWZneFJPZTJOQ1RFVGZYWTRyclNFb0VSS2F1U3NBaFMyOTlkLW5fS21uS256c2RsUWpFU1I5TEU4cTJkWHFtRDROQVl2UG9XTWVFWnZZOExyQjNHdnRZbnBZ?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-02T00:04:39.000Z"
-    },
-    {
-      "titulo": "Caso Deicy Jiménez: Procuraduría ordena inspección al DAPRE por presunto interrogatorio",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMjJjMnJrUGJ1Z2lqUDBvWXhlVXl2UEF2dnpCOU1jRUVHQVNQY1Q1WHNmbmZmX3hJZFFiNHd6eDl3TGRCdzFPM2ZFNXhZdlBNYjZrajFqckkzV1BvcDFTZ21HZi1hM0hBWDNlS3hGV0VmakgtQUp6dEc1WUxJX0pFbjVpQXEyTkFUZ0UyOWlCRF9TRjNxTzloamdwOVdYTHdxSWQxWEI5SndLVnBlYzl1MlV4WjF1Q0NpSVBVS2xWajcyN3o0SVHSAcsBQVVfeXFMT0kzQ3B4WFZhVURNOGVnR0NBc1A4b085MnFxczN1U1pNdjd4VXVpcTlSc3ExVWFDTlJqYTV0UWl6ZUlOYkVFelJTbmhBcEtrUEFfVE5oanJ4VXBPSGpCc3V1RHJtQkxsX3BoZmlBSEtTLXFla0lweWY4UU5JTk5wYndIYW5LYm5hQ2tyanM1OEZZUWpPdUNTcm5rS3JwczNHRnJ0YmtzNTluRzBYNDZIR3NMUUVlcmRELUtpTnhSQmhvbUJFMl96UUlUQm8?oc=5",
-      "fuente": "Canal 1 En vivo",
-      "fecha": "2026-12-01T23:01:18.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez revelará 'toda la verdad' sobre supuestos videos íntimos y contratos con Petro",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRW4waWZkaFNaamRyMlZMa0hXRkhfMkU4bWNXd21tQy1LWHRGQ1V6YV9FMVFDOXVqZUNYaFBfaHBSNjM5bHFIaThoRktWOVF4Ti16RDJPS2xWOXoxMTNMVkR2MGNwWVJnVjJpZEk3ajM5MElwMVFEMFBaLUlGcXctSHVVR1d1WGJwSDJtanhLMklVRWZSX05ya0dEdE1JOHViUWdVVkU4WWdnNUozenNNMUJ4Z3ZXVVBmMi1qSnZ3MmMtRExQSFNyQkp2Ykg4RDRRa0E1WHIyS21oOWJQYVE?oc=5",
-      "fuente": "www.laprensa.hn",
-      "fecha": "2026-12-01T21:23:00.000Z"
-    },
-    {
-      "titulo": "Procuraduría indaga presuntos interrogatorios a Deicy Jiménez en una oficina del Dapre",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckJZTFMtN0ljN1hkMm1Cc1ZEd3Z4am95MWVEc08zYk0zUWtlVklnUFBrSEtCNkxvTkNiNEJ3OW5ycXF5T25RNF9RMHlxNXQxdTlldFpmRjVHR2ZCTkRKLU1fcmdtVmJEa05abTVNbjlxTE5tY1BaOTRleklKRjZRd3lTNnk1OUNwMm9CTktXSzRQVl8zS3d5akJKNU1tcC0ybHNsd1hNcExHdjIwLVdz0gG0AUFVX3lxTFBwMWJHaHcwNlB2WHVWVktvdk01T2tUN2hHMFF3MFY5aEhUYXBXbWZrS0FhcFh1UFcycjBzOHhoY3VMUmtwZERqc1BOWE5FSHVHU3E4aTNOeW5vUzFDRWdPbzNySVZsbk0tNFpXaFVKdGt3R2VDdGZYRTE4LUtmaDBVb0w2Sm9PZGZQa1RNMlhFOU00N0tueFVud1RrVll2YlpEYWNiTE5qM3ozWTltNXlhN3lkVA?oc=5",
-      "fuente": "río noticias",
-      "fecha": "2026-12-01T20:50:17.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez llegó a la Fiscalía para ampliar sus denuncias",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNF9mby1UVzdKV0dwbzhKTzhfV3VOVzdrRHZMd1VIOGowSUE4d21QbFNZcmFxR0w5OThzVk5ndFRkT2VFTEJuQzFjZ2E0YUxSTjVIc04xMFBZMWpVUWNQY0JUaFphLWlmNFg2UlRHaTk4RWZ6YnJ6U0FTbElFZ2taT0lpLWE5QURTcjloLWhhVkxQYXdMNGlYc3lBSk9fd0NfWDBXcl9rcDk4UmpQ?oc=5",
-      "fuente": "Vanguardia",
-      "fecha": "2026-12-01T20:39:00.000Z"
-    },
-    {
-      "titulo": "Procuraduría indaga al Dapre por presunto interrogatorio irregular a Deicy Jiménez",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3JGajFxT1FPZndIdW9SSDUtSWlLM1lQUjhMNURIamJiUlduNGlzVXJhWnhPWXVoV3J1Z3dzSFBSX0FoZjVrX1YxaWdWTHZ5QkN5NDIzbHBHTk5sTEdRY25BRmtKQnk2c3BudTNGODBTOWhFcGxrMjc4Qk1QVEdjSHlLN1Q2MU1FN2ZXVjh1bVI2STdiMTNnMkpMTHNFSDJhS2VEdlhTWEpSNlhsTHlBRg?oc=5",
-      "fuente": "www.boyacadigital.com",
-      "fecha": "2026-12-01T20:36:08.000Z"
-    },
-    {
-      "titulo": "Nueva cita de Deicy Jiménez con la Fiscalía: “Estoy dispuesta a contar la verdad” en el escándalo de los ‘sexocontratos’",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOY2lQRGFHUjdGWVJOVUlvelM0SEM2ZDBEc0tuODFwVUpUcjQ2NWVaak93anRCX0FwNW1najZpeW9HUnk1VnN2LXlIRUFtNUgxMFhXdVltOG40VGN2eEtuRkpoUmk4XzNraE9WMDlReUYtZDQ1TFA4Wm1Cc1VTSjlSeEhhMDJOY20ycW94eDczeG5obVVlN0V1MFRNaWZQYzE3RTZMVDZESDV2WDJRdUhtY3lMWHJxbE9sYW1reUxkOXYwa3Y5NGZ2UU5tRTNVZGIzQ01UTGtJaUdVVi14T1NlUzNqYUJURHluUWtVM3lobVJQN25XMkE?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-01T20:23:55.000Z"
-    },
-    {
-      "titulo": "Procuraduría va al Dapre por los videos de Deicy Jiménez",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcjNjb0dYSlg2UEJiQ25UX2wyZEUwWVFaNWV3dUFfbFdwOGI3aWF5MHBJeU9WQVZXNDBTRV94dU1zUVhxOFZCUW1aWDNacTdWYURKeWw1WUJRN2VDWDBOa00wQVpoWE1HX2dBRk1iWU5YMkJNbElwYm53QVN3R0lCOEVXdTd6RmU0VHdr?oc=5",
-      "fuente": "CW+",
-      "fecha": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "titulo": "¿Quiénes interrogaron a Deicy Jiménez en Palacio? Procuraduría indaga a funcionarios del Dapre",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOalV5d1B3R1JlVVplS0ROTnA1dE1tNGpneUswdFpuZ3NxQ09jNGNVcTc4MFJUcE14SWZFaXU2UUhZY3J6Y2FkVFFJdWhzOXk3RHNxRmFQOGFxOFJQRERTN2V6aVg0aloxWFNpQlZSMi05S2traFNDYVB4ckJPM1JtQWRMUmNRUG5TS0NNdmNTQU44TnB5UkxTeXdOQ2JyV2hlZnlyZldHRW9FVkVHa201cjhLcnRyUjJNM3Vxa3hxZUhkdENfLWJ0ZTlPY1jSAcwBQVVfeXFMUDlUanFZOXliUG84TWRxeEVyQm1fSlNNb1c5Um1Cblo0amUycmlOTzZJVWk2U3p6Q0tWaGVQLThpa0VteU9TN1Q3N1lqa0drMUxWeVlPRkMwY1VMNXlGRzlLeXc2eVpVT2d1dnRaVHlYcXBtc2owcU1CdkFsMHc2YjZqemhVZjUyRFhsTExCRVQ2WUVDV29qMGNIa3YxeTVEQndqTW5HSXRub2tpNW81OWtfQ1hrbktJLUpYREpiSG9OcDhPQm9sbEthS1Ey?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-12-01T18:46:28.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez: “diré todo la verdad” sobre escándalo de sexo contratos y el caso de las 48",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSlVxdE9QYk9tLTB5ZXRFb3M2SHZnMWhabnE2dEFveUUzT2htREU4NURETlZMQlRkeEtZdWxJNHktWU1RRmpLNW1Ba05lWF9uQ2lYWi1OMnlmSDJHRFFFcVhDNGtzVDkzOGdib01mQVVHLUh0T3laUUJGemVFRDlrdG1TMmJQT011VGdiQlM0UW5pclFST0dhbkVKNjVSSERF0gGgAUFVX3lxTE5udlFQdFFKZ0lnRzRvUG9SR0ZPYmtKZG50Nk5FZHF6bGx2Qndpa0Y1STU1VFNSbVVsRzA1QVoxeFNXOEtjRFBSWTFfNmJhTW9hQWxBY00td25hRjB3MF81djhGaTRHUWl1dWxaeEh2b3RneVBGTTV0eXkxMmxWQ0p0Y1NwZnE2T014dFNxc3BTcC1HRzBQa1ZaMHJORmZpclU?oc=5",
-      "fuente": "La FM",
-      "fecha": "2026-12-01T18:12:57.000Z"
-    },
-    {
-      "titulo": "Defensa de Gustavo Petro denunció interrogatorio y grabación oculta a Deicy Jiménez en el Dapre: “La Casa de Nariño no es un despacho de policía judicial”",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2pDUjloUHlmN09OZnc5SU1LRld5YkZLMVpEMWlrYkZtR2hRLVI3N2RJWHI2MU56S2U4RXVTTlV6U2RfRC1vNWdyQU1pLTlZWmplbEthZTEwaU84d19ISktaSi16YzBUQjJNZllCa2hzTWI3OHBNZ05tdlByTkwtd2s3UUdwalNhU1ZWSzRQLUVTR1hBN0U0eVFlWXZjUjY3OTZXU0l4VlByNXp5ejdrOFh0Sk5KNWJPSVNfLXFhNjNVVFdlN1VxekFUTGROSGxjWVVXdC1hem01ek1JY1FPVDhSV01WclNRSi1WeE5ORHRPQlpUX2FvLVdobXdnN283aGJNOGw1ODVRY2dRbDA3TkRDV1BWYXhoMkllUEpvUUpQZ9IBvAJBVV95cUxPSDFNbnVzTWJGMHNZM2pDMjZpUTRLQVE1T3F2dm9iT25EYTdpelhUbWpZN3lkRVJJRE9HQV9xeEZJY2FKYlZ3SnVqeU9HeUJLaVR6RHVaSkNuX1pUWE1pMjhSLU1jVkNRdHVpQ3BDcFBjWlpab0dHSzd6eEdhamlLdWszYUJNZlpoRkZjNkVsN0ZvT01zVi1xTmZZczNjeUtkTjJSaEFYQ0RodzZLSWxkcE5wZ0JoUWp4a0wxbms1UUZLdk43ZUhMQVktNEtTRGp2ZHotRWIxN3lwam84NmVDZlMwQldSMVJickxXSUlCZE9FaENEYVUtTUgtdklNaDJCQm9BaDZmakJFSllBemdZOVIzZGl6cngtal9aODM2UlA5SS1CallId001VzFaM0Rza2pnRkI5Q2lBdnVT?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-01T18:08:00.000Z"
-    },
-    {
-      "titulo": "“Diré toda la verdad”: Deicy Jiménez llega a la Fiscalía para ampliar su testimonio por el caso de los sexocontratos | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0prRmhuTXdEdGFQLXZWY1lEc3FRQnlnQUtJRjlIaEFZY1poeGtXTk9PLWhuUVlYR3BzY2RFRWFfX2VIdEhOMWdMQXVUeU9QQllCTVhxTzVJVVlWeUNwMksyUE1wMUxxTV9pbTlUWmZiV2VzRndrLVdTWGxISTRHd19iR0xaWkZRQkhPRkxRMTktOERaVjRXMmwyejlRZE00OUwxZ25vbjBRVFNTQ3VSM0FEc3nSAboBQVVfeXFMUHRPc19yWmpDNU1FSWE2SXdYeUZzTzFqVEJXMmdwLVllOXh4VkwwTXZwVkpfRF9kWGJBa29yZmxyLWh3MHFKQU1QVGwxWHVpT0QydDdhYTFaSG5ZRnp6T2REd29ubnpqTG9oMXZyWEFqZWlzSFJtOFNHalhsaUFCbDk3elotWjBSS1lTRFBwWVQ4dEJjdmVCT1Nsb3g2WnhVSW52WkJmX0VKU0ZGcGlyMXA0SUJ0aC1HUEd3?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-01T17:37:04.000Z"
-    },
-    {
-      "titulo": "Procuraduría abre indagación por videos de Deicy Jiménez en la Casa de Nariño",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUm92S3k0N0ZZTG5ETW9Hdl9Tdy1DQnpLRVJtRTJ4LXNNS1Y3NF9CWmhUUnpCcFg3cmt0eXBYemFic1l6MXF4VnRxcXZCZVlQYUc3S3NWcG1YdHlVN2lBa0dMbVZ2YjAxM290SzlrZEZYWDhqbHlCWkNHRkZTUFNudGE5OHFtaHZHM3FQbVctX1hJdmxoanE2T2x5RmdxSU5kT3hCc3l6SlNNYzJXamc?oc=5",
-      "fuente": "Colombia.com",
-      "fecha": "2026-12-01T17:31:26.000Z"
-    },
-    {
-      "titulo": "Con indagación previa buscan identificar a funcionarios del DAPRE que entrevistaron a Deicy Jiménez",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObUFHZ1FJTEkxOC1rLU1TRVlLV2FGQWtLVldLVUpPU1dGM0tlZ3hFbGVTd2F2Umptd0o0Z2NLOE9pQzZ4ZDI5dEVlUmJ3SHdkYzQxNEZGWjlZdE9jeGRGRkN4UkhQSGJ4YnAwbmFzNDBsVEVnSlJtRmh0M3phalV1RmVPaXNjU1NvbkRoTkJDQ0prSmZycUZYdDd6WkZTMFNRcWtpSEkyS2RIeDIxdWx3XzBRUlhrdUxRbTBaOFJod0xPaEN2elZGMXFRWWxPNGl2SGRLaUpVY21abFVJRGc?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-01T17:25:20.000Z"
     }
   ]
 }
