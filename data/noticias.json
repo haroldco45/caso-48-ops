@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T23:33:14.201Z",
+  "actualizado": "2026-12-17T04:57:47.704Z",
   "noticias": [
     {
       "titulo": "Deicy Jiménez afirma que a Petro le gustan las mujeres trans: «Conozco a una que estuvo con él»",
@@ -626,6 +626,12 @@
       "fecha": "2026-12-05T10:03:00.000Z"
     },
     {
+      "titulo": "¿Quién es Alexandra Fonrodona, la mamá de la exministra Kadamani señalada en los 'sexocontratos'?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGcyVGFJcV8zOG5Bd1lsQ3FXTWc1YnhmY081d09RN0c4SU90Z2dqRzVYWHp1Ymo3Z3k5Yk12SFZrSnFrbXRfcllYa1pQLWpUQlEwYVVEbkpVTDV2RmZnZXMxeUZSd1JxYzhkN1dpWC1VNUJvVlliYmdGajNOWEdlR3c0M0FLc1hIN3dFTUc4eVZXcmU0YVU4Tg?oc=5",
+      "fuente": "Minuto60",
+      "fecha": "2026-12-05T08:00:00.000Z"
+    },
+    {
       "titulo": "‘Las diablas’: quiénes eran las intermediarias ligadas al caso de ‘sexocontratos’ en el gobierno Petro",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMTFuWDFKdDZQVHliejcyLVdTY3Y5T1EydEM4ZHZRQ193ZGx3dXB6cjVIeVpObTl5aUZ3c0t3NmpHM2pQUlRhcUhLYXlhN1FaUG1NWFdDODQ4RVpISk9mUVYtdl9sM2Q2VXQ5ZkN4d05rVnI1Uk50Rm9mRWI1dEJ1RF9wclBtMHRFTVM1cEdUanNYUnJJWXBOWk1tSUhJS0hMR29WUDIxZExjX2RQbWZCZFhVYjJMUU83QnVLT1lMZGZHcVBkRDRNc0Z2YzltZGJ6SzJvSEt3aFRySVh0UHlFU0NxalBrODTSAewBQVVfeXFMTlgxNGVmdENfRUNPdEo0R3RxYlZSSkw4OTdWdW1RUGpGNHg3X2htMGxRVGdxVXYyTVdPZ3NtbHRjaFdMSnIzaHBSb1JuLXdEZG05V19ZY1VxZlo0M2tMRktKYWpKMXJDb2RTY3RUYUJHTm8yNEN4Zm04bGloTk1KSFZuVGs4aTdzcmRnUzU3azRESU0wY3I4RUNWYUJsdUNuZEVUWng0UHB1c3p4ZkRmNVoyZDNtTXp1V0k2QmVHNmR2Snd1Y0oyLUdIQ2NjVl9IOFF3VXRNd0JLVkZGWXRva3FrS2N6WFNObVRvdmY?oc=5",
       "fuente": "Revista Semana",
@@ -714,12 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zVXE0SXpIcHdpRzZtNDRnSGE2TURmLW9nY1VPcW44NXdHQ3VCSjhJdkNLUng2dHpzNWtacklINHZFTDFVNTdPcmFQUmpqZjlvc2dJMmFlcFpQeFM1SGhKeVBKQlFtT0JvTGZvdkxxQ1M?oc=5",
       "fuente": "Chica Noticias",
       "fecha": "2026-12-04T14:22:52.000Z"
-    },
-    {
-      "titulo": "Angie Rodríguez, exdirectora del Dapre que acusó a Gustavo Petro en los ‘sexocontratos’, habría suspendido su colaboración con la justicia: “Las investigaciones y las denuncias que yo hago no avanzan”",
-      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPMmlhaV9Gd25PMTRCc2FlbEhqQV9zYmo0T1hvaGg5cnM2Sk5fbE84SHRzWkdaMC01Ry0yYjhjY3FQTElsQ0pzR2lvMVRXR2Q3NUstQ1k1V19JSlRjanZXQjZaYWVNOXo5d3Nlc3ZJVVJQSkMteHlMREpuZ1YzeFlZdEx0dWlKUlRfT2lUVlZLU1FmN1NlVmVGNkVYdklFb2IwMHBCTlJHaE5BOUVaU3doazlXOGlJQS1oaExCVlI0QnduampUYVMybGdmVGJ4cjFNOEZNT1JTZm1CU2xfSjVsaEFBOVdMa3BhNzJPc0NSZThmd0JJVlE2SlRvdW95cXc5aElCOWVDdGRFZUJfWGVtOVdtaHV0eFVSYnhaWnphRkU1bno1VkV2UzZoQVJNRkZtZ0ZMNTIxU0NieHlfU0RZNkw1aGplZWJpUmJUUVRXSHhLS1ZnVnhWNWtCbHlWeHNqU0h0d2ZpU2NOQzdKRXhQRUIwM0vSAfQCQVVfeXFMTzJpYWlfRnduTzE0QnNhZWxIakFfc2JqNE9Yb2hoOXJzNkpOX2xPOEh0c1pHWjAtNUctMmI4Y2NxUExJbENKc0dpbzFUV0dkNzVLLUNZNVdfSUpUY2p2V0I2WmFlTTl6OXdzZXN2SVVSUEpDLXh5TERKbmdWM3hZWXRMdHVpSlJUX09pVFZWS1NRZjdTZVZlRjZFWHZJRW9iMDBwQk5SR2hOQTlFWlN3aGs5VzhpSUEtaGhMQlZSNEJ3bmpqVGFTMmxnZlRieHIxTThGTU9SU2ZtQlNsX0o1bGhBQTlXTGtwYTcyT3NDUmU4ZndCSVZRNkpUb3VveXF3OWhJQjllQ3RkRWVCX1hlbTlXbWh1dHhVUmJ4Wlp6YUZFNW56NVZFdlM2aEFSTUZGbWdGTDUyMVNDYnh5X1NEWTZMNWhqZWViaVJiVFFUV0h4S0tWZ1Z4VjVrQmx5VnhzalNIdHdmaVNjTkM3SkV4UEVCMDNL?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-04T13:39:00.000Z"
     }
   ]
 }
