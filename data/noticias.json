@@ -1,11 +1,29 @@
 {
-  "actualizado": "2026-12-18T18:19:00.293Z",
+  "actualizado": "2026-12-18T22:20:27.456Z",
   "noticias": [
+    {
+      "titulo": "Caso de los ‘sexocontratos’ de Petro da un nuevo giro",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yMXBHc0tweHVfNlZOSkgteW1PdGI1YTljamhCOFF2SlI4V19lMUc1WUtGMzdWWGsxZEpSbXZjd0dVZTRtY2t1ekV4S2tJbEVBNDdfR3cxUmpoQS02ZElIUnR2NmU2aG5kbjVHejcxQU5Kbno0enZCTkJJWDJVeXM?oc=5",
+      "fuente": "Canal 6 Nicaragua",
+      "fecha": "2026-12-18T20:37:26.000Z"
+    },
+    {
+      "titulo": "'Pido perdón': Petro se disculpa con los colombianos y estalla contra Angie Rodriguez tras nueva reacción por los 'sexocontratos'",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbW5YV2h3MlFDTU9kSDJrdzBMYUdfUkQ1UjBKUF9SdlpkVFA0LTA5bWp6Q0l1NnA1RWRYcnd5czFkeS1LMmR2SWZZRERYWlVyd2JNbldpSkVsSEliQm52OUh3Q1ZFS3RoV182cGtfUGZQdnd6TjRfbmU1TXNORndBYkVhWVJUT2YwVHNRR2xCYm5UbE90LUN5RGx5NzZ1cVhNaGRUOEc5d3BGTjNSMVliRkNQQ2EyMFl6MExGRUVkeXlaYmN4VkxVZTd0Sm5uTVNtbE1UbHVn?oc=5",
+      "fuente": "RED+ Noticias",
+      "fecha": "2026-12-18T16:15:25.000Z"
+    },
     {
       "titulo": "“Tenía un calzoncillo favorito”: Deicy Jiménez reveló curiosa anécdota sobre la ropa interior de Petro",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNHJwLVUxMXJ6Rk5LRjBjektRZ3ZMc1IyZTNqMC1JZ3BJMXNIcHJwX2owN0RJX09GTEtZUzBiLUtNaXV1WFVhbFFjNlo4aXlYZHRQRjltQm5oVDZ0RkI4VF9CY1JEaUYySkE?oc=5",
       "fuente": "Chica Noticias",
       "fecha": "2026-12-18T14:58:06.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez deja frío a Petro tras decisión de Angie Rodríguez: 'Ambas sabemos'",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFFMWXlMTkUxc0lEMThiU244YUxZd2MxU2VVTXB4SFhzbjliRnlKQ3hUVlRuTEcxM1VtT1ZKZGdUeWxMZ3Y0dFBGQTZrTFFFZ2FfRXNSWXd3Q3d1VlBmTUZzWGJSakszaDI5c1RiTkVaS2ViWlVZVTlBQWUxVG5UbnRBQUkyTGxqSnM2dGdzN0N2SnBfVnpwaDNVaGd6R2hfanZ1cUtTallMR01pNHdINQ?oc=5",
+      "fuente": "redmas.com.co",
+      "fecha": "2026-12-18T14:41:49.000Z"
     },
     {
       "titulo": "“¡Qué no pretendan callarla! Eres más fuerte que una justicia débil: Deicy Jiménez respaldó a Angie Rodríguez",
@@ -702,24 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGcyVGFJcV8zOG5Bd1lsQ3FXTWc1YnhmY081d09RN0c4SU90Z2dqRzVYWHp1Ymo3Z3k5Yk12SFZrSnFrbXRfcllYa1pQLWpUQlEwYVVEbkpVTDV2RmZnZXMxeUZSd1JxYzhkN1dpWC1VNUJvVlliYmdGajNOWEdlR3c0M0FLc1hIN3dFTUc4eVZXcmU0YVU4Tg?oc=5",
       "fuente": "Minuto60",
       "fecha": "2026-12-05T08:00:00.000Z"
-    },
-    {
-      "titulo": "Ponen apodo a Petro por escándalo expuesto por Deicy Jiménez; recuerdan sonado caso en EE. UU.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHRtTXhnUTFFQldMUG5WTk5jNEFiQWZidEd0QUxJM1ZLWXZwNDVxZVJnV29mbkx2THM0UXRES05HRkp6bUg5bnhWaF9GX2dXYWJOMHJkUXdHTk9QdENYd2Vvek0tRElTeVhKajZrSjdjSzdzeGFvU2RsME95R3VRLXY1ZVBfTDN0cmUtMnNvU2tuekNzMjZpMHZHRkR0ZGRnMGNBajN6U1J3RUHSAbABQVVfeXFMTjhJdkhVWDdubEJIMlJaU0l4ai1pNE9mSzZ6cDhvMXJfT0s1N1FxNE1yYUMwVmJneXZDQnNFamlMNXhtTXNQajFBWmJOVmhIX3VJcEpkWS02Mk9fUy1KNDR4RkVhaUhsZ0VCWmNqbmIzdU0xeVY3TW5uanNLMkdvU1lUYVFYdms1dVhQZHdycFhrV0NuTmdfZXhDenlPTkdubjJ1YzJNdS02RE5XTkZZWW0?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-05T08:00:00.000Z"
-    },
-    {
-      "titulo": "‘Las diablas’: quiénes eran las intermediarias ligadas al caso de ‘sexocontratos’ en el gobierno Petro",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMTFuWDFKdDZQVHliejcyLVdTY3Y5T1EydEM4ZHZRQ193ZGx3dXB6cjVIeVpObTl5aUZ3c0t3NmpHM2pQUlRhcUhLYXlhN1FaUG1NWFdDODQ4RVpISk9mUVYtdl9sM2Q2VXQ5ZkN4d05rVnI1Uk50Rm9mRWI1dEJ1RF9wclBtMHRFTVM1cEdUanNYUnJJWXBOWk1tSUhJS0hMR29WUDIxZExjX2RQbWZCZFhVYjJMUU83QnVLT1lMZGZHcVBkRDRNc0Z2YzltZGJ6SzJvSEt3aFRySVh0UHlFU0NxalBrODTSAewBQVVfeXFMTlgxNGVmdENfRUNPdEo0R3RxYlZSSkw4OTdWdW1RUGpGNHg3X2htMGxRVGdxVXYyTVdPZ3NtbHRjaFdMSnIzaHBSb1JuLXdEZG05V19ZY1VxZlo0M2tMRktKYWpKMXJDb2RTY3RUYUJHTm8yNEN4Zm04bGloTk1KSFZuVGs4aTdzcmRnUzU3azRESU0wY3I4RUNWYUJsdUNuZEVUWng0UHB1c3p4ZkRmNVoyZDNtTXp1V0k2QmVHNmR2Snd1Y0oyLUdIQ2NjVl9IOFF3VXRNd0JLVkZGWXRva3FrS2N6WFNObVRvdmY?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-12-05T06:09:53.000Z"
-    },
-    {
-      "titulo": "Nueva denuncia del director del Dapre sobre 'sexocontratos' en Gobierno Petro: asegura que exministra habría sido intermediaria para conseguir mujeres",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaTJFVmd4RE01U3UxLS0wVW5wR3plUzBodnZYdVhoLTY2RExfblFaSklfeUxSTFdlNHh6T25wNm94UzZ5bFhwR3htMm1rQ3MzLTV3cWtyb0pyWk5tU3BfVjh1QVkzaVM4bDhFTlIzU2FpemFDaE5YcHdZVkc1allXZ2lPX2prd1JwU3E1aXQyZTNfcHFpdW1MdjNsc2wtZWFYUk5kZWozb21YUW9CUDlPaE5QaG5raUZsMFFiRzlxUXJqYUszcGM3T2RYaFNNcDZtaFdabDRpOTNCajhxWHNyNm04a3pkcWlicVhXZGZHQzRxeWNJUUlMWHBHaUJhRmlmdkcyZ1RrRXI4R1MwanZZeEluQWNoTVUtMnZHc2VUcVVFVFVP0gGqAkFVX3lxTE1Gem1RMVZrclBYenM5ZVdwR2JPWFBiUkJsX3F5eHdFb1pyMl9sa1UzVWd5U0ZXSDBTVXhTZlRSSWNaenhCUzVTR0VxR2ZwVGRydjFIWXI2UTNiaS1LZFEtYnBGNWdGdDJSOXBIbUJZVkFsVWx2QTVlZl9KY2ozdXRCR19kTzBkV01tV0N2S2NJRVJacUFvVnNTRXFad2w0b0swZHZoNFdxcEd0aWtWNmlZckhBWDMzYUNPQ2syOHhZVnBCZGdDYVdSVUlZTVctcGR3ZDMyaHRkU0ItSWZWTFpRWGFQQ1BoQTZRNTB4SGo3c0sySFhRejg1NENucFhMMVE5SFpFTnBuYXlaN1ZtSkZ5MDdldF9uRHRMbW5ZVDA5V3FleEJxZTB5RFE?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-05T04:06:22.000Z"
     }
   ]
 }
