@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:25:54.307Z",
+  "actualizado": "2026-12-24T03:37:26.328Z",
   "noticias": [
     {
       "titulo": "María del Mar Pizarro sacó pecho por aumento de 118 % en OPS en gobierno Petro, pero deja de lado los escándalos por contratación",
@@ -144,6 +144,12 @@
       "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNSUdRY20zemdmb3NXUEJiWUFuUnRlZUZjU2hOYVlkRW55bVpXeEFVYlhxS2dhVm13VGdmSTlacmxRTHk0ZW5GWkxUN2lIZFJ1bVU4SlM2MFltVTlhZ01IcGd4UEkzWnF5SWUzLXVxbERGUVFiU2kwRm1XSnF0aFhFeFFMNEhYZEktbkNaQnpUSW9FQVAxWXlKTUxOaDZQcDZ4eUJmemxPS0hqVGFUUENSY2xPZVFJM1ozdUFaajBuVVRKYkZCUFE5MUxKcDc5VEtlbk9DM3JmRlFzRTlmR0xhS1FwVERwYjNxMUN4eE54bUY3TGZzS2pqa0tIeUp5b1lTX3daalB2Sl9FU0dPdkJ4VC0wMWxncWRoYkZtTzBxbU55TTA3Z3E0dnd3MXpDcmVxM3V2VGhmX2ZHdmpsT2t2bEtNR1Z3dmo5VElVdjdZa3V4QUhWUng3aDBJNFZVaWxqOHVvaHBzd3NHVU9kTUVrNG5pNTN1UGlGa2c?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-16T15:35:56.000Z"
+    },
+    {
+      "titulo": "Uscátegui pide aclarar si condenada por crimen de Miguel Uribe hacía parte de “sexocontratos”",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWi02dS0xUUt4SG9tNmx6cHpNYmFGYzNyOHRpUkxDSXEwQmpMMDhwdndUUDVYN19rZ19RSTZIbVktNHJKZ3E0X09pdkN6cFdfYnN4NGYzUVhCcUpQdF82M0pqWjJWenhhY3NkSmVvZk03TDBpZ0V6ZHE1c1NwbEwwNm9yMU4xWlA5QnB4VTdNRU12NGxHazhGSEVaYVdRal9IdDdRMEZZTUlocjl5UXdBOFRwZUZXRnk4NVFJSEdlTHotWi1I0gHYAUFVX3lxTE14Zk11RnFFQXZ4djUzMjU4M3JTNGFDc0hreFdIUmsyZ0w2V3JHVjR4R0daTGdNazhoNmh2V0ZpRk95XzlrWE5HZEVRREhQbkJ0RnpSb2EtNXVwRk9GZUNtQ1Z1aDhkS0hKVERwSlo1d1lwRktiY21lZnJMQXpDRmUzenBYckt3SjNpVkxla2dzNHU4bkVobU5aQTlnX3JfSjBfT2tfVWRicVg4ajBtTk5oTndXcjhuTE1NLUZqVXBLT1lHQkJhSThKZEZ0Z1htSkxKcVhyVlROLQ?oc=5",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-12-16T14:48:43.000Z"
     },
     {
       "titulo": "Uscátegui pide investigar posibles vínculos de alias Gabriela con los llamados ‘sexocontratos’ de Petro",
@@ -714,12 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNU3FCdmRMY05HbWUyekp6WW96NDNSTEJPSnFMdDMtYml5dGd3bF9tRVB5d1VsXzlDelRXdkU5TkMzdUJ4QWtoS3NZSFIwdVNOUU9hWm9TSXc2Qm1EUVN5akM1cUZOQXZGaVhqN3dCQURqamhVQVNNbVJtWHUtR2VSUWp2cG5oejdUeWRSX1pyLWo0d3B5R2hMaF9OMjJreG91ajd6Z3lleG9QU2ptakJYWV8tMEFOTThIT1o2TGlOWG5ZX21kNUJPTElMTnJPZEt2eHBtYlVjbWVsTk5IX1BxQ2g1MXVTQjBaOWpnY0RJWFJtLUMweEVHWEVOdHhEV3prOFNSNkVqeEcwenN2bHluY3JUODc2QnFuUXUzSk9WNWnSAaYCQVVfeXFMTjFERXlMYXRVUFQwRW55dkhuckdvc1BZbFJYbmFLN1JVMjNsQ25Zc3RHdVZKSjh0enViTXF1YWRpUmxjU21ScWZyQWw1cnRvclBVMjRRajJGNG5NWkk0c0tTRVFCQWdlQnRsbW9WcmlTdlFVZmV4RWYwX1R3bHV0WDJvem96UzNWSWFoTjZvNTNzNEhGQ1Y4YUVKYV8tclA3SlhVN0hpbXFuZHZTdk5STmpKQklKRXBHS1huLUxDQVlMUzdEdFRyTXJfQUd0T1NqNTdOekl1SkotMjJYRFRva2M5cVRiTkJzMExxWHB2c3Ffem9vLTVRNldadjl3RWhZeE5PY21EY0xPSFZxMmhxTm9kTGtNRjFINmZRckVZTnVQeko3SXlR?oc=5",
       "fuente": "El Tiempo",
       "fecha": "2026-12-06T16:20:53.000Z"
-    },
-    {
-      "titulo": "Presidente Abelardo De La Espriella se pronuncia sobre nuevas revelaciones de los ‘sexocontratos’: 'Deberán responder ante la justicia'",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOYTlDMmdiSWlNcEt1dHR3ekxRTGVkZ2JiOFU0c0lmbk80Y2NYT3RFOU5UWFZCWjJ3X0hJeW5MemM5UTZoalZPeXZUZFB4TzlLOHBBVjBhVmowbjVuQXI4SlptU21NLUVyVnJ4SHY2Sm5zVXVqbEMxY2tDaXRraG9QeHNkUVpaeDRHckhHMXU0NVA1Wjl6OUZQb1dfczI5c1hiWkhwNFZLMHZvbEdabGxGQWhybzd6S3B5Unp0Qm1nOEhteU1aNWZCdVNodllVUmZ6ZVByM0pQbFAxZ05ySFdranMyaU5JX1d1WUdNMGRVUEJuWWNwdkMxTW9SdjlYWEJ2T1M2TXRzTktJV1FlSlROeG1qakhlRGFqX2k5UThiWklvVVnSAagCQVVfeXFMTzFfaGUyVHp1eWZxZVgteG5LX3d3RDl5STgzYXVBaU91ZENzdFlhVGRpOWI5TWVEczVEUldCbkJoTHFBYzNHVGo0d3R4Tjdtb3FQS1R6TmJqcllrNm5xWFI0WXNxOTh1NHFsTTVKUmF3eWZ6czJORWhUTjN3M0pId0MtcTRMTFNyQmgxYW40aWg2Q3FfRG1sSVZiY3c1ZUhrUURjWlNlZER0RWpMZjItR2tpekJ4aDhrT1NZcXNNRkUyNGpXRzBXMmkxeURCTi1GRXJuQmlVY2Rua0pzUFlJaFBhcFVJbW1kbl8xN2tESWFsdnNJVktBdFJnNkRYTWVKVzRQRVFVcVdLMzk5NXZJZlVSa0VXeXhlZkhtVTM5a3BCWm9wM0ZxRE0?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-06T15:29:32.000Z"
     }
   ]
 }
