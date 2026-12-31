@@ -1,6 +1,60 @@
 {
-  "actualizado": "2026-12-31T09:01:56.343Z",
+  "actualizado": "2026-12-31T17:07:50.456Z",
   "noticias": [
+    {
+      "titulo": "Colombia: la Fiscalía abrió una investigación preliminar por los «sexocontratos» que niega Petro",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTBTTnpaWl9VbjRKb1VUcElTeE5Jczd2WE9uclZ3MjFWcVpDei1vYk5sbWExNzhkMmNGeUd2SVphUWlvTzJUUmNYeEZyWTdRcEJnQ3RrWmVGMTIwZUVCMllNa2pCNC1ManlIc3QwUGROamIyamhqUEN4d05HcW51V0xLZ3d1WmdqUGlTcHJhQTg0SkRNM3dUYTU5QmZLMXFDZEVtb1BOUU5FNkxndFU0THExSUxQT0g1VEJyMmFuZmtSdw?oc=5",
+      "fuente": "somosciclico.com",
+      "fecha": "2026-12-31T14:38:48.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez declaró bajo juramento sobre su relación con Petro: \"yo sí fue víctima\"",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1KVUNQMC10dmRRZ2NQblRoQXRxbG1iOFNGQnZYWFRTY3hHQmJ0LW53enNrVDBsYVhBQ1pn?oc=5",
+      "fuente": "Howl.Link",
+      "fecha": "2026-12-31T13:27:51.000Z"
+    },
+    {
+      "titulo": "Petro, bajo investigación por los \"sexocontratos\": qué respondió",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDlsbVZRTjNWOFdnNzlxT2tfVHVfLWNNNGg3NkJmRDZ4UHl6ZHowNEo5LUlrbFJiTTdWenYxemJNbW5hWEozT3RLMVZBZU0tSVFrLVdJMHVkNEM0aEx5VHpCVnFTVTlneWtGYUpKbEFIb1BRS3c3QjQwb3VyR1BOY0Q2eEhxTlk5QVVPX0RRNE9GUzNmVVRETEl4c2s0WU9GQURuZkVtd1A?oc=5",
+      "fuente": "El Argentino Diario",
+      "fecha": "2026-12-31T13:24:57.000Z"
+    },
+    {
+      "titulo": "El harén del comunista Petro, a cuenta del Estado: «sexocontratos» por 2,4 millones de dólares para sus ama...",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0lhaFBQWkNLMnlzVkJ3SWNYNnJWLTJ1TmZuQW1KcDNqUFBwN2ZqQUpLdWVfTmR1dnpMQkJ6LVhWTnhmTkRNTUpQblMxUWcwVVhZZ2xBSFkycVlLODNHRWlfaGU4NU1fdmlzU1VaX0lQTTdoR1EzTFVwbDdJcEY4WGlaLUFnQW14eXBSR1BBSUhFZVBrT0lURnVnTnVQZnBrQ25mQm9WSWhQYk5qcTZsUjhLZFF2Mzl4eV9j0gHAAUFVX3lxTE5ZQ05vei1xTjIzOGdXUi1PQVZPM0pSUHp0aUlNaG1LLTA5QXduMFJSX0lqdnkxZGNCd1JlTm1EZEx5Wmw5WXZNQURVNjBwdDlBWmk2Q2JwQnpTeEZCSUwzQ3VkY01KTDkwOU1TMnJXOTIxNFVwNlJ5T2tadThKelBCNWVONTUtTEhMMER4Q2lvNnZOb3pVNHVUUkEzREFlWm5NQ2JHQUhBMWNFOGNhN2dBaC1WZW5TYUR4dXlRYkdzVg?oc=5",
+      "fuente": "OkDiario",
+      "fecha": "2026-12-31T13:11:25.000Z"
+    },
+    {
+      "titulo": "Colombia abre investigación preliminar sobre los 'sexocontratos' implicando a Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORjdnME82RVRCYUhvQlBRYXRYNGkzUFhsMkE5TE9WeWkyZlVCRlZwaDZJQ3g2X0J5SlA4eGREaVpsMzNwTXQ3alVDMVBDUjNlMVQydVFGcUhnVTZHc25jQlIyZlZFRTloelVYNXU5WERsMXRsUVJFZVpMM2NvMllUR3pqTmFjV1N2NFdqLUxsbWdVME4xVWNBVUxrZTZNTXdOQ29kMTFmSUpOR0s5LUxOVC1KcnduZTlKVnhNNkFjc3dUc3BKQ0JLOTNCU2oxU03SAdQBQVVfeXFMTjBJYlRock9NaUhhZ0xoVDRwUWFrRGRWT1pLMmwza1A5X1JydnhFcnptYW9VbUthS05hc2hQNl9sRWVma2hDbHZZRUR1cVBNRTRGN2kwbFpHRUJjWThFNW44QmtJYWVUZUFlUzdxUjhNNmhzX0VYbHRoMnV6UlMxU2dnRjctd0tOLU8wN05MYUZUME5CVmJWSHl2OUFubncwQnFVTDFxWGxjN1lWVzhyTlZXQjBGeUpqRTAzTFFwY1ExRFlNX1dpNHVlOGRuclh5cldZSmk?oc=5",
+      "fuente": "Cadena 3 Argentina",
+      "fecha": "2026-12-31T12:52:16.000Z"
+    },
+    {
+      "titulo": "Colombia investiga \"sexocontratos\" que involucran a 48 mujeres y al expresidente Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaFpncDN1elFJNDJrcEtwbUtpREF3ZnVDbnpSQ0l5OE4tSnJDYjdXUDNDb2lnNlJfb1ZWQkQybktHOTUzZF95OWxmSFFCWVlhYS0tM2twbjNQQm1rMVB4Q3BmZzRxbzhhX0tfcG1EeVo5U1Y0WDZQdzZNSE1vS2JtLW93OC15dG42cTlUYUtLdUFwdlZSbFJGZjhCbm9wNjN2bnpld0tvQk1XVXUzSWNqY05EVWpZUG5XUHYxWERSY1JJQ2ZF?oc=5",
+      "fuente": "LA17",
+      "fecha": "2026-12-31T12:48:00.000Z"
+    },
+    {
+      "titulo": "Colombia: inicia investigación preliminar a “sexocontratos”, negados por Petro",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSzVmaUhQSGYxOWVTelhJZFo3TUgyN2pnY3g3TUxCaG9OcTJUNG1fZzRXNUdrcjI5SFhEXzNQVnBoWTVLcl9pbnZEUnA1dzA5R0lyZHhKRVhRdFJ5bFhuWVZMRXY5cU1NNFo3SGdqS21XUmN0Y01FN0RlM1NDZXhBRUZJYS01M18wUFJNczd0bDcxM25VWHk0bzRTUE94eE5KLXVZUHl5bUZjVmNWMDF3YUxYa0p3aEc0TlVMejh5dDdVMGhPRFVhVlhwdV83dlo0LUotM0RWWldsRFFTRFpzaVRBeHpZQdIB9AFBVV95cUxOY25RX0p1N2dPTWJMSHlqOFVSVUc4ekpjVTVsR3k3ZXF3ZW5VMm9TcGlPSzlCV1BGRHBxVF9BZkxaVU9kcUNGaHJxUGsySDB5dHFaMU1hUFNJUDF0Yy15Y3BLWUpGVlRhd2VjdTVsdFBKVTJjMjNGM28yRW9nWGxUVlExYVJQMU1RRUJVemZ4OWtlZWF1RnFGYjhDMWVtVUxqZ0oxUnotV2N1RVZYTGw0RTdNN2RxMmlHZFlvbjMzbzJwTUJsdkFHdW93emVSSGpXQ00zQ2t0R0prSGIzR0hKZEM2ZzlFdG5CYWlyOXd0aGo4bTh1?oc=5",
+      "fuente": "Agencia Noticias Argentinas",
+      "fecha": "2026-12-31T12:14:20.000Z"
+    },
+    {
+      "titulo": "Desde los sexocontratos hasta el presunto fraude en las elecciones: las controversias que marcaron el 2026 de Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOWdRU1cyV1lJZDF2ZkphN184MFhjTW5GWW9hc2xrNnBBRzR2bG0ybEpYd2E0Mnh1RjJKWC1CNkdyMlJrMm9ueFlISUQyQlVFQXpyRExrQUlLcEcxQTh6aUZuYnhlMGVUNzhlMnp5TFJ5ZE1sMzZZOHhvRmpmaG5KcnBRYVZXNzlHVWpRVzJzajQ1cm9MUHR5THVGRy14STc5R0RIeXNJNDUzLUxOaVcwOG5JcDl5dVZTbVpPZkltVXZjOEJmZ182UnhBai01THFxT0pjM0J4c3ljQ29McGFCVWpudDBKdm9UNWFLaWpDTlZrbVJNOHFwbzlYNNIBlgJBVV95cUxPV1hzVXVMWVF1MW0zVHV5ZmtWMG5UVkFFWjhkYndwbUdTWFZFRjJ6b05DZTlMZkczcFJUdWMxWkMwMVRYNVFKZ1A3cl9hYjROV2VJUnA4dWp2NWJtMDZ3eUxzNFNidHhvNFhJSXdzOTZrYXZOa3RDQV9fZjhnOXBsMGtXYnYxc1VoOHF2SVhuZ2VYYTZ3SVZaNExTaS1tZVYySlpqMUFkLVgzb3dYbW84OEJ0TXVVSWt3N25rdXJQZDlQWkVLN2ZtaFctWHZrOVAzSVA3dTN5cEEtQlM4LUxhNTBMbklBZFpsNWhHbzFIbU55TWFPYXZkczVuSjdITC05Z1RQS1JYVmdpZUxKNjNnVGdvMnMxQQ?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-31T12:10:00.000Z"
+    },
+    {
+      "titulo": "“Sexocontratos”: el escándalo que quemó el teflón de Gustavo Petro | El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZVhodDM4SFRycHRmZFNiYkRZZzJNcWhST2FfQm5GMTdDNTBkZ1Qza3RReFVqRUt5dGpmMTJRekRScFFNTENZbTUyMnhic0MtWEJoRXVhWXR6bk8tZ241ZWJCNkZERGRTVjZPOTFORGNwZ3pZdjRrSGN0YzRwNnM0bjVVV1NSak05OVVTeExWSkhTVW92MnJkMVh4dnpBT0VOTUxNb192N0NNbkNQbDFiZEJEYnc5QTRXdmpNY1ZrV1dmSTVXSkYtdXVlX2VCVTVwZ2Jn0gHYAUFVX3lxTE5MOWFFNDZkb0RrQVl5QVBoSTBybWk4Y0h6QTJZdHlQak8tSXY3elBWWFJ5Rzh5Rnd1cEkyMk5QOWlfTlJuUzlOSWE4SldVbnNVdDlQX2tvdnZxUTVXZ1U0T3E4WTRKV3JTQ0xjTll5QV9xc052ZUFES1hucFdLcHJJS3VMdXpNejVpSzlFSmd0bmU0WXhHSVlXa3JpRjBJclV1Q1lPZFhldzJQNFRhamYxeFd2NkwtMnVmNkpKVmxRYkx0ckQ3NzFIdWdJajBVT2tyRDYtQlRlYQ?oc=5",
+      "fuente": "El Colombiano",
+      "fecha": "2026-12-31T11:17:30.000Z"
+    },
     {
       "titulo": "“Sí fui una víctima”: Deicy Jiménez declaró bajo juramento sobre su relación con Petro",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUFxbHl2dkJHN1pUQ3FEMWVCNmpvbnR5Yi1ma0QtN3gzT3lITHNyTjFzWlZPdXZyQXVwZWxla01xZ3MySnpYcU1yNWtiSjhmLUs0ZllpS1Fjc0kwYlZrV0RHM1RLTGtjSTI0amZoUXlLY3BHcUE2NFREckcxNnZjVnNwVQ?oc=5",
@@ -666,60 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzNuWmc0YVUxR1d1NUpORWNjQUFXVE02RExKd3FXUTRNTVAySjhJQ0Y1WWNYeHZod2NBQmdDZmdEcjJJRTVNOWRTbENkVjl3ZVRYSXVNWkkxcVJHY1VhWjNjUzZ0WFl4eVdZOUdVeUhmQ0RxUVBkMVBiS3lQdlEtY3RQS2Z4dDI1Q2c5Z29ZcnN3ODM2SzR4aGJoZ1dZRDNPWkFZWjBhYk9kb2NNTU9pWUVDRGZUMHo0d254djBWaUlBenRxMXNUNl92dDZMZExtdHlLYkIyUm9UVkdicFlqeWxXUFA3Y0U?oc=5",
       "fuente": "Publimetro Colombia",
       "fecha": "2026-12-09T15:54:58.000Z"
-    },
-    {
-      "titulo": "\"Yo sí conecté el cerebro con el clítoris\": Deicy Jiménez responde al expresidente Petro",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1VOcDFxODF3NW5VMEFKVTF2a1VGNHMxWkFsTmZsZVNFUjJEN2ZHOXlmVzVUREwwdFRqWkFHRks1ejZCMVVMNXBKUUVSNnJjTFFodjJVT3pnYzVJZ0huMlRxNldWMXRyNjdvZ3hCYkdxOEp4OXdQckFSQVRLMF9jSjhCd3lnaVI4Q0VaU1FYeEdBZmhfVmY2UmVwckRWajJqNFpMaFVDRjhROG1rak5kdFNVV2w3SUFKU2ItZ1RBSdIBzAFBVV95cUxPeTZUUGxUREZOcENYOW56eHVNQURvNkpHR0VPRXpHVEhadGdDTDg4RTZnU2JoQXpyVEVkVGZaMzZBUHJ1U3Z5NWF2MUJacXd4Y0N5VU1wQ1V6UTdXanBFZGdiSTZTN0JBRWVOZHVYYkFGRTk0WDNDc2dyV0RRZ1IxRktlVUVFOHZCazlLSUxjZmVTeThXNktMR1N1a2F1ZmtJMTB6MlpvSzYxTzRwSFR1WTZaNmduS1FkOFlETHpiV0JTaDN1UlEwLXRvNWc?oc=5",
-      "fuente": "Blu Radio",
-      "fecha": "2026-12-09T15:44:43.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez, denunciante de los presuntos ‘sexocontratos’, llamó a Gustavo Petro “machista”, “mitómano” y “degenerado”: “Su bastarda forma de evadir su responsabilidad”",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNSG1oT2xkUllIaTQwRGZJcVZFUmFrZVJjQkx0b0ZSS2w0bTd5ZFNpUFcxVWt5Z0VXeENOclFab2NzUkhsaVlya2pBZ0ZxeThKbUpEZWUtVEVMb2VNaEJFOGtGb1pFR3UzM0g4Y3JVZXNPMGpUWHUtcnI5dkVNdGVrMUhicjRVcFRTd2xZRDRhUGxZTzV0NVRHYnBNcVBFN3h2aDZFaHFtUHZackoxS2g3eG51aFlacVZrOW1nUU54d202WGtpZkFabHI0UVFmdWFrR3h5SkRXSGx2ZmVBeFVNYXU0dEt4V3hNaEZzSDBxS1hfcGZmemRkcDlMVm5NTmFHZDRFUGQ1QmxwdExFLUl0LUVvN1A2aC0weExlQUVBbkdqNE9td3RNanlhaXlkbHdVWTdwYVZoZmhuUjFQLXhGUHB5Z0hpSkhTMjl2dV9QVkLSAesCQVVfeXFMTTBWNmp5dEhnWnFjSW5vbDBrYU0zMFBFSzA0eTBWYVV1MFJzOVA3aXk2c2NHbno2bkhGdUhRX1UtRjdWZFdhZHZXQnZrXzhOTElBNHd2YVVoOXhrU3VrRHFHajU1NG5sUmJuWkRmOS1FZlhMQ2RJcktkWGNjYm12aFAxWnhJVkJiU1YybExDbTlWTGJpQTg5RWFEOEs2czNKQ1doZE85aUN5Y0VSWGFLU1ZtUERIVHBuSEpMRFphQlZid05aYjJIRUpiY0d5QjVNNGxhQjFIOHRzUUtmdnJkQ29nSlNLTGFzdTIwYW8tWExYVDhVb1hfbzh0eEpSOVhaejhjQlZNTy1Bb2NCSWFlZGxUYVFlc3UwQmh4c00yMi1ibVVvVTEyRFV1WWdxWV9VTnBxbE5yOGo2N2FZYWdiZ0hkWERFdWtPa3dMMDFfZTI1a1ZRaFZacTVHYTBVSGdwS0x3WC1wZXg0Y2Y4?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-09T15:42:00.000Z"
-    },
-    {
-      "titulo": "Jota Pe Hernández exige pruebas a Gustavo Petro por acusación de acoso contra Deicy Jiménez y presenta querella por calumnia",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGFYSVRCbUc2S0c1aUpZRWxIaFR4djE4Nk9ZS19FOFlsWi1naXFLYjBoRnItRUVfM1MtNmNDSEF3QldWbll5bVZhQ2cwbGlTS2dtcE1EOEFLazViSFYyUE00d1V6OGplVVZza2wxMkJZX2xldTQ2NVZWYldBOUFWcEl3N2hua1R4eHUwQTVTQjloTnpTcEVQN2lFZXZtTkZDNV90MW9DUEp3OGZNdGFKUTFDbGRwME1XWHZ1QXZodGRMUkpFdzFFcDNzWWk4ajV2anRNUQ?oc=5",
-      "fuente": "www.diarioadn.co",
-      "fecha": "2026-12-09T13:35:40.000Z"
-    },
-    {
-      "titulo": "Gustavo Petro acusó a Jota Pe Hernández de acosar a Deicy Jiménez, protagonista de los ‘sexocontratos’, y el senador le respondió: “Le solicito se retracte de la calumnia”",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQMk5uYVp5MU9IUE13YXExbGJFc2NfNE1tN2hSM1c5YXZTTVlhVTM1QXhmRjY1akhPMFpGSVY3b2VJbXU1UnVRaHA0bVNvR0lvbHYyenN2YUJVMlkyUmpfeXZfMWU3Z19vdEJBb2kwX0NDNW1LWlEwbk5Wd29WZVdpdGp2OEZMWXpGSzQtUHRNU3RkZVZTOThkNm1VVXRVMUUyVWl6V2dFUVFBejlnclNvQWYyYkxwWFkxcW9VSmcyUmRlajViSGQxQjZHZ2xBVXB4dGQ2Qm9CSDlfNWNnUl9mbmhlLS1FbW1EYXBsOGUwWDJmMExCMl9VdmpQMHZVVktkX0hZd0tsUjBPXzFpWWZLa2lPcHk3U1pLS3BXT3lQY1J5c0ZEMk1fLVdFZ1pTemktZ2Jj0gHOAkFVX3lxTE9ibmtlMFBvY19nV0tYMXU5N2x6THphbU9CUXlJc01ESXp6dS05LWNiX3doQnRLeVhMWnE1UW4yU3R3eUdjMFZ2Y3lZbXhRMmNaeDk2NUFjekpkeWwwUWU2MXh4SXp3OGFKTVpIbEQwcl93YlBJeVgydzJoeGRPS0IxbUR2S1FnbWtHRld6UkJQU2U2bm1CVWhtaFN4S1ltS3ZjOE1zZnZMUEhUeTdpTW82SmowWW4tN0toTGhheTRRUUx3eWtXc3lFbEVIZmYtR3lQeExrOThmbTFoYTZFV2xYYjBudXdwcWFUTThmWGcwLXRUWk9FUXY5czJ1MER4bDNybXprbmpzNnpfS2ROWFppSGViVVBsSjQyV043OERlR2R2RUdPV0x1Z2NsSmU4dnF0cl9NcU5Xc0FNQlEtSUNkUzNwWTEyZjVsZGFPRHc?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-09T11:52:00.000Z"
-    },
-    {
-      "titulo": "Reacción excesiva de Petro sobre “sexocontratos” habría generado malestar en el Pacto Histórico | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZngxOVlFa2NIaXlQZXVfbTRMUnRrb3dnb0xBOFlodnhKOXQ0Q20tN0NZWTduZEpOUFlXYjExYmUtUUVSMjBhclVRc3R6QXF0N0hJdWxhZG51LXk4c3I5Z3QySVg3dUV5T0pvVkM4NnpfalJPRGFzVTF0WGhVZ1MyV1NoU2tXd2phUzdfR0UybHFCUVB6NzBv0gGcAUFVX3lxTE5UQ1ZMNGN3XzhBOGdPMUVSX1JiTXMxdGRwaE1rMzNPN1pWUzRkYWZQeW4zOUxwUHZraU90bXBlVkhFRER4eVZuXzFKTEFSWnZqR2JDRGZKcnktOHJub3NhN2Q5ZE54UU14bFd6WTBmN3gyTmoySVFvYmxGUmJkUjEyUURZOG5vT2VkX18yNFV3czZUbHdvUDlSVFFBNg?oc=5",
-      "fuente": "El Colombiano",
-      "fecha": "2026-12-09T11:04:10.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez arremete contra Petro por escándalo que involucra al expresidente: “No le dé pena aceptar que le gusta de todo”",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUk41bEdBNEk1aXRPdnFKaFZEbFhhS3NYazNfdldkVk41Mk1DQzdfVUJFeW5wNjl6aElQSElDWnZta1o3V2U0VlhHanZSd0RQQVljV1F6aGtMTGUzN3VSY2ZWSVdlckFxTFNxUVVWN21lVkxnQnB3QjNSYXFFTnBRUkI4RHgzNGtrRlpHbVNPUjJ2QlItY0tPYUxvZnVfaDFYWmliaFVTYmFGSWpOc05ZeTdsUlFXU1k3SUhTZlg5VzE0VDI1SWJEUE4xUExiZ04ybmJrQ3dwdnVBdi03c2c1ZUFnUDJiOWhsM3JTUXc1RlBqU0h0eWc5RlhtNNIBgAJBVV95cUxPV2dpMWtncnE5TVlSYVkzMnhMY0lOdDF4czFrWkRyZUxPRTQxMXdPMmgzQzlyN0tGa2cyaWMtZE83ckFSX0RybTI1eHk2NWJreHZLYk5fM1l5M0tmV1pBRVpheEFFUTFRbnZOcmhlX2pxSkJad3JYY1VLQVBLdXh4NXFxbV9VbU44OTBCV2ZRTDk2a3V3UWNoc0k1T0VGUG9IUV9KTm1leDFqc1pLbFhaYndwT1poNUxUeFZkZm9GUUZseVdsc2hJS2RDbEp4TG41UkViSVZqcV81emdHTk96SENKTzRKUzdkZ3JTSklMNmhpdEtlYWxVMDVSdDlqZktS?oc=5",
-      "fuente": "El País",
-      "fecha": "2026-12-09T09:25:00.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez pide justicia en el caso de los sexocontratos: «No busco ganar una discusión en redes",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1WGNsMm1fbmwtcG9ZZi1GX294eFBHdXRZbDZJbFBTX1NrYjExRjRsMm1ZaTZqczJpNktFWTEwLWVWc3FkMTdieUdROXJNdjVnaWp3bGFUMFpPRTJNZXU4ZHFTVS1TMmlfb2dycmx3?oc=5",
-      "fuente": "Minuto30",
-      "fecha": "2026-12-09T08:00:00.000Z"
-    },
-    {
-      "titulo": "Exministra Yannai Kadamani respondió sobre supuestas visitas de su mamá a Casa de Nariño tras señalamientos en medio de escándalo de 'sexocontratos'",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdlpuWlNXM2tXanVGWmU1bkgwSE1SZ0JOdEtFRzJ4UEFlUEg5anFiamM5ZEpaTE5FNjN5Uk1hTWg1SUxiV2R1aFBYbENHdXFqWFh0QlRFdjM5dE0xbDA4RGFyOTJ4cTJleDlBdXBKSl8yVUNsNDduX3kxU2lRWXBCTWpwaHlWQXNEUnFuRmxLQWFuMXRkM3lOSmVZcm1QdGo2NWJJUTExSGVzWVBCMjNsOEMyN1FocVF4RFg5Q2NVRXdoc0c5UXo1NGgxVkdlNEtWVEpMYzE1M2NTclpTUmpsbmV5WjhLQkt0VEhaTVBaR0lyTVZ2OXppbE1qVnA1WmZPdXdiZHV1Y0pFaUFXQUJBNWs0Ym8tWnhSdFpCOUxIR01PMEXSAagCQVVfeXFMUGxTTVJ5OEtZM3ZlaC1ib3BKY1p6WHc2SUZqRTFCOWQ1MU5zcVRpV21CQVE3Ql9lNnFaWEo5ZUNGY1ZJZzYzTlBMb1NrMzhxd3NqZ19zTDhRc0NKTVlDOHFtb3pOWkxpbC1oekg1d1loWVlPN3pyUlNQRnUwWXdMLVlPTHphdnNkMGdoS3NoQ21vNERxQ0otWEhLRHdGazRkNFBIY0NpX1g1SzU1VFA3RG1rOUt5N0YwbDcwaE45V01wSnMtWkczNENldzNPNDh0a04zZ2ZjRVJ0Z3dDbWNNbzRqbnFRYXpKQ0JfdW9ubnNNa0ZkQlowb1NkdXo2TTVwVUpFNHhra2s4UTVYdGZCTVNKRDZfZS0wMDRGT0w5V0RFbThQbXpOWEE?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-09T08:00:00.000Z"
-    },
-    {
-      "titulo": "Jota Pe Hernández le exige a Gustavo Petro pruebas de supuesto acoso contra Deicy Jiménez y le pide retractarse tras cruce por los ‘sexocontratos’",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdUFzQlBQQVduUjlSUER1NmwxeF9uNElLaGtKb2ktV3lEWllzcmRSNjdXYzZaNVdUb3VxdFpTaXVxU3Z1SEtuR0tWdFlNeFFQVVM2cHV1ZkhMa1d4N1N2TlVsOFJFMEluN2k4aUp6a2p4cFJCMHQ5Vll4clNMOGN4ZVFndG5ZQm1MMU5aYjc3RUd6anBKbkVtaE5rWE5LZHFKcmoyRmR2WlNXRzZHRGxkWE1EVVZ4UmZiNE1fVXR5NFBVeFZLUmZWTkRtNkN5THdfNG1UU3lpMkNxS0ZGZ3pzcEVzZTBuMUpmU2dxYU9WQUJBWGdSSFMxczFXNVZIU3NMQTA2akU4Q0VxM2dmMWJSTkNoclllY2ZacVNtWUxRMlRUVndIN3fSAasCQVVfeXFMT2M1OHpleFFRTUd1bzg5d29KUVZKM0wtaF9sN1hpUDJ5Mjl6WXZ4VVprWkFXbmxUUHl5RWJNU3hCRXRydWVIMmNnTDVob3Vva28wSFNxYW9qRW90alJMLWxGYzVLNEQ3a0h2MlZYRnRxR0IyaE0yS3NxWnJLelk0WDhfbWNFYmJld0p2em1RMF9CZmVXQURTU21ReHJqd2djYjJoX28tbUJmTm5Nc1ZvNVhlamR2bDVSV2xjWjB6ZHd2VTJCd2ZGX3FzSDNQUXVmNVVvejJRLVFieE9FcHdwMDlSdW9OckhscHZFd1c1Q0ctQnkybk1DdldOYmVGLTFBQ0o4XzJRUVZiSTBSYlBsVTBCcFJpQndtVDVRcHFvVlNwSXBWcmhHT3ViUkU?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-09T07:57:17.000Z"
     }
   ]
 }
