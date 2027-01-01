@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T03:35:36.570Z",
+  "actualizado": "2027-01-01T12:17:25.013Z",
   "noticias": [
     {
       "titulo": "Colombia investiga los presuntos “sexocontratos” denunciados",
@@ -308,6 +308,12 @@
       "fecha": "2026-12-29T15:54:37.000Z"
     },
     {
+      "titulo": "4 claves del escándalo de los supuestos “sexocontratos” por el que se investiga al expresidente de Colombia Gustavo Petro",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWTdrcy1YYWRRaV9DV1JvRmlDeVlaT3E1YUw0OWZaQnpDWVQzSkdiZk1LLThoaEgyUWxaa21McWx6NGdrdUVHaUtPb0xKWVpGa05kVDUxUmRUcmVGUWtnbXl6YmlYb2o5eUd5clZyQ2lsQ0lFN3ZmRExhVUFaVkNBNFRRNUhRQmU2Q0VGbTBPVlg1MEY4QkZwcXRzNXFkMmVlWFZwdVllVHl3ZVFMbkNkZXhrSnpBbEtGR0FFc3g2NU5tTWZyNTBOMTZsNUJsVlludXNWOGJDdDJoR3RqTzVPVWdNYTl6ZXYtWkk3eWZRNUN6TXlkWXdPWmlwdXZGcWpxclZXSzgtNk9uTmlo0gGgAkFVX3lxTE9FRTVxOXZOLUNyZmRQRUEzMW9fRDI2MUthRUZIMlNrQmRzb3NINEt1U3U3azNSRTFVNVFFS0ZtTTB2TmthakNzVVFWcXB4bVFhalhBeHZsb2ZBelVra2NUUllxTENkb3gtWllnLS1zcTg3UFRfcHFEcXZQc0JHeTJKQ2wzZnZoVGRDemIyd01GTlRzYWtPZW50M1g2b2o0T0JkRVl1NU9Ibm1HNzdvQVg4c1hTRzktdVlybUctUGhfWHBZNWpTRnk4bGdWamdndWV6dW5kMVFPWENUUEc3c0ViZGVOQjUwZldseGFVd21yVzMwYzhURjJteHNMdHhIS1ZVSEJuTnoxaDlwVGcwY05pLW0yeXBmNGw0eUstYzJpbg?oc=5",
+      "fuente": "El Universo",
+      "fecha": "2026-12-29T15:45:00.000Z"
+    },
+    {
       "titulo": "The New York Times publica informe sobre el escándalo de los ‘sexocontratos’ que salpica a Petro",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yYnIxSmNSaFV5V3puQ1N1TjNUZHdkMGpmSVNRUXZTdUY1S2pWYnNIMVdiMHV6VDdQelJoWnoxWV9mTUZUeGI5YjNYVzhkRWFoOVBva3E4Q3MwRFBRa21ySDNWNV9JTzN3OG9FRURreUZwUTc4STcyemtOUQ?oc=5",
       "fuente": "Chica Noticias",
@@ -318,6 +324,12 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR1VGTEJ1RERiRm1MSTV6dWR6Uk11QXNvSUZpZ2dpX1NlaHVPSkFkcjFBZ2tLRHFCTUVoSnN5QV8xUDFKdDRrU2h5cHNiaE4zS3BxN2R2eUJpLS1VdTJpQ0ZxcTlJWU9xSTIzQXctVU1vU1pYMG1BY0JzVl9lRDNvOEpzS0dDRmE0VkxMeWl2a1p0UE1pSldhei1HdGZyaXd1cXBpaGlBeXlzbFkzOGVackFkdlBoQURVVU9IWHNkUVVCWUVNdUhUNHhwOExiNGZudld5RGtrSHpIM1h6TktLbFNBTHg0czNhVVlsTk9R?oc=5",
       "fuente": "SonoraPresente",
       "fecha": "2026-12-29T15:21:56.000Z"
+    },
+    {
+      "titulo": "Deicy Jiménez habló más de ocho horas ante la Fiscalía: esto entregó sobre los presuntos sexo contratos",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tM0tWS1dQcWV5VVhOazk4d09oWmc2Zm05YWkxdWJlN0Y1NnRpOEtILU9RRm9VbHdmMm9US1hqdlcyQWZ4bUM2X09vTmxwQjI0ZV85SHFtTTVSX0NFMWNIcnBTeTk0WnQyRUZUT1pSeXpyM3FYeTQtTTlYdw?oc=5",
+      "fuente": "Minuto30",
+      "fecha": "2026-12-29T13:30:54.000Z"
     },
     {
       "titulo": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia",
@@ -708,18 +720,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQclZSeE5sLUZVQnBGcC0xYkxLMjFCcHdOMVBpZ3BLTEpPU0tmM3hLYVBQdnFaUDRZUF9ueG0wR2hsYnNQb1ZjZGhraG1vM05TQVkxT1Jqa2VxZW9zUlNQRHVDYVJVRk5jYTJYN1B2ci1OWU1ERDRDUW94Wjh5WGttemx5cWtsa0ZvMUVWMV9kWlVNQnB6b3diMmljSy03MFZYNEN6Wmh1SEVPdExSS2laWTdmV2RMa0xhU2FHTG4ybWZ3WjNaZjZLdGFIRnFuOVluVG1Ra2VwUmFLWVZuWk1MTw?oc=5",
       "fuente": "Publimetro Colombia",
       "fecha": "2026-12-09T23:29:06.000Z"
-    },
-    {
-      "titulo": "Deicy Jiménez responde a Petro y exige que su denuncia no se convierta en un espectáculo político",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzFhd2Z4UHlwQjl6VmgzRmQzbjNHeUZGMmZnZG5rSU44cGQ0VUJQeHBqVWJ0OTY1SWNxR0VCUzdJTG1XX1NlYWc2dUMwZ0xuNS04RUE2cWpDNmZ2WHdhZHp1NnB5cWxHUk1oUjVvcnItX3ExUDU5NlR3cjBNT3kxTWVJdTZOUWtFOERUUlRhVExYLThseWxVQW9aSmZwQWpOeE12Y19Eb0M4b3pvZGJkSUZGYTVHMUtuc29YNFRjNnhpTXJTb3JPdmtvcFBQQlNDUFZHVQ?oc=5",
-      "fuente": "Diario La Libertad",
-      "fecha": "2026-12-09T20:58:14.000Z"
-    },
-    {
-      "titulo": "'No volveré': Deicy Jiménez toma nueva y drástica decisión frente a Gustavo Petro en medio del escándalo de los 'sexocontratos'",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRms0U3Z3amtKeU42aE1HRFdIaUJiRkxnUUtsQnlWelZiWGpGYVJ3d1VVdFFrcE1kZ0taY0ljdkQxS3Y5RFd4MndobEpmZEdLcUpBcU9hNFdGMWFITm14ZDZubXh0TVRrN2ZqYW1IaGxVd3JqWjJyWTJ5d2pRNURpX2FOTGpaWWltYWNqNWo2Ry1UUUp6aElzd2JlcHhLRThHeGVRWkRkVk5hSEJnWGdUYkUwaGJUdTJ3ZW1PajNIZkJkZ2xQdGVjbDVHcGxtNVVUbXpyR3M0VXBVS09kajhEWmtXd2FJeEYxTFVESklxem9fRmlPbEE2RktUMFZDWU9reWc?oc=5",
-      "fuente": "RED+ Noticias",
-      "fecha": "2026-12-09T19:32:03.000Z"
     }
   ]
 }
